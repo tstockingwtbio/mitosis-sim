@@ -1,0 +1,144 @@
+# Recording report (building)
+
+Made by `npm run audio:split`. 130 lines were saved to public\audio\txt; 0 need checking; 602 are not in the take yet.
+
+**Next:** paste `recordings/building/next-part.txt` (602 lines) into ElevenLabs and save the download as `takes/part-02.mp3`. It starts: "[pleased] Each new cell has one copy of every chromosome: [pause] the same information as "
+
+
+
+
+
+## Every line
+
+| Batch | File | Result | Words heard | Cut |
+| --- | --- | --- | --- | --- |
+| part-01 | `mm_txt_ui-task-correct_en_building.mp3` | ok | 100% | 0.00–1.04 s |
+| part-01 | `mm_txt_ui-task-notYet_en_building.mp3` | ok | 100% | 1.07–2.33 s |
+| part-01 | `mm_txt_ui-task-mixup_en_building.mp3` | ok | 100% | 2.33–3.74 s |
+| part-01 | `mm_txt_A0-title-body_en_building.mp3` | ok | 96% | 3.74–11.97 s |
+| part-01 | `mm_txt_A0-story-body_en_building.mp3` | ok | 100% | 11.97–17.62 s |
+| part-01 | `mm_txt_A0-regrow-body_en_building.mp3` | ok | 100% | 17.62–25.37 s |
+| part-01 | `mm_txt_A0-P1-prompt_en_building.mp3` | ok | 100% | 25.37–34.48 s |
+| part-01 | `mm_txt_frame-predict_en_building.mp3` | ok | 100% | 34.60–39.00 s |
+| part-01 | `mm_txt_ui-retrieve-intro_en_building.mp3` | ok | 100% | 39.00–43.11 s |
+| part-01 | `mm_txt_A1-R1-prompt_en_building.mp3` | ok | 100% | 43.11–45.79 s |
+| part-01 | `mm_txt_A1-R2-prompt_en_building.mp3` | ok | 100% | 45.79–49.82 s |
+| part-01 | `mm_txt_A1-R3-prompt_en_building.mp3` | ok | 100% | 49.82–51.82 s |
+| part-01 | `mm_txt_A1-R4-prompt_en_building.mp3` | ok | 100% | 51.82–55.16 s |
+| part-01 | `mm_txt_A1-zoom-body_en_building.mp3` | ok | 100% | 55.16–60.40 s |
+| part-01 | `mm_txt_A1-zoom-fig-text_en_building.mp3` | ok | 100% | 60.40–63.98 s |
+| part-01 | `mm_txt_A1-zoom-tissue-text_en_building.mp3` | ok | 100% | 63.98–71.78 s |
+| part-01 | `mm_txt_A1-zoom-cell-text_en_building.mp3` | ok | 100% | 71.78–76.58 s |
+| part-01 | `mm_txt_A1-zoom-nucleus-text_en_building.mp3` | ok | 90% | 76.65–84.93 s |
+| part-01 | `mm_txt_A1-zoom-chromosome-text_en_building.mp3` | ok | 100% | 84.93–94.66 s |
+| part-01 | `mm_txt_A1-zoom-gene-text_en_building.mp3` | ok | 100% | 94.66–99.77 s |
+| part-01 | `mm_txt_A1-zoom-dna-text_en_building.mp3` | ok | 100% | 99.77–108.95 s |
+| part-01 | `mm_txt_A1-pairs-body1_en_building.mp3` | ok | 100% | 108.95–120.47 s |
+| part-01 | `mm_txt_A1-pairs-body2_en_building.mp3` | ok | 100% | 120.47–131.81 s |
+| part-01 | `mm_txt_A1-copy-body1_en_building.mp3` | ok | 100% | 131.81–138.12 s |
+| part-01 | `mm_txt_A1-copy-body2_en_building.mp3` | ok | 100% | 138.12–144.04 s |
+| part-01 | `mm_txt_A1-W1-prompt_en_building.mp3` | ok | 100% | 144.04–149.42 s |
+| part-01 | `mm_txt_A1-W1-step1_en_building.mp3` | ok | 100% | 149.44–157.06 s |
+| part-01 | `mm_txt_A1-W1-step2_en_building.mp3` | ok | 100% | 157.17–163.62 s |
+| part-01 | `mm_txt_A1-W1-step3_en_building.mp3` | ok | 100% | 163.79–168.98 s |
+| part-01 | `mm_txt_A1-W1-step4_en_building.mp3` | ok | 100% | 169.04–174.46 s |
+| part-01 | `mm_txt_A1-G1-prompt_en_building.mp3` | ok | 100% | 174.51–180.42 s |
+| part-01 | `mm_txt_A1-G1-step1_en_building.mp3` | ok | 100% | 180.45–183.74 s |
+| part-01 | `mm_txt_A1-G1-step2_en_building.mp3` | ok | 100% | 183.90–187.04 s |
+| part-01 | `mm_txt_A1-G1-hint1_en_building.mp3` | ok | 100% | 187.14–190.89 s |
+| part-01 | `mm_txt_A1-G1-hint2_en_building.mp3` | ok | 100% | 190.89–196.00 s |
+| part-01 | `mm_txt_A1-G1-fb-correct_en_building.mp3` | ok | 100% | 196.00–202.13 s |
+| part-01 | `mm_txt_fb-pairsCountedAsOne_en_building.mp3` | ok | 100% | 202.13–208.96 s |
+| part-01 | `mm_txt_mis-pairsCountedAsOne_en_building.mp3` | ok | 100% | 208.96–211.22 s |
+| part-01 | `mm_txt_fb-dnaDoublesAlways_en_building.mp3` | ok | 100% | 211.35–217.00 s |
+| part-01 | `mm_txt_mis-dnaDoublesAlways_en_building.mp3` | ok | 100% | 217.01–220.20 s |
+| part-01 | `mm_txt_fb-recount_en_building.mp3` | ok | 100% | 220.27–229.86 s |
+| part-01 | `mm_txt_A1-G2-prompt_en_building.mp3` | ok | 100% | 229.88–235.11 s |
+| part-01 | `mm_txt_A1-G2-step1_en_building.mp3` | ok | 100% | 235.11–239.95 s |
+| part-01 | `mm_txt_hint-pair1_en_building.mp3` | ok | 100% | 239.95–248.07 s |
+| part-01 | `mm_txt_hint-pair2_en_building.mp3` | ok | 100% | 248.07–253.37 s |
+| part-01 | `mm_txt_A1-G2-fb-correct_en_building.mp3` | ok | 100% | 253.37–257.68 s |
+| part-01 | `mm_txt_fb-pairSameParent_en_building.mp3` | ok | 100% | 257.68–265.06 s |
+| part-01 | `mm_txt_mis-pairSameParent_en_building.mp3` | ok | 100% | 265.06–268.40 s |
+| part-01 | `mm_txt_fb-pairByLook_en_building.mp3` | ok | 100% | 268.40–279.88 s |
+| part-01 | `mm_txt_mis-pairByLook_en_building.mp3` | ok | 100% | 279.88–282.40 s |
+| part-01 | `mm_txt_ui-task-revealPairs_en_building.mp3` | ok | 100% | 282.42–289.22 s |
+| part-01 | `mm_txt_A1-G3-prompt_en_building.mp3` | ok | 100% | 289.22–294.36 s |
+| part-01 | `mm_txt_A1-G3-step1_en_building.mp3` | ok | 100% | 294.39–296.46 s |
+| part-01 | `mm_txt_A1-G3-step2_en_building.mp3` | ok | 100% | 296.46–299.80 s |
+| part-01 | `mm_txt_hint-x1_en_building.mp3` | ok | 100% | 299.80–304.80 s |
+| part-01 | `mm_txt_hint-x2_en_building.mp3` | ok | 100% | 304.80–309.76 s |
+| part-01 | `mm_txt_A1-G3-fb-correct_en_building.mp3` | ok | 100% | 309.76–316.80 s |
+| part-01 | `mm_txt_fb-xIsTwoChromosomes_en_building.mp3` | ok | 100% | 316.94–325.94 s |
+| part-01 | `mm_txt_mis-xIsTwoChromosomes_en_building.mp3` | ok | 100% | 325.94–328.18 s |
+| part-01 | `mm_txt_fb-xIsOneDna_en_building.mp3` | ok | 100% | 328.35–334.11 s |
+| part-01 | `mm_txt_mis-xIsOneDna_en_building.mp3` | ok | 100% | 334.11–336.80 s |
+| part-01 | `mm_txt_A1-I1-prompt_en_building.mp3` | ok | 100% | 336.81–340.35 s |
+| part-01 | `mm_txt_A1-I1-fb-correct_en_building.mp3` | ok | 100% | 340.35–344.78 s |
+| part-01 | `mm_txt_A1-I1GF-prompt_en_building.mp3` | ok | 100% | 344.78–351.95 s |
+| part-01 | `mm_txt_A1-I1GF-opt12_en_building.mp3` | ok | 100% | 351.95–352.92 s |
+| part-01 | `mm_txt_A1-I1GF-fb12_en_building.mp3` | ok | 100% | 352.92–360.25 s |
+| part-01 | `mm_txt_A1-I1GF-opt6_en_building.mp3` | ok | 100% | 360.25–361.21 s |
+| part-01 | `mm_txt_A1-I1GF-fb6_en_building.mp3` | ok | 100% | 361.21–366.34 s |
+| part-01 | `mm_txt_A1-I1GF-opt3_en_building.mp3` | ok | 100% | 366.51–367.35 s |
+| part-01 | `mm_txt_A1-I1GF-fb3_en_building.mp3` | ok | 100% | 367.35–371.74 s |
+| part-01 | `mm_txt_A1-I1GF-opt24_en_building.mp3` | ok | 100% | 372.12–372.97 s |
+| part-01 | `mm_txt_A1-I1GF-fb24_en_building.mp3` | ok | 100% | 372.97–378.24 s |
+| part-01 | `mm_txt_mis-copyDoublesChromosomes_en_building.mp3` | ok | 100% | 378.24–380.72 s |
+| part-01 | `mm_txt_A1-I2-prompt_en_building.mp3` | ok | 100% | 380.89–385.11 s |
+| part-01 | `mm_txt_A1-I2-fb-correct_en_building.mp3` | ok | 100% | 385.11–390.80 s |
+| part-01 | `mm_txt_A1-I3-prompt_en_building.mp3` | ok | 100% | 390.80–392.50 s |
+| part-01 | `mm_txt_A1-I3-hint1_en_building.mp3` | ok | 100% | 392.50–397.54 s |
+| part-01 | `mm_txt_A1-I3-optChromosome_en_building.mp3` | ok | 100% | 397.61–399.24 s |
+| part-01 | `mm_txt_A1-I3-fbChromosome_en_building.mp3` | ok | 100% | 399.31–404.19 s |
+| part-01 | `mm_txt_mis-geneIsChromosome_en_building.mp3` | ok | 100% | 404.19–406.44 s |
+| part-01 | `mm_txt_A1-I3-optChromatid_en_building.mp3` | ok | 100% | 406.58–408.42 s |
+| part-01 | `mm_txt_A1-I3-fbChromatid_en_building.mp3` | ok | 100% | 408.42–413.29 s |
+| part-01 | `mm_txt_mis-geneIsChromatid_en_building.mp3` | ok | 100% | 413.29–415.84 s |
+| part-01 | `mm_txt_A1-I3-optSection_en_building.mp3` | ok | 100% | 415.84–417.66 s |
+| part-01 | `mm_txt_A1-I3-fbSection_en_building.mp3` | ok | 100% | 417.72–422.01 s |
+| part-01 | `mm_txt_A1-I3-optCell_en_building.mp3` | ok | 100% | 422.01–423.44 s |
+| part-01 | `mm_txt_A1-I3-fbCell_en_building.mp3` | ok | 100% | 423.44–427.68 s |
+| part-01 | `mm_txt_mis-geneIsCell_en_building.mp3` | ok | 100% | 427.86–429.94 s |
+| part-01 | `mm_txt_A1-check-body_en_building.mp3` | ok | 100% | 429.94–436.87 s |
+| part-01 | `mm_txt_A1-C1-prompt_en_building.mp3` | ok | 100% | 436.87–441.98 s |
+| part-01 | `mm_txt_A1-C1-fb-correct_en_building.mp3` | ok | 100% | 442.04–445.47 s |
+| part-01 | `mm_txt_ui-task-firstTry_en_building.mp3` | ok | 100% | 445.47–448.76 s |
+| part-01 | `mm_txt_A1-C2-prompt_en_building.mp3` | ok | 100% | 448.78–451.92 s |
+| part-01 | `mm_txt_A1-C2-fb-correct_en_building.mp3` | ok | 100% | 451.92–453.72 s |
+| part-01 | `mm_txt_A1-C3-prompt_en_building.mp3` | ok | 100% | 453.91–456.97 s |
+| part-01 | `mm_txt_A1-C3-optCopies_en_building.mp3` | ok | 100% | 456.97–459.54 s |
+| part-01 | `mm_txt_A1-C3-fbCopies_en_building.mp3` | ok | 100% | 459.54–467.05 s |
+| part-01 | `mm_txt_mis-pairIsCopy_en_building.mp3` | ok | 100% | 467.05–470.33 s |
+| part-01 | `mm_txt_A1-C3-optMother_en_building.mp3` | ok | 100% | 470.33–472.30 s |
+| part-01 | `mm_txt_A1-C3-fbMother_en_building.mp3` | ok | 100% | 472.30–476.09 s |
+| part-01 | `mm_txt_A1-C3-optDifferent_en_building.mp3` | ok | 100% | 476.09–478.58 s |
+| part-01 | `mm_txt_A1-C3-fbDifferent_en_building.mp3` | ok | 100% | 478.64–482.28 s |
+| part-01 | `mm_txt_mis-pairDifferentGenes_en_building.mp3` | ok | 100% | 482.33–484.51 s |
+| part-01 | `mm_txt_A1-C3-optSame_en_building.mp3` | ok | 100% | 484.51–487.79 s |
+| part-01 | `mm_txt_A1-C3-fbSame_en_building.mp3` | ok | 100% | 487.79–492.86 s |
+| part-01 | `mm_txt_A1-end-body1_en_building.mp3` | ok | 100% | 492.86–498.62 s |
+| part-01 | `mm_txt_A1-end-body2_en_building.mp3` | ok | 100% | 498.62–507.56 s |
+| part-01 | `mm_txt_A2-R1-prompt_en_building.mp3` | ok | 100% | 507.56–511.43 s |
+| part-01 | `mm_txt_A2-R2-prompt_en_building.mp3` | ok | 100% | 511.43–514.33 s |
+| part-01 | `mm_txt_A2-R3-prompt_en_building.mp3` | ok | 100% | 514.33–515.72 s |
+| part-01 | `mm_txt_A2-R4-prompt_en_building.mp3` | ok | 100% | 515.72–519.30 s |
+| part-01 | `mm_txt_A2-intro-body1_en_building.mp3` | ok | 100% | 519.30–527.58 s |
+| part-01 | `mm_txt_A2-intro-body2_en_building.mp3` | ok | 100% | 527.58–535.08 s |
+| part-01 | `mm_txt_A2-T1-prompt_en_building.mp3` | ok | 100% | 535.08–543.63 s |
+| part-01 | `mm_txt_A2-T1-fb-correct_en_building.mp3` | ok | 100% | 543.63–549.84 s |
+| part-01 | `mm_txt_A2-fb-missing_en_building.mp3` | ok | 100% | 549.84–558.72 s |
+| part-01 | `mm_txt_mis-divideWithoutCopy_en_building.mp3` | ok | 100% | 558.72–561.60 s |
+| part-01 | `mm_txt_A2-fb-extra_en_building.mp3` | ok | 100% | 561.60–570.29 s |
+| part-01 | `mm_txt_mis-bothHalvesOneCell_en_building.mp3` | ok | 100% | 570.29–573.44 s |
+| part-01 | `mm_txt_A2-fb-mixed_en_building.mp3` | ok | 100% | 573.44–582.28 s |
+| part-01 | `mm_txt_mis-splitByParent_en_building.mp3` | ok | 100% | 582.40–586.49 s |
+| part-01 | `mm_txt_A2-mitosis-body1_en_building.mp3` | ok | 100% | 586.49–595.16 s |
+| part-01 | `mm_txt_A2-mitosis-body2_en_building.mp3` | ok | 96% | 595.16–604.18 s |
+| part-01 | `mm_txt_A2-mitosis-body3_en_building.mp3` | ok | 100% | 604.18–613.16 s |
+| part-01 | `mm_txt_A2-G1-prompt_en_building.mp3` | ok | 100% | 613.29–620.96 s |
+| part-01 | `mm_txt_A2-G1-step1_en_building.mp3` | ok | 100% | 620.96–625.75 s |
+| part-01 | `mm_txt_A2-G1-step2_en_building.mp3` | ok | 100% | 625.75–632.56 s |
+| part-01 | `mm_txt_A2-G1-step3_en_building.mp3` | ok | 100% | 632.56–638.30 s |
+| part-01 | `mm_txt_A2-hint1_en_building.mp3` | ok | 100% | 638.30–644.06 s |
+| part-01 | `mm_txt_A2-hint2_en_building.mp3` | ok | 100% | 644.06–650.09 s |

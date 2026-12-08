@@ -1,0 +1,1203 @@
+[pleased] Each new cell has one copy of every chromosome: [pause] the same information as the parent.
+
+[warm] This cell is from a different animal, with three pairs. [pause] Divide it so both new cells match the parent.
+
+[pleased] Six chromosomes in each new cell, one copy of each, just like the parent.
+
+[curious] A human skin cell has forty-six chromosomes. It divides by mitosis. [pause] What do the two new cells have?
+
+[helpful] Mitosis gives each new cell the same information as the parent.
+
+Twenty-three chromosomes each.
+
+[gently] Halving happens when eggs and sperm are made, not in mitosis. [pause] Mitosis keeps the full set.
+
+Mitosis halves the number of chromosomes.
+
+Ninety-two chromosomes each.
+
+[gently] The copy is shared between the two cells, so the number does not double.
+
+Forty-six chromosomes each, the same as the parent.
+
+[pleased] Mitosis copies all forty-six, then shares them: [pause] each new cell gets the full set.
+
+Forty-six chromosomes each, but different genes.
+
+[gently] Each half of an X is an exact copy, so both cells carry the same genes.
+
+The two new cells get different genes.
+
+[curious] A cell divides. One new cell gets three chromosomes; the other gets five. The parent had four. [pause] What went wrong?
+
+[helpful] Three + five equals eight: the cell did copy. [pause] Where did the halves of the X's go?
+
+The cell forgot to copy its chromosomes.
+
+[gently] Without copying there would be only four chromosomes to share, not eight.
+
+Both halves of one X went into the same cell.
+
+[pleased] One X sent both halves to one cell: [pause] that cell got an extra, and the other is missing one.
+
+The cell copied one chromosome twice.
+
+[gently] Then there would be nine halves, not eight. [pause] The count is right; the sharing went wrong.
+
+Nothing; new cells are often different.
+
+[gently] Mitosis makes two cells that match the parent. [pause] A cell missing a chromosome has a problem.
+
+[encouraging] Three questions about cells dividing. [pause] Show what you know on your own: hints and worked steps are off.
+
+[warm] Divide this cell from a different animal so both new cells match the parent.
+
+[pleased] Both new cells match the parent.
+
+[curious] After mitosis, how does the DNA in each new cell compare with the parent cell's DNA?
+
+Each new cell has half of the parent's DNA.
+
+[gently] Mitosis copies first, so each cell gets a full set.
+
+The two new cells have different genes.
+
+[gently] The two halves of each X are exact copies, so both cells get the same genes.
+
+Each new cell has twice as many chromosomes.
+
+[gently] The copies are shared out, one half to each cell, so the number stays the same.
+
+Each new cell has the same DNA as the parent.
+
+[pleased] Same DNA, same chromosomes: [pause] two identical copies of the parent cell.
+
+[curious] Before dividing, a cell has six chromosomes, and each one is an X. [pause] After mitosis, what does each new cell have?
+
+Six chromosomes, six DNA molecules.
+
+[pleased] Each new cell gets one half of each X: [pause] six single chromosomes, six DNA molecules.
+
+Three chromosomes, six DNA molecules.
+
+[gently] Mitosis does not halve the chromosomes: [pause] every new cell gets one of each of the six.
+
+Six chromosomes, twelve DNA molecules.
+
+[gently] The X's are pulled apart, so the new cells get single halves, not whole X's.
+
+The new cells keep whole X-shaped chromosomes.
+
+Twelve chromosomes, twelve DNA molecules.
+
+[gently] An X is one chromosome, copied. [pause] Its halves are shared between the two cells.
+
+[warm] Mitosis copies every chromosome, then pulls the copies apart so each new cell gets one of each.
+
+[warm] The two new cells have the same DNA as each other and as the parent. [pause] Next: how long does each part of this take?
+
+[curious] What happens to every chromosome before a cell divides?
+
+[curious] After mitosis, how do the two new cells compare with the parent cell?
+
+[curious] What is a gene?
+
+[curious] What does the nucleus of a cell hold?
+
+[warm] A dividing cell goes round and round a cycle. [pause] The slices show how much of the cycle each part takes: interphase is most of it.
+
+[warm] The cycle is continuous: one part flows into the next. [pause] The five names are lines that scientists drew to talk about it; the cell does not stop between them.
+
+[warm] Each cell on the slide was caught at one moment of its cycle. [pause] If you count how many cells are in each part, you can work out how long each part takes.
+
+[warm] Watch the first three cells being sorted. [pause] The cards show what to look for.
+
+[teacherly] Cell one: a round, dark nucleus and no chromosomes you can see. [pause] That is interphase.
+
+[teacherly] Cell two: chromosomes lined up across the middle. [pause] That is metaphase.
+
+[teacherly] Cell three: two sets of chromosomes pulling apart. [pause] That is anaphase.
+
+[warm] Now you sort the six cells in rings. [pause] Choose a card, click the cells that match, then check.
+
+[helpful] Look for a nucleus first. A round, dark nucleus with no threads: interphase. [pause] A paler nucleus with threads: prophase.
+
+[helpful] No nucleus? [pause] Look at the chromosomes: one line in the middle is metaphase; two sets moving apart is anaphase; two new nuclei is telophase.
+
+[warm] Sort the rest of the slide on your own. [pause] Then check: your counts go into the next step.
+
+[teacherly] Example: [pause] if three of thirty-six cells are in metaphase, the share is three divided by thirty-six equals about eight percent.
+
+[teacherly] The share of cells is the share of time. [pause] Eight percent of twenty-four hours is zero point zero eight times twenty-four equals about two hours.
+
+[teacherly] Do the same for every phase. [pause] Your counts may differ from a classmate's: each slide is different.
+
+[helpful] Share of cells equals cells in the phase divided by all cells, times one hundred.
+
+[helpful] Hours equals share times twenty-four. [pause] Check: all the hours together should add up to about twenty-four.
+
+[pleased] Your table is right. [pause] Interphase takes most of the day; the parts of mitosis take an hour or two each.
+
+[curious] In your slide, which phase takes the longest? [pause] How do you know?
+
+[helpful] More cells caught in a phase means cells spend more time in it.
+
+The phase with the fewest cells, because those cells finished fast.
+
+[gently] Few cells in a phase means cells pass through it quickly, so it is short.
+
+A phase with more cells is a faster phase.
+
+The phase with the most cells, because cells spend longest there.
+
+[pleased] A phase with more cells lasts longer: [pause] a cell is more likely to be caught in it.
+
+They all take the same time; the slide is random.
+
+[gently] If every phase took the same time, the counts would be about equal. [pause] They are not.
+
+Every phase takes the same amount of time.
+
+Interphase, because the cell is resting.
+
+[gently] Interphase is longest, but not because the cell rests: [pause] it grows and copies its DNA then.
+
+Interphase is a resting phase.
+
+[curious] A chemical stops cells from moving past metaphase. [pause] After a few hours, what happens to the counts on a slide?
+
+[helpful] Cells keep arriving at metaphase, but none leave.
+
+Metaphase cells pile up, and anaphase and telophase cells disappear.
+
+[pleased] Cells flow into metaphase and get stuck, so they pile up there. [pause] Controlling when cells move on is how bodies control growth.
+
+Nothing changes; each phase is separate.
+
+[gently] The phases are connected: [pause] blocking one backs up the cells behind it.
+
+The phases are separate steps that don't affect each other.
+
+All five counts stay the same.
+
+[gently] Cells still flow in, but none flow out, so the metaphase count grows.
+
+Interphase disappears, because metaphase is now faster.
+
+[gently] Cells still leave interphase as usual; they just cannot get past metaphase.
+
+[warm] This slide comes from Fig's old tail. [pause] Sort every cell, then check.
+
+[curious] Almost every cell in the old tail is in interphase. [pause] Why?
+
+[helpful] Compare with the new tail tip: [pause] which one is still growing?
+
+The old tail has finished growing, so few cells are dividing.
+
+[pleased] Finished tissue does its job instead of growing, so most cells stay in interphase. [pause] The growing tip has more dividing cells.
+
+Cells in interphase are resting and not doing anything.
+
+[gently] Interphase cells are busy: [pause] they do their jobs, and they grow and copy their DNA when they are getting ready to divide.
+
+Interphase is very fast in old tissue.
+
+[gently] If interphase were fast, few cells would be caught in it. [pause] Almost all are.
+
+Old-tail cells have different DNA from new-tail cells.
+
+[gently] Every cell in Fig has the same DNA, made by mitosis.
+
+[warm] Onion root tips grow fast, like Fig's new tail. [pause] Count a slice of root tip the same way.
+
+[warm] Sort every cell in the onion root tip, then check.
+
+[pleased] Right. [pause] The same method works for any growing tissue.
+
+[encouraging] Three questions about the cell cycle. [pause] Show what you know on your own: hints are off.
+
+[curious] In a slice of a growing leaf, thirty of thirty-six cells are in interphase. [pause] What does this tell you?
+
+Interphase is the fastest phase.
+
+[gently] More cells in a phase means a longer phase, not a faster one.
+
+Most of these cells are resting and doing nothing.
+
+[gently] Interphase cells grow, work and copy their DNA.
+
+Cells spend most of their cycle in interphase.
+
+[pleased] Most cells are caught in interphase because it takes most of the cycle.
+
+The leaf cells cannot divide.
+
+[gently] Six cells are dividing, so the leaf cells can divide.
+
+[curious] In a slice of root tip, six of forty-eight cells are in metaphase. The cycle takes twenty-four hours. [pause] About how long is metaphase?
+
+Six hours.
+
+[gently] Six is the number of cells. [pause] Six divided by forty-eight is the share: one eighth.
+
+The number of cells is the same as the share of cells.
+
+Three hours.
+
+[pleased] Six divided by forty-eight equals one eighth, and one eighth of twenty-four hours is three hours.
+
+Twelve point five hours.
+
+[gently] Twelve point five is the percent. [pause] Hours are twelve point five percent of twenty-four, not of one hundred.
+
+The percent is the number of hours.
+
+Eight hours.
+
+[gently] Check the share: [pause] six divided by forty-eight is one eighth, so one eighth of twenty-four hours.
+
+The hours don't depend on the length of the cycle.
+
+[curious] On one slide, phase A has nine cells and phase B has two cells. [pause] Which phase lasts longer?
+
+Phase A.
+
+[pleased] More cells caught in a phase means cells spend longer in it.
+
+Phase B.
+
+[gently] Fewer cells means cells pass through quickly: [pause] phase B is shorter.
+
+They last the same time.
+
+[gently] Equal times would give about equal counts.
+
+You cannot tell from a slide.
+
+[gently] A slide is a snapshot of many cells at once, so the counts estimate the times.
+
+[warm] The cell cycle is continuous. [pause] Cells spend most of it in interphase, growing, working and copying their DNA; mitosis is the short part.
+
+[warm] Growing tissue has more dividing cells than finished tissue, and the share of cells in a phase estimates the share of time. [pause] Next: same DNA, different cells.
+
+[curious] In a slice of a growing tail tip, why are more cells dividing than in an old tail?
+
+[curious] After mitosis, how does the DNA in the two new cells compare with the parent?
+
+[curious] What is a gene?
+
+[curious] Name two kinds of tissue in Fig's tail.
+
+[warm] At the stump, cells divide by mitosis and make a lump of new cells. [pause] Every one of them has exactly the same chromosomes.
+
+[warm] Look at the count strip: same information as the parent. [pause] So how do some become bone and others skin?
+
+[warm] Here is one cell from the lump. Try to make it into a bone cell. [pause] Switch genes on and off, then check.
+
+[pleased] A bone cell: only the bone gene is switched on. [pause] The chromosomes did not change at all.
+
+[gently] No genes are switched on, so the cell is still undecided. [pause] Switch on the gene for the kind of cell you want.
+
+A cell with no tissue genes switched on is finished.
+
+[gently] That gene makes a different kind of cell. [pause] Every cell has all three genes: choose which one to switch on.
+
+A cell becomes a new type by gaining new genes.
+
+[gently] More than one gene is switched on, so the cell is mixed up. [pause] A finished cell uses only the genes for its own job.
+
+A cell switches on all of its genes.
+
+[warm] Every cell in Fig has every gene. [pause] A bone cell switches on the bone gene; a muscle cell, the muscle gene; a skin cell, the skin gene.
+
+[warm] Look at the chromosomes under each cell: they are identical. [pause] Only the switched-on gene (glowing) is different.
+
+[warm] Make this cell into a muscle cell.
+
+[teacherly] Find the muscle gene and switch it on.
+
+[teacherly] Make sure the other genes are switched off, then check.
+
+[helpful] Each kind of cell uses the gene for its own job.
+
+[helpful] Only one tissue gene should be on. [pause] Switching a gene does not add or remove any DNA.
+
+[pleased] A muscle cell: [pause] same chromosomes, with the muscle gene switched on.
+
+[warm] Make this cell into a skin cell, with Fig's orange colour.
+
+[pleased] A skin cell. [pause] Three cell types so far, all from the same chromosomes.
+
+[warm] Compare the DNA in one of Fig's skin cells and one of her bone cells.
+
+[helpful] Both cells came from the same lump, by mitosis.
+
+Different DNA: skin DNA and bone DNA.
+
+[gently] Mitosis copies the DNA exactly, so every cell has the same DNA.
+
+Each kind of tissue has its own DNA.
+
+The same DNA, with different genes switched on.
+
+[pleased] Same DNA in every cell; what differs is which genes are switched on.
+
+The skin cell lost its bone genes.
+
+[gently] The bone gene is still there in a skin cell, just switched off.
+
+Cells lose the genes they don't use.
+
+Each has half of Fig's DNA.
+
+[gently] Mitosis gives every cell a full set.
+
+[curious] Does a muscle cell in Fig's tail still have the skin gene?
+
+[helpful] Think about what mitosis copies.
+
+No, it was removed when the cell became muscle.
+
+[gently] Nothing is removed. [pause] The skin gene is still on the chromosome, switched off.
+
+Yes, but it is switched off.
+
+[pleased] Every cell keeps every gene. [pause] A muscle cell just doesn't use the skin gene.
+
+No, muscle cells have muscle DNA.
+
+[gently] All of Fig's cells have the same DNA.
+
+Only if the cell has a mutation.
+
+[gently] No mutation is needed: [pause] the gene is there in every cell.
+
+[warm] Mitosis made enough cells; switching genes on made them bone, muscle and skin. [pause] Step through the regrowth again.
+
+[curious] In the cold open, you predicted where Fig's body got the instructions to build a new tail. Read your prediction. [pause] What would you change or add now?
+
+[encouraging] Now I think the instructions came from blank, and the cells became different because blank.
+
+[encouraging] Three questions about how cells become different. [pause] Show what you know on your own: hints are off.
+
+[curious] A person's liver cell and nerve cell look and act very differently. [pause] Which is true about their genes?
+
+The liver cell has extra genes the nerve cell does not.
+
+[gently] Every cell has the same genes; none gets extra.
+
+They have completely different DNA.
+
+[gently] Cells in one body have the same DNA, made by mitosis.
+
+They have the same genes, but use different ones.
+
+[pleased] Same genes in both; each switches on the ones for its job.
+
+The nerve cell has no genes left.
+
+[gently] Every cell keeps all its genes.
+
+[warm] Make this cell into a skin cell.
+
+[pleased] Skin gene on, the others off.
+
+[curious] Why is a muscle cell not a skin cell?
+
+It has the muscle gene switched on and the skin gene switched off.
+
+[pleased] Same genes, different ones switched on.
+
+A mutation turned its skin gene into a muscle gene.
+
+[gently] No mutation is needed: [pause] both genes are in every cell.
+
+It has fewer chromosomes than a skin cell.
+
+[gently] Mitosis gives every cell the same chromosomes.
+
+It came from a different parent cell with different DNA.
+
+[gently] All the cells came from the same lump, with the same DNA.
+
+[warm] Every cell has the same DNA, copied by mitosis. [pause] Cells become bone, muscle or skin by switching on different genes.
+
+[warm] That is how Fig rebuilt her tail. [pause] Next: where this model is wrong.
+
+[curious] An X-shaped chromosome: [pause] how many chromosomes, and how many DNA molecules?
+
+[curious] What does mitosis make?
+
+[curious] Why do most cells on a slide look like they are in interphase?
+
+[curious] How can a bone cell and a skin cell have the same DNA but be different?
+
+[warm] Every model leaves things out. [pause] The card shows what ours simplifies, and what is really true.
+
+[warm] Leaving things out is what makes a model useful: it shows the main idea clearly. [pause] The trick is knowing what was left out.
+
+[curious] Which is a real way our model newt is different from a real newt?
+
+[helpful] Look at the first row of the card.
+
+Real newts have many more chromosomes.
+
+[pleased] Our newt has four to keep the counting simple; real newts have many more.
+
+Real cells divide without copying.
+
+[gently] Real cells copy their chromosomes before mitosis too; the model got that part right.
+
+Real chromosomes are labelled M and P.
+
+[gently] The labels are a model trick. [pause] Real chromosomes are not coloured or labelled.
+
+Real chromosomes come labelled and coloured.
+
+Real mitosis halves the chromosomes.
+
+[gently] Real mitosis keeps the full set, just like the model.
+
+[curious] "Share of cells equals share of time" only works if which is true?
+
+[helpful] Look at the timing row of the card.
+
+Every phase takes the same time.
+
+[gently] If phases took the same time, the counts would be equal; the method is for when they differ.
+
+Cells divide at random, independent times.
+
+[pleased] If cells were in step with each other, a slide would catch them all in one phase.
+
+Phases with more cells are faster.
+
+[gently] More cells means a longer phase, not a faster one.
+
+Cells rest during interphase.
+
+[gently] Interphase cells are busy, and that is not what makes the method work.
+
+[encouraging] Five questions about new situations. [pause] Show what you know on your own: hints, worked steps and sentence starters are off.
+
+[encouraging] Your first answer counts. [pause] The last question asks you to explain in your own words; your teacher will read it.
+
+[warm] This cell comes from a sea star's arm, which is regrowing. [pause] Divide it so both new cells match the parent.
+
+[pleased] Both new cells match the parent.
+
+[curious] You cut your finger. New skin cells fill the cut. [pause] How does their DNA compare with the skin cells next to the cut?
+
+They have half as much DNA.
+
+[gently] Mitosis gives each new cell a full set.
+
+The same DNA as the cells next to them.
+
+[pleased] The new cells were made by mitosis, so they have the same DNA.
+
+New genes for healing were added.
+
+[gently] No genes are added; healing uses the genes every cell already has.
+
+They copy DNA from the blood.
+
+[gently] Each new cell gets its DNA by mitosis from the cell that divided.
+
+[curious] A plant's root cells and leaf cells look very different. [pause] Which is the best explanation?
+
+Root cells lost their leaf genes.
+
+[gently] Root cells keep every gene; the leaf genes are switched off.
+
+Roots and leaves have different DNA.
+
+[gently] A plant's cells all have the same DNA, made by mitosis.
+
+They have the same genes, but different genes are switched on.
+
+[pleased] Same genes everywhere; root and leaf cells switch on different ones.
+
+Sunlight adds new genes to the leaves.
+
+[gently] Light does not add genes; leaf cells use genes they already have.
+
+[curious] Two skin slides: slide X, from a healing wound, has fourteen of thirty-six cells dividing; slide Y, from healthy skin, has two of thirty-six. [pause] Which came from the part that is growing faster?
+
+Slide X.
+
+[pleased] More dividing cells means more mitosis, so faster growth: [pause] healing tissue.
+
+Slide Y.
+
+[gently] Fewer dividing cells means slower growth.
+
+Both are growing at the same rate.
+
+[gently] The counts are very different, so the growth is too.
+
+Neither; skin cells only rest.
+
+[gently] Skin cells divide all the time to replace old ones, faster in a wound.
+
+[warm] In your own words: how can a body rebuild a lost part, like Fig's tail? [pause] Use the words mitosis, DNA and genes.
+
+[warm] You used a model of chromosomes, mitosis and gene switches to explain how a body grows and repairs itself.
+
+[warm] Models leave things out; knowing what they leave out is part of using them well.
+
+[warm] Mitosis builds and repairs Fig, and every cell it makes has the same DNA. [pause] The life cycle shows where that happens.
+
+[warm] The grey half (making eggs and sperm, and fertilisation) is Part B. [pause] Something about it is going to surprise everyone.
+
+[warm] Every cell in Fig's body has the same DNA: [pause] mitosis copies it faithfully, and genes switched on or off make bone, muscle and skin.
+
+[warm] Hold that thought. [pause] In Part B, a DNA test says Fig is not the mother of her own hatchlings.
+
+[warm] Breeding season at Mossbank. [pause] Six hatchlings, one routine DNA test, and a result nobody expected.
+
+[warm] Barty and Fig are the only adults in the breeding tank.
+
+[warm] A DNA profile shows bands. [pause] A parent and a young newt share one band in every marker, because the young newt got half its DNA from each parent.
+
+[warm] Mark every band in Hatchling two's lane that matches a band in Barty's lane.
+
+[teacherly] Find Hatchling two's lane and Barty's lane. [pause] Each lane has two bands in every marker.
+
+[teacherly] Look at marker one. [pause] Hatchling two's lower band sits at the same height as one of Barty's bands: that band matches.
+
+[teacherly] Do the same for every marker. [pause] A father matches once in each marker.
+
+[helpful] Go one marker at a time. [pause] Is either of Hatchling two's bands at the same height as a Barty band?
+
+[helpful] There is exactly one match in every marker: [pause] six in all.
+
+[pleased] One band from Barty in every marker. [pause] Half of Hatchling two's DNA came from him: Barty is the father.
+
+[gently] Some matching bands aren't marked yet. [pause] Check each marker again.
+
+[gently] A marked band doesn't match. [pause] A band only matches if it sits at exactly the same height, in the same marker.
+
+Bands that are close in height count as a match.
+
+[warm] Now mark every band in Hatchling two's lane that matches Fig's tail clip.
+
+[helpful] Compare Hatchling two with Fig's tail clip, one marker at a time.
+
+[pleased] Only one band matches, in marker three. [pause] A mother should match once in every marker, so this test says Fig is not the mother.
+
+[curious] Five of Hatchling two's bands match neither Barty nor Fig's tail clip. [pause] Where must those bands have come from?
+
+From the hatchling's mother, whoever she is.
+
+[pleased] Every hatchling gets half its DNA from its mother. [pause] Those bands are the mother's half.
+
+The hatchling made new DNA for itself.
+
+[gently] Young animals don't make new DNA; they get it all from their parents.
+
+Young animals make new DNA for themselves.
+
+From Barty, but they changed on the way.
+
+[gently] Barty's half already matched, one band per marker. [pause] These are the other half.
+
+All of a hatchling's DNA can come from one parent.
+
+Nowhere: the test must be broken.
+
+[gently] Barty's matches came from the same test, and they worked perfectly.
+
+A surprising result means the test is wrong.
+
+[warm] Tomás thinks someone swapped the eggs. What do you think could explain the test? [pause] Write your best idea.
+
+[encouraging] I think the test says Fig is not the mother because blank.
+
+[warm] The evidence board is empty. [pause] Start with what you already know from Part A.
+
+[curious] What does mitosis make?
+
+[curious] Fig's cells have two pairs of chromosomes. [pause] Where did the two chromosomes of a pair come from?
+
+[curious] An X-shaped chromosome: [pause] how many DNA molecules does it hold?
+
+[curious] A tail cell and a skin cell from Fig: same DNA or different? [pause] Why?
+
+[encouraging] Every body cell has the same DNA, because mitosis copies it exactly. [pause] A hatchling gets half its DNA from each parent.
+
+[encouraging] So if Fig is the mother, Hatchling two should match her in every marker. It doesn't. [pause] Something in that reasoning has to give.
+
+[curious] How much of Hatchling two's DNA came from Barty?
+
+[curious] What does mitosis do to the number of chromosomes?
+
+[curious] What is a homologous pair?
+
+[warm] Watch one of Fig's egg-making cells. [pause] It copies its chromosomes, then divides twice, so each new cell gets one chromosome from every pair.
+
+[warm] Keep an eye on the counts: [pause] four chromosomes in the starting cell, two in each new cell.
+
+[warm] Make one egg from Fig's egg-making cell.
+
+[teacherly] Pair one has two versions: the one from Fig's mother (A, E) and the one from her father (a, e). An egg gets one of them. [pause] Pick either.
+
+[teacherly] Do the same for pair two: [pause] one of B or b.
+
+[teacherly] Check: one chromosome from each pair, two in all. [pause] That is half of Fig's four.
+
+[helpful] An egg gets one chromosome from every pair: [pause] not both, and not none.
+
+[helpful] Fig has two pairs, so an egg has two chromosomes.
+
+[pleased] One from each pair: two chromosomes. [pause] When this egg meets a sperm with two more, the hatchling has four.
+
+[gently] That is all of them: a full set. [pause] If eggs and sperm had full sets, the young would end up with twice as many chromosomes as their parents.
+
+Eggs and sperm get a full set of chromosomes, like body cells.
+
+[gently] This one has both chromosomes of a pair and is missing another pair. [pause] Every pair must send exactly one.
+
+An egg or sperm can get both chromosomes of a pair.
+
+[gently] One pair has no chromosome here. [pause] Every pair must send one, or the young would be missing those genes.
+
+An egg or sperm can leave out a whole pair.
+
+[warm] Make one sperm from Barty's sperm-making cell.
+
+[helpful] Same rule as for eggs: [pause] one chromosome from every pair.
+
+[pleased] A sperm with one chromosome from each pair: [pause] half of Barty's set.
+
+[warm] Which chromosome from each pair goes into an egg is down to chance. [pause] Here, the mother's pair one went with the father's pair two.
+
+[warm] Before they separate, partners swap matching sections. [pause] Look at pair one: each swapped tip has the other parent's paper and gene letter.
+
+[warm] Leaving crossing over aside, how many different eggs can Fig's cell make? [pause] Make every different one.
+
+[helpful] Change one choice at a time: [pause] keep pair one the same and switch pair two.
+
+[helpful] Pair one has two choices, and so does pair two.
+
+[pleased] Four different eggs: two choices for pair one times two choices for pair two. [pause] Every extra pair doubles the number.
+
+[gently] You already made that egg. [pause] Try a different mix.
+
+[warm] After crossing over in pair one, how many different versions of chromosome one can end up in Fig's eggs? ( [pause] (Before: A with E, and a with e.
+
+Two.
+
+[gently] Crossing over adds two new versions: [pause] A with e, and a with E.
+
+Crossing over makes brand-new genes (or makes nothing new).
+
+Four.
+
+[pleased] A with E, a with e, and the two swapped versions: [pause] A with e, and a with E.
+
+One.
+
+[gently] Meiosis doesn't copy one version into every egg; each egg gets one of several.
+
+Meiosis makes identical copies, like mitosis.
+
+Too many to count: it makes brand-new genes.
+
+[gently] Crossing over swaps sections between partners. [pause] It mixes genes that are already there.
+
+[warm] Real newts have about twelve pairs of chromosomes. Leaving crossing over aside, how many different eggs could one newt make? (two times two [pause] (two times two times two ...
+
+Twenty-four.
+
+[gently] Each pair doubles the number; it doesn't add two. [pause] Two multiplied by itself twelve times is four thousand ninety-six.
+
+Each new pair adds two combinations, instead of doubling them.
+
+Four thousand ninety-six.
+
+[pleased] Two choices for each of twelve pairs: [pause] four thousand ninety-six different eggs, before crossing over adds even more.
+
+Twelve.
+
+[gently] Each pair doesn't make its own kind of egg; every egg has one chromosome from every pair.
+
+Each pair of chromosomes makes its own kind of egg.
+
+[warm] An egg (two chromosomes) and a sperm (two) join into one cell with four: a full set again. [pause] In the hatchling, every chromosome from the egg counts as a mother's chromosome.
+
+[warm] Three siblings, three different eggs and sperm: [pause] same parents, different shuffle.
+
+[warm] A moth's egg-making cell has three pairs of chromosomes. [pause] Make one egg.
+
+[pleased] One from each of the three pairs: [pause] three chromosomes, half of the moth's six.
+
+[curious] Two kittens have the same mother and father but look different. [pause] Which is the best explanation?
+
+Each kitten blends its parents in a different amount, like mixing paint.
+
+[gently] Kittens don't get a blend; each gets a full set of chromosomes, one from each pair, from each parent.
+
+Children are a blend of their parents, like mixed paint.
+
+Each kitten came from a different egg and sperm, shuffled differently in meiosis.
+
+[pleased] Meiosis shuffles chromosomes and swaps sections, so every egg and sperm is different.
+
+They got the same chromosomes; food made them look different.
+
+[gently] Siblings don't get the same chromosomes; each egg and sperm carries a different mix.
+
+Children of the same parents get the same chromosomes.
+
+Meiosis copies the parents exactly, so one kitten must have different parents.
+
+[gently] Meiosis halves and shuffles; it doesn't copy. [pause] Different-looking siblings are normal.
+
+[warm] Meiosis halves the chromosomes and shuffles them, so every egg and sperm is one of a kind.
+
+[warm] That shuffle is the first source of new variation: [pause] new combinations of the parents' genes.
+
+[curious] How many chromosomes does one of Fig's eggs have?
+
+[curious] Give one reason why no two eggs are the same.
+
+[curious] What does a cell do to its chromosomes before it divides?
+
+[warm] Mitosis and meiosis start with the same cell. [pause] Predict two ways the new cells will be different.
+
+[encouraging] Mitosis makes blank. [pause] Meiosis makes blank.
+
+[warm] Step through both at once and read the counts under each side.
+
+[warm] Mitosis copies, then divides once. [pause] Meiosis copies, then divides twice, shuffling and swapping along the way.
+
+[curious] Sort each statement: [pause] is it true of mitosis, meiosis, or both?
+
+[helpful] Step through the animation again and read the counts under each side.
+
+[helpful] Only one of them swaps sections and halves the chromosomes. [pause] Both copy first.
+
+Makes two new cells.
+
+Makes four new cells.
+
+The new cells are identical to the parent cell.
+
+Each new cell gets one chromosome from every pair.
+
+The chromosomes are copied first.
+
+Meiosis skips copying the chromosomes.
+
+Partners swap sections of DNA.
+
+Mitosis also swaps sections between partners.
+
+Builds and repairs the body, like Fig's tail.
+
+Makes eggs and sperm.
+
+[pleased] All sorted. [pause] Mitosis copies; meiosis halves and shuffles; both start by copying.
+
+[curious] A cell with six chromosomes (three pairs) goes through meiosis. [pause] How many chromosomes are in each new cell?
+
+Six.
+
+[gently] That would be mitosis. [pause] Meiosis gives each new cell one chromosome from every pair.
+
+Three.
+
+[pleased] One from each of the three pairs: [pause] half the chromosomes.
+
+Twelve.
+
+[gently] Copying makes each chromosome an X, but it is still one chromosome. [pause] Then meiosis halves the number.
+
+Two.
+
+[gently] Each new cell needs one chromosome from every pair, and there are three pairs.
+
+[curious] A skin cell divides to heal a scrape. A cell in an ovary divides to make eggs. [pause] Which statement is true?
+
+Both make cells identical to the parent.
+
+[gently] Eggs are made by meiosis, which halves and shuffles.
+
+Both halve the number of chromosomes.
+
+[gently] Healing uses mitosis, which keeps the full set.
+
+The new skin cells are identical to the parent; the eggs all differ from each other.
+
+[pleased] Mitosis copies (skin); meiosis halves and shuffles (eggs).
+
+The new skin cells all differ; the eggs are identical.
+
+[gently] That is the wrong way round: [pause] mitosis makes identical cells, meiosis makes different ones.
+
+Mitosis makes cells that are all different.
+
+[warm] Look back at your prediction. In your own words: how is meiosis different from mitosis? [pause] Give two differences.
+
+[warm] Mitosis makes two cells identical to the parent: it builds and repairs the body. [pause] Meiosis makes four cells with half the chromosomes, all different: eggs or sperm.
+
+[warm] Both start by copying the chromosomes. [pause] What happens next is the difference.
+
+[curious] What does meiosis make?
+
+[curious] In the DNA test, which adult matched Hatchling two?
+
+[curious] Why do a bone cell and a skin cell from the same newt have the same DNA?
+
+[warm] Each tank shows one way new variation can appear. [pause] Watch where the change happens: in a body cell, or in a cell that makes eggs.
+
+[warm] Run all three tanks. [pause] For each one, find where the change happens and whether it reaches the hatchlings.
+
+[helpful] After each run, find the star: that is where the change happened. [pause] Then follow the arrows to the hatchlings.
+
+[warm] Tank one: meiosis shuffles chromosomes, so every egg is different. [pause] New mixes are passed on.
+
+[warm] Tank two: a copying error in an egg-making cell gave Hatchling five a white tail tip. [pause] Passed on.
+
+[warm] Tank three: UV light changed a patch of skin. Her young had normal skin. [pause] Not passed on.
+
+[pleased] All three tanks are in the evidence locker. [pause] Two kinds of change reached the young; one didn't.
+
+[warm] A change in a body cell, like skin, stays in that newt. [pause] It never reaches the eggs.
+
+[warm] A change in an egg-making or sperm-making cell can end up in the young. [pause] So can the new mixes that meiosis makes.
+
+[curious] Sort each change: [pause] can it be passed on to the young, or not?
+
+[helpful] Ask: [pause] is the change in a cell that makes eggs or sperm?
+
+[helpful] What caused the change doesn't matter. [pause] Where it happened does.
+
+A new mix of chromosomes in an egg (the shuffle).
+
+A copying error in a sperm-making cell.
+
+Changes caused by the environment can never be passed on.
+
+A patch of skin changed by UV light.
+
+Any change in the body gets passed on to the young.
+
+A copying error in a tail cell while the tail regrows.
+
+Strong legs from a newt that swims a lot.
+
+Traits a parent gains during life get passed on.
+
+UV damage to an egg-making cell.
+
+[pleased] All sorted. [pause] Only changes in egg- or sperm-making cells, and new mixes from meiosis, reach the young.
+
+[curious] A fisher gets a sun-damaged patch of skin after years outdoors. [pause] Will their children inherit the change?
+
+Yes: every change in the body is passed on.
+
+[gently] Only changes in cells that make eggs or sperm can be passed on.
+
+Yes, if the change lasts long enough.
+
+[gently] How long it lasts doesn't matter; skin cells never make eggs or sperm.
+
+No: skin cells don't make eggs or sperm.
+
+[pleased] The change is in skin cells, so it stays with the fisher.
+
+No: changes caused by the sun can never be inherited.
+
+[gently] Right answer, wrong reason. [pause] Sun damage to egg- or sperm-making cells could be inherited; here it hit skin.
+
+[curious] A mouse is born with curly fur, though both parents have straight fur and no relative has ever had curly fur. [pause] Which explanation is most likely?
+
+The mother's fur turned curly during her life and she passed it on.
+
+[gently] Changes during a parent's life aren't passed on unless they happen in egg- or sperm-making cells.
+
+Straight fur from two parents blended into curly fur.
+
+[gently] Traits don't blend like paint, and straight plus straight has no curly to blend.
+
+A copying error in an egg-making or sperm-making cell of one parent.
+
+[pleased] A new change in a cell that makes eggs or sperm can show up in the young.
+
+Sun damage to the father's skin cells.
+
+[gently] Skin cells don't make sperm, so their changes stay in the father.
+
+[warm] New variation that can be inherited comes from three places: [pause] new mixes made by meiosis, copying errors in egg- or sperm-making cells, and changes caused by the environment in those cells.
+
+[warm] A change only reaches the young if it is in the cells that make eggs or sperm.
+
+[curious] Which changes can be passed on to the young?
+
+[curious] In meiosis, what does each egg get?
+
+[curious] How exactly does mitosis copy DNA?
+
+[warm] Fig laid the eggs: the camera saw it. The test says she isn't the mother. [pause] Time to test more of Fig.
+
+[warm] Choose which parts of Fig to test. [pause] Test her egg cells and at least one other tissue.
+
+[helpful] Test the egg cells and at least one other part of Fig, then compare each new lane with Hatchling two.
+
+[pleased] Fig's body samples match each other but not Hatchling two. [pause] Her egg cells match Hatchling two in every marker.
+
+[warm] Tail clip: [pause] does not match Hatchling two (Ada ran it twice: same bands both times).
+
+[warm] Skin: the same bands as the tail clip. [pause] Does not match Hatchling two.
+
+[warm] Blood: the same bands as the tail clip. [pause] Does not match Hatchling two.
+
+[warm] Egg cells: [pause] a match for Hatchling two in every marker (run twice: same result).
+
+[curious] Which of Fig's samples could have come from the hatchlings' mother?
+
+The tail clip.
+
+[gently] The tail clip shares only one band with Hatchling two.
+
+Every cell in one body always has the same DNA.
+
+The blood.
+
+[gently] Blood has the same bands as the tail: no match.
+
+The egg cells.
+
+[pleased] The egg cells match Hatchling two in every marker.
+
+None: the eggs must have been swapped.
+
+[gently] Fig's own egg cells match. [pause] No swap is needed to explain it.
+
+The eggs must have come from another newt.
+
+[warm] Fig's body and Fig's egg cells have different DNA.
+
+[warm] Long before Fig hatched, two embryos fused into one. [pause] Each line of cells kept copying itself exactly, by mitosis.
+
+[warm] Line one built her tail, skin and blood. [pause] Line two built the cells that make her eggs, so only line two reaches the hatchlings.
+
+[curious] Why did the tail-clip test say Fig was not the mother?
+
+The DNA machine made a mistake.
+
+[gently] Ada ran the tail twice and got the same bands; skin and blood agree too.
+
+One mutation changed the hatchlings' DNA.
+
+[gently] One copying error changes one place; Hatchling two differs in five of six markers.
+
+One mutation can explain many differences at once.
+
+Her tail was built by a different cell line than her eggs.
+
+[pleased] The tail comes from line one; her eggs come from line two.
+
+Someone swapped the eggs.
+
+[gently] Fig's own egg cells match the hatchlings, and the camera saw her lay them.
+
+[curious] A chimera cat's fur is made by one cell line and its eggs by another. [pause] To find out what its kittens could inherit, which sample should you test?
+
+Its fur.
+
+[gently] Fur comes from the other line, which the kittens don't inherit.
+
+Its blood.
+
+[gently] Blood could come from either line; only the egg-making line is inherited.
+
+Cells from its egg-making tissue.
+
+[pleased] Only the egg-making line passes DNA to the kittens.
+
+Any sample: all its cells have the same DNA.
+
+[gently] In a chimera, the two cell lines have different DNA.
+
+[warm] Fig is a chimera: one body, two cell lines with different DNA. [pause] Mitosis copied each line faithfully.
+
+[warm] Only the line that makes her eggs is inherited. [pause] The tail clip just sampled the wrong Fig.
+
+[curious] What is a chimera?
+
+[curious] Which of Fig's samples matched the hatchlings?
+
+[curious] What does mitosis do to the DNA in each new cell?
+
+[warm] Here is your evidence locker: [pause] the cards you filed in the lab and the tissue tests.
+
+[warm] A strong argument has a claim, the evidence for it, and the reasoning that links them. [pause] Then it answers the other side.
+
+[warm] Write your claim: is Fig the hatchlings' mother? [pause] Add two pieces of evidence from the locker.
+
+[encouraging] I claim that blank. One piece of evidence is blank. Another is blank. [pause] This shows blank because blank.
+
+[curious] Tomás still says someone swapped the eggs. [pause] Which evidence answers him best?
+
+The hatchlings live in Fig's tank.
+
+[gently] Being in Fig's tank doesn't show where the eggs came from.
+
+Two things that happen together must cause each other.
+
+Barty is the father.
+
+[gently] Barty matching says nothing about who the mother is.
+
+If one parent matches, the other must too.
+
+Camera footage shows Fig laying these eggs, and her egg cells match them.
+
+[pleased] Direct evidence: [pause] she was seen laying them, and her egg-cell DNA matches.
+
+Fig doesn't seem upset.
+
+[gently] How a newt acts isn't evidence about DNA.
+
+How someone acts or seems counts as evidence.
+
+[curious] Noor wonders if the DNA machine made a mistake. [pause] Which evidence answers her best?
+
+Ada ran the tests again and got the same bands each time.
+
+[pleased] Repeat runs that agree make a machine error very unlikely.
+
+Surprising results are usually mistakes.
+
+[gently] A surprising result is a reason to repeat the test, not to throw it out.
+
+Barty's result was right, so Fig's must be too.
+
+[gently] One result being right doesn't prove another one.
+
+Ada is very careful.
+
+[gently] Trusting a person isn't the same as evidence; repeat runs are.
+
+[curious] Someone suggests that one mutation in Fig's eggs changed their DNA. [pause] Which evidence answers this best?
+
+Mutations can change anything.
+
+[gently] One copying error changes one place in the DNA, not a whole profile.
+
+Fig's tail regrew, so her DNA must have changed.
+
+[gently] Regrowth is mitosis, which copies DNA exactly.
+
+Hatchling two differs from Fig's tail in five of six markers: far too many for one copying error.
+
+[pleased] Five markers differ. [pause] One mutation can't explain that; a second cell line can.
+
+The test is broken.
+
+[gently] Repeat runs gave the same bands.
+
+[curious] The hatchlings hatched in the same week the old UV lamp was repaired. [pause] Does that show the lamp changed their DNA?
+
+Yes: they happened at the same time, so the lamp caused it.
+
+[gently] Two things happening together doesn't show that one caused the other.
+
+No: two things happening at the same time doesn't show that one caused the other.
+
+[pleased] You would need evidence of how the lamp could have changed them. [pause] The DNA tests already explain the result.
+
+No: UV light can never change DNA.
+
+[gently] UV can change DNA (Tank three). [pause] The point is that timing alone isn't evidence.
+
+Yes: if the mother sat under the lamp, the young inherit it.
+
+[gently] UV on her skin wouldn't reach the young, and timing alone shows nothing.
+
+[warm] Write your full argument for Tomás. [pause] Make a claim, give evidence, explain your reasoning, and answer at least one counterclaim.
+
+[warm] Fig is the mother. [pause] Her egg-making cells carry a second cell line, and that is the DNA the hatchlings inherited.
+
+[warm] Good evidence answers each counterclaim directly: [pause] the camera, the repeat runs, and the number of differences.
+
+[warm] Fig's eggs come from the cell line of her fused twin. [pause] The hatchlings are, genetically, her twin's young: her nieces and nephews.
+
+[warm] Both halves are filled in now: [pause] meiosis makes eggs and sperm, fertilisation joins them, and mitosis builds the body.
+
+[warm] Chimeras happen in other animals too, including people. [pause] Usually nobody knows, unless a DNA test gives a surprising answer, just like Fig's.
+
+[encouraging] You solved the mystery with evidence: [pause] DNA profiles, the variation lab, and how meiosis and mitosis work.
+
+[encouraging] One last step: [pause] the checkpoint.
+
+[curious] Why does a regrown tail have the same DNA as the rest of the newt?
+
+[curious] How many chromosomes does an egg get, compared with a body cell?
+
+[curious] Name three sources of new variation that can be passed on.
+
+[encouraging] Five questions about new situations. [pause] Work on your own: hints, worked steps and sentence starters are off.
+
+[encouraging] Your first answer counts. [pause] The last question asks you to make a claim; your teacher will read it.
+
+[warm] A frog's sperm-making cell has three pairs of chromosomes. [pause] Make one sperm.
+
+[pleased] One chromosome from each of the three pairs: [pause] half of the frog's six.
+
+[curious] Two sisters (not twins) have the same parents, but their DNA is different. [pause] Why?
+
+Each came from a different egg and sperm, each with its own shuffle.
+
+[pleased] Meiosis makes every egg and sperm different.
+
+The older sister's DNA changed as she grew up.
+
+[gently] Growing up uses mitosis, which copies DNA exactly.
+
+Their DNA is really the same; tests can't tell them apart.
+
+[gently] Siblings get different mixes; tests can tell them apart.
+
+Each got a different blend of their parents, like paint.
+
+[gently] Children get whole chromosomes, one from each pair, not a blend.
+
+[curious] Which of these changes could a lizard pass on to its young?
+
+A tail broken off by a cat.
+
+A copying error in a cell that makes eggs.
+
+A sunburned patch of skin.
+
+A new mix of chromosomes made in meiosis.
+
+[pleased] All sorted: [pause] only changes in egg- or sperm-making cells, and new mixes, reach the young.
+
+[curious] A chemical in a pond damages the DNA in a newt's sperm-making cells. [pause] Could the change appear in its young?
+
+Yes: sperm-making cells make the sperm that become the young.
+
+[pleased] A change in sperm-making cells can be carried into a sperm and then the young.
+
+No: changes caused by the environment are never inherited.
+
+[gently] The cause doesn't matter; where the change happens does.
+
+Only if the newt lives in the pond for a long time.
+
+[gently] Time in the pond doesn't decide it; whether the sperm carry the change does.
+
+Yes, and so will every change in its skin.
+
+[gently] Skin changes stay in the newt.
+
+[warm] Two brown rabbits have eight young. One is white, and no rabbit in the family has ever been white. [pause] Make a claim about where this new variation came from, and support it with evidence and reasoning.
+
+[warm] You explained where new, inheritable variation comes from: [pause] new mixes in meiosis, copying errors, and changes caused by the environment in egg- or sperm-making cells.
+
+[warm] And you know why a change has to be in those cells to be passed on.

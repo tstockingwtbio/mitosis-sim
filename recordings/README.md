@@ -12,7 +12,7 @@ Use the same voice and settings for everything.
 
 ## Where to save the downloads
 
-- The whole script in one take: save it as `building/takes/all.mp3`.
+- The whole script: save the first download as `building/takes/part-01.mp3`. ElevenLabs may stop partway; that's fine. After `npm run audio:split`, paste `building/next-part.txt` (exactly the lines still to record, starting with any line that was cut off) and save that download as `part-02.mp3`, and so on.
 - Batches: save each as `building/takes/batch-01.mp3`, `batch-02.mp3` and so on, matching the batch number.
 
 WAV, M4A and OGG work too. The `takes` folder isn't uploaded to GitHub; only the cut clips are.

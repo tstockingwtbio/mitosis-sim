@@ -183,11 +183,14 @@ export function placeLines(lines, heardWords, silences = []) {
   }
   // Cut points. Whisper's word times can be a few tenths of a second off, so
   // cut in the middle of the real silence between two lines when there is one.
+  // The silence nearest the midpoint between two lines (not the longest one: a
+  // one-word line sits between two silences, and the longest may be on its far side).
   const gapCut = (from, to) => {
-    const near = silences.filter((s) => s.end > from - 0.35 && s.start < to + 0.35);
+    const centre = (from + to) / 2;
+    const near = silences.filter((s) => s.end > from - 0.6 && s.start < to + 0.6);
     if (!near.length) return null;
-    const best = near.reduce((a, b) => (b.end - b.start > a.end - a.start ? b : a));
-    return (best.start + best.end) / 2;
+    const mid = (s) => (s.start + s.end) / 2;
+    return mid(near.reduce((a, b) => (Math.abs(mid(b) - centre) < Math.abs(mid(a) - centre) ? b : a)));
   };
   placed.forEach((p, k) => {
     if (p.start === undefined) return;
@@ -200,6 +203,11 @@ export function placeLines(lines, heardWords, silences = []) {
     // Keep a lead-in and tail of silence, at most this long.
     p.cutStart = Math.max(p.cutStart, p.start - 0.4);
     p.cutEnd = Math.min(p.cutEnd, p.end + 0.6);
+    // A clip shorter than its own words means the cuts went wrong: fall back to Whisper's times.
+    if (p.cutEnd - p.cutStart < Math.max(0.25, (p.end - p.start) * 0.8)) {
+      p.cutStart = Math.min(p.cutStart, Math.max(0, p.start - 0.15));
+      p.cutEnd = Math.max(p.cutEnd, p.end + 0.3);
+    }
   });
   return placed;
 }
@@ -254,6 +262,41 @@ function cut(take, p) {
   if (r.status !== 0) throw new Error(`ffmpeg failed on ${p.file}`);
 }
 
+/**
+ * Whisper sometimes skips a few words on a long take. For each run of lines
+ * it couldn't place between two lines it did place, listen again to just
+ * that stretch, which usually hears them.
+ */
+function retryGaps(take, placed, silences) {
+  let k = 0;
+  while (k < placed.length) {
+    if (placed[k].ok) {
+      k++;
+      continue;
+    }
+    let end = k;
+    while (end < placed.length && !placed[end].ok) end++;
+    const before = placed[k - 1];
+    const after = placed[end];
+    if (before?.ok && after?.ok && after.cutStart - before.cutEnd < 90) {
+      const from = before.cutEnd;
+      const to = after.cutStart;
+      const seg = path.join(path.dirname(take), `.retry-${from.toFixed(2)}-${to.toFixed(2)}.wav`);
+      spawnSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-ss', from.toFixed(3), '-t', (to - from).toFixed(3), '-i', take, seg]);
+      const words = transcribe(seg).map((w) => ({ ...w, start: w.start + from, end: w.end + from }));
+      fs.rmSync(seg, { force: true });
+      const again = placeLines(placed.slice(k, end), words, silences);
+      again.forEach((p, i) => {
+        if (!p.ok) return;
+        p.cutStart = Math.max(p.cutStart, from);
+        p.cutEnd = Math.min(p.cutEnd, to);
+        placed[k + i] = p;
+      });
+    }
+    k = end;
+  }
+}
+
 function main() {
   const manifestPath = path.join(dir, 'manifest.json');
   if (!fs.existsSync(manifestPath)) {
@@ -265,23 +308,62 @@ function main() {
   const report = [];
   let written = 0;
   let flagged = 0;
-  // One recording of the whole script (all-lines.txt) saved as takes/all.mp3 replaces the batches.
-  const jobs = takeFor('all') && !only ? [{ name: 'all', lines: manifest.batches.flatMap((b) => b.lines) }] : manifest.batches;
-  for (const batch of jobs) {
-    if (only && batch.name !== `batch-${String(only).padStart(2, '0')}`) continue;
-    const take = takeFor(batch.name);
-    if (!take) {
-      report.push({ batch: batch.name, missing: true, lines: batch.lines.length });
-      continue;
+  const allLines = manifest.batches.flatMap((b) => b.lines);
+  // The whole script in long takes: all.mp3 (or part-01.mp3), then part-02.mp3 and on,
+  // each carrying on from where the one before stopped.
+  const parts = ['all', ...Array.from({ length: 99 }, (_, i) => `part-${String(i + 1).padStart(2, '0')}`)].filter((n) => takeFor(n));
+  let notRecorded = [];
+  if (parts.length && !only) {
+    let cursor = 0;
+    for (const name of parts) {
+      if (cursor >= allLines.length) break;
+      const take = takeFor(name);
+      const lines = allLines.slice(cursor);
+      console.log(`${name}: carries on from line ${cursor + 1} of ${allLines.length}`);
+      const silences = findSilences(take);
+      const placed = placeLines(lines, transcribe(take), silences);
+      retryGaps(take, placed, silences);
+      const lastOk = placed.map((p) => p.ok).lastIndexOf(true);
+      if (lastOk < 0) {
+        console.log(`  no script lines found in ${path.basename(take)}: is it the right take?`);
+        continue;
+      }
+      // Lines up to the last one found are this take's; the next take starts right after
+      // (including a line this take cut off partway through).
+      const mine = placed.slice(0, lastOk + 1);
+      for (const p of mine) {
+        if (p.ok && !dry) cut(take, p);
+        if (p.ok) written++;
+        else flagged++;
+      }
+      report.push({ batch: name, placed: mine });
+      cursor += lastOk + 1;
     }
-    console.log(`${batch.name}: ${batch.lines.length} lines`);
-    const placed = placeLines(batch.lines, transcribe(take), findSilences(take));
-    for (const p of placed) {
-      if (p.ok && !dry) cut(take, p);
-      if (p.ok) written++;
-      else flagged++;
+    notRecorded = allLines.slice(cursor);
+    // The script for the next take: exactly the lines no take has reached yet.
+    const nextName = `part-${String(parts.length + 1).padStart(2, '0')}`;
+    if (notRecorded.length) fs.writeFileSync(path.join(dir, 'next-part.txt'), notRecorded.map((l) => l.text).join('\n\n') + '\n');
+    else fs.rmSync(path.join(dir, 'next-part.txt'), { force: true });
+    notRecorded.nextName = nextName;
+  } else {
+    for (const batch of manifest.batches) {
+      if (only && batch.name !== `batch-${String(only).padStart(2, '0')}`) continue;
+      const take = takeFor(batch.name);
+      if (!take) {
+        report.push({ batch: batch.name, missing: true, lines: batch.lines.length });
+        continue;
+      }
+      console.log(`${batch.name}: ${batch.lines.length} lines`);
+      const silences = findSilences(take);
+      const placed = placeLines(batch.lines, transcribe(take), silences);
+      retryGaps(take, placed, silences);
+      for (const p of placed) {
+        if (p.ok && !dry) cut(take, p);
+        if (p.ok) written++;
+        else flagged++;
+      }
+      report.push({ batch: batch.name, placed });
     }
-    report.push({ batch: batch.name, placed });
   }
 
   const rows = [];
@@ -292,14 +374,17 @@ function main() {
     }
     for (const p of r.placed)
       rows.push(
-        `| ${r.batch} | \`${p.file}\` | ${p.ok ? 'ok' : `**check:** ${p.why}`} | ${Math.round(p.ratio * 100)}% | ${p.start !== undefined ? `${p.cutStart.toFixed(2)}–${p.cutEnd.toFixed(2)} s` : ''} |`,
+        `| ${r.batch} | \`${p.file}\` | ${p.ok ? 'ok' : p.notRecorded ? 'not recorded yet' : `**check:** ${p.why}`} | ${Math.round(p.ratio * 100)}% | ${p.start !== undefined ? `${p.cutStart.toFixed(2)}–${p.cutEnd.toFixed(2)} s` : ''} |`,
       );
   }
   const flaggedList = report.flatMap((r) => (r.placed ?? []).filter((p) => !p.ok));
   const md = [
     `# Recording report (${level})`,
     '',
-    `Made by \`npm run audio:split\`. ${written} lines ${dry ? 'would be' : 'were'} saved to ${outDir}; ${flagged} need checking.`,
+    `Made by \`npm run audio:split\`. ${written} lines ${dry ? 'would be' : 'were'} saved to ${outDir}; ${flagged} need checking; ${notRecorded.length} are not in the take yet.`,
+    notRecorded.length
+      ? `\n**Next:** paste \`${dir.replace(/\\/g, '/')}/next-part.txt\` (${notRecorded.length} lines) into ElevenLabs and save the download as \`takes/${notRecorded.nextName}.mp3\`. It starts: "${notRecorded[0].text.slice(0, 90)}"`
+      : '',
     '',
     flaggedList.length ? '## Regenerate these lines on their own' : '',
     flaggedList.length ? 'Make each one in ElevenLabs by itself and save it straight to public/audio/txt/ with the file name shown.' : '',
@@ -314,7 +399,7 @@ function main() {
     '',
   ].join('\n');
   fs.writeFileSync(path.join(dir, 'report.md'), md);
-  console.log(`${written} lines ${dry ? 'would be' : ''} saved, ${flagged} to check. See ${path.join(dir, 'report.md')}`);
+  console.log(`${written} lines ${dry ? 'would be ' : ''}saved, ${flagged} to check, ${notRecorded.length} not in the take yet. See ${path.join(dir, 'report.md')}`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
