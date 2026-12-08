@@ -12,7 +12,7 @@ Anything without a recording is read by the browser's built-in voice, so nothing
 ## Summary
 
 - Story narration: 39 of 39 recorded.
-- Panel text, Building (English): 660 of 732 recorded; **72 needed**.
+- Panel text, Building (English): 732 of 732 recorded; **0 needed**.
 - Panel text, Beginning (English): 0 of 516 recorded; **516 needed**. Only used when a student picks the Beginning support level in English.
 
 Building lines are written for ElevenLabs v3 with direction tags (from scripts/recording-tags.json), following the bible's tag rules: paste them in as they are. A few words are spelled out where a voice would misread a symbol (blank, divided by, capital A and small a); the captions on screen do not change. Beginning lines have no tags: record them slowly, as written.
@@ -236,7 +236,7 @@ Building lines are written for ElevenLabs v3 with direction tags (from scripts/r
 | ✓ recorded | `mm_txt_mis-interphaseResting_en_building.mp3` | Interphase is a resting phase. | A2b · A2b-s08 (A2b-I2) mix-up |
 | ✓ recorded | `mm_txt_A2b-GF-prompt_en_building.mp3` | [curious] A chemical stops cells from moving past metaphase. [pause] After a few hours, what happens to the counts on a slide? | A2b · A2b-s08 (A2b-I2-GF, Go further) |
 | ✓ recorded | `mm_txt_A2b-GF-hint_en_building.mp3` | [helpful] Cells keep arriving at metaphase, but none leave. | A2b · A2b-s08 (A2b-I2-GF, Go further) hint |
-| **needed** | `mm_txt_A2b-GF-optPile_en_building.mp3` | Metaphase cells pile up, and anaphase and telophase cells disappear. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
+| ✓ recorded | `mm_txt_A2b-GF-optPile_en_building.mp3` | Metaphase cells pile up, and anaphase and telophase cells disappear. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
 | ✓ recorded | `mm_txt_A2b-GF-fbPile_en_building.mp3` | [pleased] Cells flow into metaphase and get stuck, so they pile up there. [pause] Controlling when cells move on is how bodies control growth. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
 | ✓ recorded | `mm_txt_A2b-GF-optNone_en_building.mp3` | Nothing changes; each phase is separate. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
 | ✓ recorded | `mm_txt_A2b-GF-fbNone_en_building.mp3` | [gently] The phases are connected: [pause] blocking one backs up the cells behind it. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
@@ -486,7 +486,7 @@ Building lines are written for ElevenLabs v3 with direction tags (from scripts/r
 | ✓ recorded | `mm_txt_mis-b-gamete-missing-pair_en_building.mp3` | An egg or sperm can leave out a whole pair. | B2 · B2-s03 (B2-G1) mix-up |
 | ✓ recorded | `mm_txt_B2-I1-prompt_en_building.mp3` | [warm] Make one sperm from Barty's sperm-making cell. | B2 · B2-s04 (B2-I1) |
 | ✓ recorded | `mm_txt_B2-I1-hint1_en_building.mp3` | [helpful] Same rule as for eggs: [pause] one chromosome from every pair. | B2 · B2-s04 (B2-I1) hint |
-| **needed** | `mm_txt_B2-I1-fb-correct_en_building.mp3` | [pleased] A sperm with one chromosome from each pair: [pause] half of Barty's set. | B2 · B2-s04 (B2-I1) feedback |
+| ✓ recorded | `mm_txt_B2-I1-fb-correct_en_building.mp3` | [pleased] A sperm with one chromosome from each pair: [pause] half of Barty's set. | B2 · B2-s04 (B2-I1) feedback |
 | ✓ recorded | `mm_txt_B2-shuffle-body1_en_building.mp3` | [warm] Which chromosome from each pair goes into an egg is down to chance. [pause] Here, the mother's pair one went with the father's pair two. | B2 · B2-s05 |
 | ✓ recorded | `mm_txt_B2-shuffle-body2_en_building.mp3` | [warm] Before they separate, partners swap matching sections. [pause] Look at pair one: each swapped tip has the other parent's paper and gene letter. | B2 · B2-s05 |
 | ✓ recorded | `mm_txt_B2-I2-prompt_en_building.mp3` | [warm] Leaving crossing over aside, how many different eggs can Fig's cell make? [pause] Make every different one. | B2 · B2-s06 (B2-I2) |
@@ -499,8 +499,8 @@ Building lines are written for ElevenLabs v3 with direction tags (from scripts/r
 | ✓ recorded | `mm_txt_B2-I3-fb-two_en_building.mp3` | [gently] Crossing over adds two new versions: [pause] A with e, and a with E. | B2 · B2-s07 (B2-I3) choice feedback |
 | ✓ recorded | `mm_txt_mis-b-crossing-over-new-genes_en_building.mp3` | Crossing over makes brand-new genes (or makes nothing new). | B2 · B2-s07 (B2-I3) mix-up |
 | ✓ recorded | `mm_txt_B2-I3-opt-four_en_building.mp3` | Four. | B2 · B2-s07 (B2-I3) choice |
-| **needed** | `mm_txt_B2-I3-fb-four_en_building.mp3` | [pleased] A with E, a with e, and the two swapped versions: [pause] A with e, and a with E. | B2 · B2-s07 (B2-I3) choice feedback |
-| **needed** | `mm_txt_B2-I3-opt-one_en_building.mp3` | One. | B2 · B2-s07 (B2-I3) choice |
+| ✓ recorded | `mm_txt_B2-I3-fb-four_en_building.mp3` | [pleased] A with E, a with e, and the two swapped versions: [pause] A with e, and a with E. | B2 · B2-s07 (B2-I3) choice feedback |
+| ✓ recorded | `mm_txt_B2-I3-opt-one_en_building.mp3` | One. | B2 · B2-s07 (B2-I3) choice |
 | ✓ recorded | `mm_txt_B2-I3-fb-one_en_building.mp3` | [gently] Meiosis doesn't copy one version into every egg; each egg gets one of several. | B2 · B2-s07 (B2-I3) choice feedback |
 | ✓ recorded | `mm_txt_mis-b-meiosis-is-copy_en_building.mp3` | Meiosis makes identical copies, like mitosis. | B2 · B2-s07 (B2-I3) mix-up |
 | ✓ recorded | `mm_txt_B2-I3-opt-new_en_building.mp3` | Too many to count: it makes brand-new genes. | B2 · B2-s07 (B2-I3) choice |
@@ -586,73 +586,73 @@ Building lines are written for ElevenLabs v3 with direction tags (from scripts/r
 | ✓ recorded | `mm_txt_B4-lab-fb-done_en_building.mp3` | [pleased] All three tanks are in the evidence locker. [pause] Two kinds of change reached the young; one didn't. | B4 · B4-s03 (B4-L1) feedback |
 | ✓ recorded | `mm_txt_B4-rule-body1_en_building.mp3` | [warm] A change in a body cell, like skin, stays in that newt. [pause] It never reaches the eggs. | B4 · B4-s04 |
 | ✓ recorded | `mm_txt_B4-rule-body2_en_building.mp3` | [warm] A change in an egg-making or sperm-making cell can end up in the young. [pause] So can the new mixes that meiosis makes. | B4 · B4-s04 |
-| **needed** | `mm_txt_B4-G1-prompt_en_building.mp3` | [curious] Sort each change: [pause] can it be passed on to the young, or not? | B4 · B4-s05 (B4-G1) |
-| **needed** | `mm_txt_B4-G1-hint1_en_building.mp3` | [helpful] Ask: [pause] is the change in a cell that makes eggs or sperm? | B4 · B4-s05 (B4-G1) hint |
-| **needed** | `mm_txt_B4-G1-hint2_en_building.mp3` | [helpful] What caused the change doesn't matter. [pause] Where it happened does. | B4 · B4-s05 (B4-G1) hint |
-| **needed** | `mm_txt_B4-G1-item-mix_en_building.mp3` | A new mix of chromosomes in an egg (the shuffle). | B4 · B4-s05 (B4-G1) card |
-| **needed** | `mm_txt_B4-G1-item-sperm_en_building.mp3` | A copying error in a sperm-making cell. | B4 · B4-s05 (B4-G1) card |
-| **needed** | `mm_txt_mis-b-environment-never-inherited_en_building.mp3` | Changes caused by the environment can never be passed on. | B4 · B4-s05 (B4-G1) mix-up |
-| **needed** | `mm_txt_B4-G1-item-uv_en_building.mp3` | A patch of skin changed by UV light. | B4 · B4-s05 (B4-G1) card |
-| **needed** | `mm_txt_mis-b-all-changes-inherited_en_building.mp3` | Any change in the body gets passed on to the young. | B4 · B4-s05 (B4-G1) mix-up |
-| **needed** | `mm_txt_B4-G1-item-tail_en_building.mp3` | A copying error in a tail cell while the tail regrows. | B4 · B4-s05 (B4-G1) card |
-| **needed** | `mm_txt_B4-G1-item-legs_en_building.mp3` | Strong legs from a newt that swims a lot. | B4 · B4-s05 (B4-G1) card |
-| **needed** | `mm_txt_mis-b-acquired-traits_en_building.mp3` | Traits a parent gains during life get passed on. | B4 · B4-s05 (B4-G1) mix-up |
-| **needed** | `mm_txt_B4-G1-item-uvgerm_en_building.mp3` | UV damage to an egg-making cell. | B4 · B4-s05 (B4-G1) card |
-| **needed** | `mm_txt_B4-G1-fb-correct_en_building.mp3` | [pleased] All sorted. [pause] Only changes in egg- or sperm-making cells, and new mixes from meiosis, reach the young. | B4 · B4-s05 (B4-G1) feedback |
-| **needed** | `mm_txt_B4-I1-prompt_en_building.mp3` | [curious] A fisher gets a sun-damaged patch of skin after years outdoors. [pause] Will their children inherit the change? | B4 · B4-s06 (B4-I1) |
-| **needed** | `mm_txt_B4-I1-opt-all_en_building.mp3` | Yes: every change in the body is passed on. | B4 · B4-s06 (B4-I1) choice |
-| **needed** | `mm_txt_B4-I1-fb-all_en_building.mp3` | [gently] Only changes in cells that make eggs or sperm can be passed on. | B4 · B4-s06 (B4-I1) choice feedback |
-| **needed** | `mm_txt_B4-I1-opt-long_en_building.mp3` | Yes, if the change lasts long enough. | B4 · B4-s06 (B4-I1) choice |
-| **needed** | `mm_txt_B4-I1-fb-long_en_building.mp3` | [gently] How long it lasts doesn't matter; skin cells never make eggs or sperm. | B4 · B4-s06 (B4-I1) choice feedback |
-| **needed** | `mm_txt_B4-I1-opt-skin_en_building.mp3` | No: skin cells don't make eggs or sperm. | B4 · B4-s06 (B4-I1) choice |
-| **needed** | `mm_txt_B4-I1-fb-skin_en_building.mp3` | [pleased] The change is in skin cells, so it stays with the fisher. | B4 · B4-s06 (B4-I1) choice feedback |
-| **needed** | `mm_txt_B4-I1-opt-never_en_building.mp3` | No: changes caused by the sun can never be inherited. | B4 · B4-s06 (B4-I1) choice |
-| **needed** | `mm_txt_B4-I1-fb-never_en_building.mp3` | [gently] Right answer, wrong reason. [pause] Sun damage to egg- or sperm-making cells could be inherited; here it hit skin. | B4 · B4-s06 (B4-I1) choice feedback |
-| **needed** | `mm_txt_B4-C1-prompt_en_building.mp3` | [curious] A mouse is born with curly fur, though both parents have straight fur and no relative has ever had curly fur. [pause] Which explanation is most likely? | B4 · B4-s07 (B4-C1) |
-| **needed** | `mm_txt_B4-C1-opt-learned_en_building.mp3` | The mother's fur turned curly during her life and she passed it on. | B4 · B4-s07 (B4-C1) choice |
-| **needed** | `mm_txt_B4-C1-fb-learned_en_building.mp3` | [gently] Changes during a parent's life aren't passed on unless they happen in egg- or sperm-making cells. | B4 · B4-s07 (B4-C1) choice feedback |
-| **needed** | `mm_txt_B4-C1-opt-blend_en_building.mp3` | Straight fur from two parents blended into curly fur. | B4 · B4-s07 (B4-C1) choice |
-| **needed** | `mm_txt_B4-C1-fb-blend_en_building.mp3` | [gently] Traits don't blend like paint, and straight plus straight has no curly to blend. | B4 · B4-s07 (B4-C1) choice feedback |
-| **needed** | `mm_txt_B4-C1-opt-copy_en_building.mp3` | A copying error in an egg-making or sperm-making cell of one parent. | B4 · B4-s07 (B4-C1) choice |
-| **needed** | `mm_txt_B4-C1-fb-copy_en_building.mp3` | [pleased] A new change in a cell that makes eggs or sperm can show up in the young. | B4 · B4-s07 (B4-C1) choice feedback |
-| **needed** | `mm_txt_B4-C1-opt-skin_en_building.mp3` | Sun damage to the father's skin cells. | B4 · B4-s07 (B4-C1) choice |
-| **needed** | `mm_txt_B4-C1-fb-skin_en_building.mp3` | [gently] Skin cells don't make sperm, so their changes stay in the father. | B4 · B4-s07 (B4-C1) choice feedback |
-| **needed** | `mm_txt_B4-end-body1_en_building.mp3` | [warm] New variation that can be inherited comes from three places: [pause] new mixes made by meiosis, copying errors in egg- or sperm-making cells, and changes caused by the environment in those cells. | B4 · B4-s08 |
-| **needed** | `mm_txt_B4-end-body2_en_building.mp3` | [warm] A change only reaches the young if it is in the cells that make eggs or sperm. | B4 · B4-s08 |
-| **needed** | `mm_txt_B5-R1-prompt_en_building.mp3` | [curious] Which changes can be passed on to the young? | B5 · B5-s01 (B5-R1) |
-| **needed** | `mm_txt_B5-R2-prompt_en_building.mp3` | [curious] In meiosis, what does each egg get? | B5 · B5-s01 (B5-R2) |
-| **needed** | `mm_txt_B5-R3-prompt_en_building.mp3` | [curious] How exactly does mitosis copy DNA? | B5 · B5-s01 (B5-R3) |
-| **needed** | `mm_txt_B5-night-body_en_building.mp3` | [warm] Fig laid the eggs: the camera saw it. The test says she isn't the mother. [pause] Time to test more of Fig. | B5 · B5-s02 |
-| **needed** | `mm_txt_B5-T1-prompt_en_building.mp3` | [warm] Choose which parts of Fig to test. [pause] Test her egg cells and at least one other tissue. | B5 · B5-s03 (B5-T1) |
-| **needed** | `mm_txt_B5-T1-hint1_en_building.mp3` | [helpful] Test the egg cells and at least one other part of Fig, then compare each new lane with Hatchling two. | B5 · B5-s03 (B5-T1) hint |
-| **needed** | `mm_txt_B5-T1-fb-correct_en_building.mp3` | [pleased] Fig's body samples match each other but not Hatchling two. [pause] Her egg cells match Hatchling two in every marker. | B5 · B5-s03 (B5-T1) feedback |
-| **needed** | `mm_txt_gel-result-figTail_en_building.mp3` | [warm] Tail clip: [pause] does not match Hatchling two (Ada ran it twice: same bands both times). | B5 · B5-s03 (B5-T1) test result |
-| **needed** | `mm_txt_gel-result-figSkin_en_building.mp3` | [warm] Skin: the same bands as the tail clip. [pause] Does not match Hatchling two. | B5 · B5-s03 (B5-T1) test result |
-| **needed** | `mm_txt_gel-result-figBlood_en_building.mp3` | [warm] Blood: the same bands as the tail clip. [pause] Does not match Hatchling two. | B5 · B5-s03 (B5-T1) test result |
-| **needed** | `mm_txt_gel-result-figEggs_en_building.mp3` | [warm] Egg cells: [pause] a match for Hatchling two in every marker (run twice: same result). | B5 · B5-s03 (B5-T1) test result |
-| **needed** | `mm_txt_B5-I1-prompt_en_building.mp3` | [curious] Which of Fig's samples could have come from the hatchlings' mother? | B5 · B5-s04 (B5-I1) |
-| **needed** | `mm_txt_B5-I1-opt-tail_en_building.mp3` | The tail clip. | B5 · B5-s04 (B5-I1) choice |
-| **needed** | `mm_txt_B5-I1-fb-tail_en_building.mp3` | [gently] The tail clip shares only one band with Hatchling two. | B5 · B5-s04 (B5-I1) choice feedback |
-| **needed** | `mm_txt_mis-b-dna-same-everywhere_en_building.mp3` | Every cell in one body always has the same DNA. | B5 · B5-s04 (B5-I1) mix-up |
-| **needed** | `mm_txt_B5-I1-opt-blood_en_building.mp3` | The blood. | B5 · B5-s04 (B5-I1) choice |
-| **needed** | `mm_txt_B5-I1-fb-blood_en_building.mp3` | [gently] Blood has the same bands as the tail: no match. | B5 · B5-s04 (B5-I1) choice feedback |
-| **needed** | `mm_txt_B5-I1-opt-eggs_en_building.mp3` | The egg cells. | B5 · B5-s04 (B5-I1) choice |
-| **needed** | `mm_txt_B5-I1-fb-eggs_en_building.mp3` | [pleased] The egg cells match Hatchling two in every marker. | B5 · B5-s04 (B5-I1) choice feedback |
-| **needed** | `mm_txt_B5-I1-opt-none_en_building.mp3` | None: the eggs must have been swapped. | B5 · B5-s04 (B5-I1) choice |
-| **needed** | `mm_txt_B5-I1-fb-none_en_building.mp3` | [gently] Fig's own egg cells match. [pause] No swap is needed to explain it. | B5 · B5-s04 (B5-I1) choice feedback |
-| **needed** | `mm_txt_mis-b-eggs-swapped_en_building.mp3` | The eggs must have come from another newt. | B5 · B5-s04 (B5-I1) mix-up |
-| **needed** | `mm_txt_B5-reveal-body_en_building.mp3` | [warm] Fig's body and Fig's egg cells have different DNA. | B5 · B5-s05 |
-| **needed** | `mm_txt_B5-lines-body1_en_building.mp3` | [warm] Long before Fig hatched, two embryos fused into one. [pause] Each line of cells kept copying itself exactly, by mitosis. | B5 · B5-s06 |
-| **needed** | `mm_txt_B5-lines-body2_en_building.mp3` | [warm] Line one built her tail, skin and blood. [pause] Line two built the cells that make her eggs, so only line two reaches the hatchlings. | B5 · B5-s06 |
-| **needed** | `mm_txt_B5-I2-prompt_en_building.mp3` | [curious] Why did the tail-clip test say Fig was not the mother? | B5 · B5-s07 (B5-I2) |
-| **needed** | `mm_txt_B5-I2-opt-machine_en_building.mp3` | The DNA machine made a mistake. | B5 · B5-s07 (B5-I2) choice |
-| **needed** | `mm_txt_B5-I2-fb-machine_en_building.mp3` | [gently] Ada ran the tail twice and got the same bands; skin and blood agree too. | B5 · B5-s07 (B5-I2) choice feedback |
-| **needed** | `mm_txt_B5-I2-opt-mutation_en_building.mp3` | One mutation changed the hatchlings' DNA. | B5 · B5-s07 (B5-I2) choice |
-| **needed** | `mm_txt_B5-I2-fb-mutation_en_building.mp3` | [gently] One copying error changes one place; Hatchling two differs in five of six markers. | B5 · B5-s07 (B5-I2) choice feedback |
-| **needed** | `mm_txt_mis-b-one-mutation_en_building.mp3` | One mutation can explain many differences at once. | B5 · B5-s07 (B5-I2) mix-up |
-| **needed** | `mm_txt_B5-I2-opt-lines_en_building.mp3` | Her tail was built by a different cell line than her eggs. | B5 · B5-s07 (B5-I2) choice |
-| **needed** | `mm_txt_B5-I2-fb-lines_en_building.mp3` | [pleased] The tail comes from line one; her eggs come from line two. | B5 · B5-s07 (B5-I2) choice feedback |
-| **needed** | `mm_txt_B5-I2-opt-swap_en_building.mp3` | Someone swapped the eggs. | B5 · B5-s07 (B5-I2) choice |
+| ✓ recorded | `mm_txt_B4-G1-prompt_en_building.mp3` | [curious] Sort each change: [pause] can it be passed on to the young, or not? | B4 · B4-s05 (B4-G1) |
+| ✓ recorded | `mm_txt_B4-G1-hint1_en_building.mp3` | [helpful] Ask: [pause] is the change in a cell that makes eggs or sperm? | B4 · B4-s05 (B4-G1) hint |
+| ✓ recorded | `mm_txt_B4-G1-hint2_en_building.mp3` | [helpful] What caused the change doesn't matter. [pause] Where it happened does. | B4 · B4-s05 (B4-G1) hint |
+| ✓ recorded | `mm_txt_B4-G1-item-mix_en_building.mp3` | A new mix of chromosomes in an egg (the shuffle). | B4 · B4-s05 (B4-G1) card |
+| ✓ recorded | `mm_txt_B4-G1-item-sperm_en_building.mp3` | A copying error in a sperm-making cell. | B4 · B4-s05 (B4-G1) card |
+| ✓ recorded | `mm_txt_mis-b-environment-never-inherited_en_building.mp3` | Changes caused by the environment can never be passed on. | B4 · B4-s05 (B4-G1) mix-up |
+| ✓ recorded | `mm_txt_B4-G1-item-uv_en_building.mp3` | A patch of skin changed by UV light. | B4 · B4-s05 (B4-G1) card |
+| ✓ recorded | `mm_txt_mis-b-all-changes-inherited_en_building.mp3` | Any change in the body gets passed on to the young. | B4 · B4-s05 (B4-G1) mix-up |
+| ✓ recorded | `mm_txt_B4-G1-item-tail_en_building.mp3` | A copying error in a tail cell while the tail regrows. | B4 · B4-s05 (B4-G1) card |
+| ✓ recorded | `mm_txt_B4-G1-item-legs_en_building.mp3` | Strong legs from a newt that swims a lot. | B4 · B4-s05 (B4-G1) card |
+| ✓ recorded | `mm_txt_mis-b-acquired-traits_en_building.mp3` | Traits a parent gains during life get passed on. | B4 · B4-s05 (B4-G1) mix-up |
+| ✓ recorded | `mm_txt_B4-G1-item-uvgerm_en_building.mp3` | UV damage to an egg-making cell. | B4 · B4-s05 (B4-G1) card |
+| ✓ recorded | `mm_txt_B4-G1-fb-correct_en_building.mp3` | [pleased] All sorted. [pause] Only changes in egg- or sperm-making cells, and new mixes from meiosis, reach the young. | B4 · B4-s05 (B4-G1) feedback |
+| ✓ recorded | `mm_txt_B4-I1-prompt_en_building.mp3` | [curious] A fisher gets a sun-damaged patch of skin after years outdoors. [pause] Will their children inherit the change? | B4 · B4-s06 (B4-I1) |
+| ✓ recorded | `mm_txt_B4-I1-opt-all_en_building.mp3` | Yes: every change in the body is passed on. | B4 · B4-s06 (B4-I1) choice |
+| ✓ recorded | `mm_txt_B4-I1-fb-all_en_building.mp3` | [gently] Only changes in cells that make eggs or sperm can be passed on. | B4 · B4-s06 (B4-I1) choice feedback |
+| ✓ recorded | `mm_txt_B4-I1-opt-long_en_building.mp3` | Yes, if the change lasts long enough. | B4 · B4-s06 (B4-I1) choice |
+| ✓ recorded | `mm_txt_B4-I1-fb-long_en_building.mp3` | [gently] How long it lasts doesn't matter; skin cells never make eggs or sperm. | B4 · B4-s06 (B4-I1) choice feedback |
+| ✓ recorded | `mm_txt_B4-I1-opt-skin_en_building.mp3` | No: skin cells don't make eggs or sperm. | B4 · B4-s06 (B4-I1) choice |
+| ✓ recorded | `mm_txt_B4-I1-fb-skin_en_building.mp3` | [pleased] The change is in skin cells, so it stays with the fisher. | B4 · B4-s06 (B4-I1) choice feedback |
+| ✓ recorded | `mm_txt_B4-I1-opt-never_en_building.mp3` | No: changes caused by the sun can never be inherited. | B4 · B4-s06 (B4-I1) choice |
+| ✓ recorded | `mm_txt_B4-I1-fb-never_en_building.mp3` | [gently] Right answer, wrong reason. [pause] Sun damage to egg- or sperm-making cells could be inherited; here it hit skin. | B4 · B4-s06 (B4-I1) choice feedback |
+| ✓ recorded | `mm_txt_B4-C1-prompt_en_building.mp3` | [curious] A mouse is born with curly fur, though both parents have straight fur and no relative has ever had curly fur. [pause] Which explanation is most likely? | B4 · B4-s07 (B4-C1) |
+| ✓ recorded | `mm_txt_B4-C1-opt-learned_en_building.mp3` | The mother's fur turned curly during her life and she passed it on. | B4 · B4-s07 (B4-C1) choice |
+| ✓ recorded | `mm_txt_B4-C1-fb-learned_en_building.mp3` | [gently] Changes during a parent's life aren't passed on unless they happen in egg- or sperm-making cells. | B4 · B4-s07 (B4-C1) choice feedback |
+| ✓ recorded | `mm_txt_B4-C1-opt-blend_en_building.mp3` | Straight fur from two parents blended into curly fur. | B4 · B4-s07 (B4-C1) choice |
+| ✓ recorded | `mm_txt_B4-C1-fb-blend_en_building.mp3` | [gently] Traits don't blend like paint, and straight plus straight has no curly to blend. | B4 · B4-s07 (B4-C1) choice feedback |
+| ✓ recorded | `mm_txt_B4-C1-opt-copy_en_building.mp3` | A copying error in an egg-making or sperm-making cell of one parent. | B4 · B4-s07 (B4-C1) choice |
+| ✓ recorded | `mm_txt_B4-C1-fb-copy_en_building.mp3` | [pleased] A new change in a cell that makes eggs or sperm can show up in the young. | B4 · B4-s07 (B4-C1) choice feedback |
+| ✓ recorded | `mm_txt_B4-C1-opt-skin_en_building.mp3` | Sun damage to the father's skin cells. | B4 · B4-s07 (B4-C1) choice |
+| ✓ recorded | `mm_txt_B4-C1-fb-skin_en_building.mp3` | [gently] Skin cells don't make sperm, so their changes stay in the father. | B4 · B4-s07 (B4-C1) choice feedback |
+| ✓ recorded | `mm_txt_B4-end-body1_en_building.mp3` | [warm] New variation that can be inherited comes from three places: [pause] new mixes made by meiosis, copying errors in egg- or sperm-making cells, and changes caused by the environment in those cells. | B4 · B4-s08 |
+| ✓ recorded | `mm_txt_B4-end-body2_en_building.mp3` | [warm] A change only reaches the young if it is in the cells that make eggs or sperm. | B4 · B4-s08 |
+| ✓ recorded | `mm_txt_B5-R1-prompt_en_building.mp3` | [curious] Which changes can be passed on to the young? | B5 · B5-s01 (B5-R1) |
+| ✓ recorded | `mm_txt_B5-R2-prompt_en_building.mp3` | [curious] In meiosis, what does each egg get? | B5 · B5-s01 (B5-R2) |
+| ✓ recorded | `mm_txt_B5-R3-prompt_en_building.mp3` | [curious] How exactly does mitosis copy DNA? | B5 · B5-s01 (B5-R3) |
+| ✓ recorded | `mm_txt_B5-night-body_en_building.mp3` | [warm] Fig laid the eggs: the camera saw it. The test says she isn't the mother. [pause] Time to test more of Fig. | B5 · B5-s02 |
+| ✓ recorded | `mm_txt_B5-T1-prompt_en_building.mp3` | [warm] Choose which parts of Fig to test. [pause] Test her egg cells and at least one other tissue. | B5 · B5-s03 (B5-T1) |
+| ✓ recorded | `mm_txt_B5-T1-hint1_en_building.mp3` | [helpful] Test the egg cells and at least one other part of Fig, then compare each new lane with Hatchling two. | B5 · B5-s03 (B5-T1) hint |
+| ✓ recorded | `mm_txt_B5-T1-fb-correct_en_building.mp3` | [pleased] Fig's body samples match each other but not Hatchling two. [pause] Her egg cells match Hatchling two in every marker. | B5 · B5-s03 (B5-T1) feedback |
+| ✓ recorded | `mm_txt_gel-result-figTail_en_building.mp3` | [warm] Tail clip: [pause] does not match Hatchling two (Ada ran it twice: same bands both times). | B5 · B5-s03 (B5-T1) test result |
+| ✓ recorded | `mm_txt_gel-result-figSkin_en_building.mp3` | [warm] Skin: the same bands as the tail clip. [pause] Does not match Hatchling two. | B5 · B5-s03 (B5-T1) test result |
+| ✓ recorded | `mm_txt_gel-result-figBlood_en_building.mp3` | [warm] Blood: the same bands as the tail clip. [pause] Does not match Hatchling two. | B5 · B5-s03 (B5-T1) test result |
+| ✓ recorded | `mm_txt_gel-result-figEggs_en_building.mp3` | [warm] Egg cells: [pause] a match for Hatchling two in every marker (run twice: same result). | B5 · B5-s03 (B5-T1) test result |
+| ✓ recorded | `mm_txt_B5-I1-prompt_en_building.mp3` | [curious] Which of Fig's samples could have come from the hatchlings' mother? | B5 · B5-s04 (B5-I1) |
+| ✓ recorded | `mm_txt_B5-I1-opt-tail_en_building.mp3` | The tail clip. | B5 · B5-s04 (B5-I1) choice |
+| ✓ recorded | `mm_txt_B5-I1-fb-tail_en_building.mp3` | [gently] The tail clip shares only one band with Hatchling two. | B5 · B5-s04 (B5-I1) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-dna-same-everywhere_en_building.mp3` | Every cell in one body always has the same DNA. | B5 · B5-s04 (B5-I1) mix-up |
+| ✓ recorded | `mm_txt_B5-I1-opt-blood_en_building.mp3` | The blood. | B5 · B5-s04 (B5-I1) choice |
+| ✓ recorded | `mm_txt_B5-I1-fb-blood_en_building.mp3` | [gently] Blood has the same bands as the tail: no match. | B5 · B5-s04 (B5-I1) choice feedback |
+| ✓ recorded | `mm_txt_B5-I1-opt-eggs_en_building.mp3` | The egg cells. | B5 · B5-s04 (B5-I1) choice |
+| ✓ recorded | `mm_txt_B5-I1-fb-eggs_en_building.mp3` | [pleased] The egg cells match Hatchling two in every marker. | B5 · B5-s04 (B5-I1) choice feedback |
+| ✓ recorded | `mm_txt_B5-I1-opt-none_en_building.mp3` | None: the eggs must have been swapped. | B5 · B5-s04 (B5-I1) choice |
+| ✓ recorded | `mm_txt_B5-I1-fb-none_en_building.mp3` | [gently] Fig's own egg cells match. [pause] No swap is needed to explain it. | B5 · B5-s04 (B5-I1) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-eggs-swapped_en_building.mp3` | The eggs must have come from another newt. | B5 · B5-s04 (B5-I1) mix-up |
+| ✓ recorded | `mm_txt_B5-reveal-body_en_building.mp3` | [warm] Fig's body and Fig's egg cells have different DNA. | B5 · B5-s05 |
+| ✓ recorded | `mm_txt_B5-lines-body1_en_building.mp3` | [warm] Long before Fig hatched, two embryos fused into one. [pause] Each line of cells kept copying itself exactly, by mitosis. | B5 · B5-s06 |
+| ✓ recorded | `mm_txt_B5-lines-body2_en_building.mp3` | [warm] Line one built her tail, skin and blood. [pause] Line two built the cells that make her eggs, so only line two reaches the hatchlings. | B5 · B5-s06 |
+| ✓ recorded | `mm_txt_B5-I2-prompt_en_building.mp3` | [curious] Why did the tail-clip test say Fig was not the mother? | B5 · B5-s07 (B5-I2) |
+| ✓ recorded | `mm_txt_B5-I2-opt-machine_en_building.mp3` | The DNA machine made a mistake. | B5 · B5-s07 (B5-I2) choice |
+| ✓ recorded | `mm_txt_B5-I2-fb-machine_en_building.mp3` | [gently] Ada ran the tail twice and got the same bands; skin and blood agree too. | B5 · B5-s07 (B5-I2) choice feedback |
+| ✓ recorded | `mm_txt_B5-I2-opt-mutation_en_building.mp3` | One mutation changed the hatchlings' DNA. | B5 · B5-s07 (B5-I2) choice |
+| ✓ recorded | `mm_txt_B5-I2-fb-mutation_en_building.mp3` | [gently] One copying error changes one place; Hatchling two differs in five of six markers. | B5 · B5-s07 (B5-I2) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-one-mutation_en_building.mp3` | One mutation can explain many differences at once. | B5 · B5-s07 (B5-I2) mix-up |
+| ✓ recorded | `mm_txt_B5-I2-opt-lines_en_building.mp3` | Her tail was built by a different cell line than her eggs. | B5 · B5-s07 (B5-I2) choice |
+| ✓ recorded | `mm_txt_B5-I2-fb-lines_en_building.mp3` | [pleased] The tail comes from line one; her eggs come from line two. | B5 · B5-s07 (B5-I2) choice feedback |
+| ✓ recorded | `mm_txt_B5-I2-opt-swap_en_building.mp3` | Someone swapped the eggs. | B5 · B5-s07 (B5-I2) choice |
 | ✓ recorded | `mm_txt_B5-I2-fb-swap_en_building.mp3` | [gently] Fig's own egg cells match the hatchlings, and the camera saw her lay them. | B5 · B5-s07 (B5-I2) choice feedback |
 | ✓ recorded | `mm_txt_B5-C1-prompt_en_building.mp3` | [curious] A chimera cat's fur is made by one cell line and its eggs by another. [pause] To find out what its kittens could inherit, which sample should you test? | B5 · B5-s08 (B5-C1) |
 | ✓ recorded | `mm_txt_B5-C1-opt-fur_en_building.mp3` | Its fur. | B5 · B5-s08 (B5-C1) choice |
@@ -709,7 +709,7 @@ Building lines are written for ElevenLabs v3 with direction tags (from scripts/r
 | ✓ recorded | `mm_txt_B6-I4-fb-no_en_building.mp3` | [pleased] You would need evidence of how the lamp could have changed them. [pause] The DNA tests already explain the result. | B6 · B6-s07 (B6-I4) choice feedback |
 | ✓ recorded | `mm_txt_B6-I4-opt-never_en_building.mp3` | No: UV light can never change DNA. | B6 · B6-s07 (B6-I4) choice |
 | ✓ recorded | `mm_txt_B6-I4-fb-never_en_building.mp3` | [gently] UV can change DNA (Tank three). [pause] The point is that timing alone isn't evidence. | B6 · B6-s07 (B6-I4) choice feedback |
-| **needed** | `mm_txt_B6-I4-opt-sat_en_building.mp3` | Yes: if the mother sat under the lamp, the young inherit it. | B6 · B6-s07 (B6-I4) choice |
+| ✓ recorded | `mm_txt_B6-I4-opt-sat_en_building.mp3` | Yes: if the mother sat under the lamp, the young inherit it. | B6 · B6-s07 (B6-I4) choice |
 | ✓ recorded | `mm_txt_B6-I4-fb-sat_en_building.mp3` | [gently] UV on her skin wouldn't reach the young, and timing alone shows nothing. | B6 · B6-s07 (B6-I4) choice feedback |
 | ✓ recorded | `mm_txt_B6-C1-prompt_en_building.mp3` | [warm] Write your full argument for Tomás. [pause] Make a claim, give evidence, explain your reasoning, and answer at least one counterclaim. | B6 · B6-s08 (B6-C1) |
 | ✓ recorded | `mm_txt_B6-end-body1_en_building.mp3` | [warm] Fig is the mother. [pause] Her egg-making cells carry a second cell line, and that is the DNA the hatchlings inherited. | B6 · B6-s09 |

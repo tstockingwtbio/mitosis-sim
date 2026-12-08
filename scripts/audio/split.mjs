@@ -328,7 +328,7 @@ function retryGaps(take, placed, silences) {
 
 // ---------- Self-check: listen to every cut clip ----------
 // Words Whisper is known to mishear in this script (so a right clip isn't flagged).
-const ALIAS = { interface: 'interphase', interfaith: 'interphase', myosis: 'meiosis', bardi: 'barty', bardis: 'bartys', fakes: 'figs', fix: 'figs', jean: 'gene', jeans: 'genes', telephase: 'telophase', iv: 'four', having: 'halving', nute: 'newt', nude: 'newt' };
+const ALIAS = { interface: 'interphase', interfaith: 'interphase', myosis: 'meiosis', bardi: 'barty', bardis: 'bartys', fakes: 'figs', fix: 'figs', jean: 'gene', jeans: 'genes', telephase: 'telophase', iv: 'four', having: 'halving', nute: 'newt', nude: 'newt', fissure: 'fisher' };
 const norm = (w) => ALIAS[w] ?? w;
 const near = (a, b) => {
   if (!a || !b) return false;
@@ -343,7 +343,10 @@ export function edgesMatch(text, heardText) {
   const e = tokens(text);
   const h = tokens(heardText);
   if (e.length <= 2) return true; // Whisper often hears nothing in a one-word clip.
-  return near(e[0], h[0]) && near(e.at(-1), h.at(-1));
+  // Whisper may run two words together ("inherit it" heard as "inherited").
+  const startOk = near(e[0], h[0]) || near(e[0] + e[1], h[0]);
+  const endOk = near(e.at(-1), h.at(-1)) || near(e.at(-2) + e.at(-1), h.at(-1));
+  return startOk && endOk;
 }
 
 function listenToClips(paths) {
@@ -461,14 +464,19 @@ function main() {
     const done = new Set(report.flatMap((r) => r.placed.filter((p) => p.ok).map((p) => p.file)));
     notRecorded = allLines.filter((l) => !done.has(l.file) && !fs.existsSync(path.join(outDir, l.file)));
     // Planned parts with no take yet come first; otherwise one script with everything left.
-    const waiting = Object.keys(plan).filter((k) => !takeFor(k));
+    const waiting = Object.keys(plan).filter((k) => !takeFor(k) && plan[k].some((f) => !fs.existsSync(path.join(outDir, f))));
     if (waiting.length) {
       notRecorded.nextName = waiting[0];
       notRecorded.waiting = waiting;
       fs.rmSync(path.join(dir, 'next-part.txt'), { force: true });
     } else {
       notRecorded.nextName = `part-${String(Math.max(0, ...parts.map((p) => Number(p.slice(5)) || 1)) + 1).padStart(2, '0')}`;
-      if (notRecorded.length) fs.writeFileSync(path.join(dir, 'next-part.txt'), notRecorded.map((l) => l.text).join('\n\n') + '\n');
+      if (notRecorded.length) {
+        fs.writeFileSync(path.join(dir, 'next-part.txt'), notRecorded.map((l) => l.text).join('\n\n') + '\n');
+        // The next take holds exactly these lines.
+        plan[notRecorded.nextName] = notRecorded.map((l) => l.file);
+        fs.writeFileSync(planPath, JSON.stringify(plan, null, 2) + '\n');
+      }
       else fs.rmSync(path.join(dir, 'next-part.txt'), { force: true });
     }
   } else {
@@ -503,11 +511,12 @@ function main() {
         `| ${r.batch} | \`${p.file}\` | ${p.ok ? (p.guessed ? 'ok (found by the pauses around it: listen once)' : 'ok') : p.notRecorded ? 'not recorded yet' : `**check:** ${p.why}`} | ${Math.round(p.ratio * 100)}% | ${p.start !== undefined ? `${p.cutStart.toFixed(2)}–${p.cutEnd.toFixed(2)} s` : ''} |`,
       );
   }
-  const flaggedList = report.flatMap((r) => (r.placed ?? []).filter((p) => !p.ok));
+  // A line a later take saved is no longer a problem.
+  const flaggedList = report.flatMap((r) => (r.placed ?? []).filter((p) => !p.ok && !fs.existsSync(path.join(outDir, p.file))));
   const md = [
     `# Recording report (${level})`,
     '',
-    `Made by \`npm run audio:split\`. ${written} lines ${dry ? 'would be' : 'were'} saved to ${outDir}; ${flagged} need checking; ${notRecorded.length} are not in the take yet.`,
+    `Made by \`npm run audio:split\`. ${written} lines ${dry ? 'would be' : 'were'} saved to ${outDir}; ${flaggedList.length} need checking; ${notRecorded.length} are not in the take yet.`,
     notRecorded.waiting
       ? `\n**Next:** record ${notRecorded.waiting.map((k) => `\`${k}.txt\``).join(', ')} and save each download as \`takes/<same name>.mp3\`. Lines a take misses or cuts off go into a new next-part.txt once those are done.`
       : notRecorded.length
@@ -533,7 +542,7 @@ function main() {
     '',
   ].join('\n');
   fs.writeFileSync(path.join(dir, 'report.md'), md);
-  console.log(`${written} lines ${dry ? 'would be ' : ''}saved, ${flagged} to check, ${notRecorded.length} not in the take yet. See ${path.join(dir, 'report.md')}`);
+  console.log(`${written} lines ${dry ? 'would be ' : ''}saved, ${flaggedList.length} to check, ${notRecorded.length} not in the take yet. See ${path.join(dir, 'report.md')}`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

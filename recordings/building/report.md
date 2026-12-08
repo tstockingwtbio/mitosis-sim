@@ -1,33 +1,18 @@
 # Recording report (building)
 
-Made by `npm run audio:split`. 660 lines were saved to public\audio\txt; 5 need checking; 72 are not in the take yet.
+Made by `npm run audio:split`. 733 lines were saved to public\audio\txt; 0 need checking; 0 are not in the take yet.
 
-**Next:** paste `recordings/building/next-part.txt` (72 lines) into ElevenLabs and save the download as `takes/part-08.mp3`. It starts: "Metaphase cells pile up, and anaphase and telophase cells disappear."
 
-## Regenerate these lines on their own
-Make each one in ElevenLabs by itself and save it straight to public/audio/txt/ with the file name shown.
 
-- `mm_txt_A2b-GF-optPile_en_building.mp3`: the clip starts or ends on the wrong word (a neighbour's words, or a clipped word)
-  - Script: Metaphase cells pile up, and anaphase and telophase cells disappear.
-  - Heard: metaphase cells pile up and anaphase and telaphase cells disappear
-- `mm_txt_B2-I1-fb-correct_en_building.mp3`: the clip starts or ends on the wrong word (a neighbour's words, or a clipped word)
-  - Script: [pleased] A sperm with one chromosome from each pair: [pause] half of Barty's set.
-  - Heard: a sperm with one chromosome from each pair half of bardis set
-- `mm_txt_B2-I3-fb-four_en_building.mp3`: the clip starts or ends on the wrong word (a neighbour's words, or a clipped word)
-  - Script: [pleased] A with E, a with e, and the two swapped versions: [pause] A with e, and a with E.
-  - Heard: a with e a with e and the two swapped versions a with e and a with e
-- `mm_txt_B2-I3-opt-one_en_building.mp3`: not found in the take
-  - Script: One.
-  - Heard: (nothing)
-- `mm_txt_B6-I4-opt-sat_en_building.mp3`: the clip starts or ends on the wrong word (a neighbour's words, or a clipped word)
-  - Script: Yes: if the mother sat under the lamp, the young inherit it.
-  - Heard: yes if the mother sat under the lamp the young inherited uva
+
+
 
 ## Listen to these once
 Whisper didn't hear these short lines; they were cut from the only burst of speech where they belong.
 
 - `mm_txt_B2-I3-opt-four_en_building.mp3`: "Four."
 - `mm_txt_B2-I3gf-opt-24_en_building.mp3`: "Twenty-four."
+- `mm_txt_B2-I3-opt-one_en_building.mp3`: "One."
 
 ## Every line
 
@@ -616,7 +601,7 @@ Whisper didn't hear these short lines; they were cut from the only burst of spee
 | part-07 | `mm_txt_B6-board-body1_en_building.mp3` | ok | 100% | 59.41–64.36 s |
 | part-07 | `mm_txt_B6-board-body2_en_building.mp3` | ok | 100% | 64.36–71.58 s |
 | part-07 | `mm_txt_B6-G1-prompt_en_building.mp3` | ok | 100% | 71.58–77.47 s |
-| part-07 | `mm_txt_B6-G1-frame_en_building.mp3` | ok | 100% | 77.47–85.68 s |
+| part-07 | `mm_txt_B6-G1-frame_en_building.mp3` | ok | 100% | 77.47–84.95 s |
 | part-07 | `mm_txt_B6-I1-prompt_en_building.mp3` | ok | 100% | 85.68–90.81 s |
 | part-07 | `mm_txt_B6-I1-opt-tank_en_building.mp3` | ok | 100% | 90.81–93.15 s |
 | part-07 | `mm_txt_B6-I1-fb-tank_en_building.mp3` | ok | 100% | 93.15–96.63 s |
@@ -654,7 +639,7 @@ Whisper didn't hear these short lines; they were cut from the only burst of spee
 | part-07 | `mm_txt_B6-I4-fb-no_en_building.mp3` | ok | 100% | 216.12–222.11 s |
 | part-07 | `mm_txt_B6-I4-opt-never_en_building.mp3` | ok | 100% | 222.11–225.47 s |
 | part-07 | `mm_txt_B6-I4-fb-never_en_building.mp3` | ok | 100% | 225.47–231.73 s |
-| part-07 | `mm_txt_B6-I4-opt-sat_en_building.mp3` | **check:** the clip starts or ends on the wrong word (a neighbour's words, or a clipped word) | 83% | 231.73–235.74 s |
+| part-07 | `mm_txt_B6-I4-opt-sat_en_building.mp3` | ok | 83% | 231.73–235.74 s |
 | part-07 | `mm_txt_B6-I4-fb-sat_en_building.mp3` | ok | 100% | 235.74–240.43 s |
 | part-07 | `mm_txt_B6-C1-prompt_en_building.mp3` | ok | 100% | 240.43–248.60 s |
 | part-07 | `mm_txt_B6-end-body1_en_building.mp3` | ok | 100% | 248.60–255.98 s |
@@ -698,3 +683,75 @@ Whisper didn't hear these short lines; they were cut from the only burst of spee
 | part-07 | `mm_txt_Bc-C5-prompt_en_building.mp3` | ok | 100% | 424.35–436.27 s |
 | part-07 | `mm_txt_Bcheck-end-body1_en_building.mp3` | ok | 100% | 436.27–447.25 s |
 | part-07 | `mm_txt_Bcheck-end-body2_en_building.mp3` | ok | 100% | 447.25–451.14 s |
+| part-08 | `mm_txt_A2b-GF-optPile_en_building.mp3` | ok | 90% | 0.15–4.82 s |
+| part-08 | `mm_txt_B2-I1-fb-correct_en_building.mp3` | ok | 92% | 4.82–9.60 s |
+| part-08 | `mm_txt_B2-I3-fb-four_en_building.mp3` | ok | 100% | 9.60–16.24 s |
+| part-08 | `mm_txt_B2-I3-opt-one_en_building.mp3` | ok (found by the pauses around it: listen once) | 0% | 16.24–17.11 s |
+| part-08 | `mm_txt_B4-G1-prompt_en_building.mp3` | ok | 100% | 17.11–21.51 s |
+| part-08 | `mm_txt_B4-G1-hint1_en_building.mp3` | ok | 100% | 21.51–25.75 s |
+| part-08 | `mm_txt_B4-G1-hint2_en_building.mp3` | ok | 100% | 25.75–29.82 s |
+| part-08 | `mm_txt_B4-G1-item-mix_en_building.mp3` | ok | 100% | 29.82–33.29 s |
+| part-08 | `mm_txt_B4-G1-item-sperm_en_building.mp3` | ok | 100% | 33.29–36.09 s |
+| part-08 | `mm_txt_mis-b-environment-never-inherited_en_building.mp3` | ok | 100% | 36.09–39.72 s |
+| part-08 | `mm_txt_B4-G1-item-uv_en_building.mp3` | ok | 100% | 39.72–42.67 s |
+| part-08 | `mm_txt_mis-b-all-changes-inherited_en_building.mp3` | ok | 100% | 42.67–45.60 s |
+| part-08 | `mm_txt_B4-G1-item-tail_en_building.mp3` | ok | 100% | 45.60–49.24 s |
+| part-08 | `mm_txt_B4-G1-item-legs_en_building.mp3` | ok | 89% | 49.24–52.16 s |
+| part-08 | `mm_txt_mis-b-acquired-traits_en_building.mp3` | ok | 78% | 52.16–55.32 s |
+| part-08 | `mm_txt_B4-G1-item-uvgerm_en_building.mp3` | ok | 100% | 55.32–57.95 s |
+| part-08 | `mm_txt_B4-G1-fb-correct_en_building.mp3` | ok | 100% | 57.95–64.99 s |
+| part-08 | `mm_txt_B4-I1-prompt_en_building.mp3` | ok | 100% | 64.99–71.65 s |
+| part-08 | `mm_txt_B4-I1-opt-all_en_building.mp3` | ok | 100% | 71.65–75.01 s |
+| part-08 | `mm_txt_B4-I1-fb-all_en_building.mp3` | ok | 100% | 75.01–79.14 s |
+| part-08 | `mm_txt_B4-I1-opt-long_en_building.mp3` | ok | 100% | 79.14–81.85 s |
+| part-08 | `mm_txt_B4-I1-fb-long_en_building.mp3` | ok | 100% | 81.85–86.67 s |
+| part-08 | `mm_txt_B4-I1-opt-skin_en_building.mp3` | ok | 100% | 86.67–89.84 s |
+| part-08 | `mm_txt_B4-I1-fb-skin_en_building.mp3` | ok | 92% | 89.84–93.24 s |
+| part-08 | `mm_txt_B4-I1-opt-never_en_building.mp3` | ok | 100% | 93.24–97.19 s |
+| part-08 | `mm_txt_B4-I1-fb-never_en_building.mp3` | ok | 95% | 97.19–104.71 s |
+| part-08 | `mm_txt_B4-C1-prompt_en_building.mp3` | ok | 100% | 104.71–113.61 s |
+| part-08 | `mm_txt_B4-C1-opt-learned_en_building.mp3` | ok | 100% | 113.61–117.62 s |
+| part-08 | `mm_txt_B4-C1-fb-learned_en_building.mp3` | ok | 100% | 117.62–123.37 s |
+| part-08 | `mm_txt_B4-C1-opt-blend_en_building.mp3` | ok | 100% | 123.37–126.92 s |
+| part-08 | `mm_txt_B4-C1-fb-blend_en_building.mp3` | ok | 100% | 126.92–131.90 s |
+| part-08 | `mm_txt_B4-C1-opt-copy_en_building.mp3` | ok | 100% | 131.90–136.41 s |
+| part-08 | `mm_txt_B4-C1-fb-copy_en_building.mp3` | ok | 100% | 136.41–140.71 s |
+| part-08 | `mm_txt_B4-C1-opt-skin_en_building.mp3` | ok | 100% | 140.71–143.38 s |
+| part-08 | `mm_txt_B4-C1-fb-skin_en_building.mp3` | ok | 100% | 143.38–147.33 s |
+| part-08 | `mm_txt_B4-end-body1_en_building.mp3` | ok | 100% | 147.33–159.71 s |
+| part-08 | `mm_txt_B4-end-body2_en_building.mp3` | ok | 100% | 159.71–164.48 s |
+| part-08 | `mm_txt_B5-R1-prompt_en_building.mp3` | ok | 100% | 164.48–167.07 s |
+| part-08 | `mm_txt_B5-R2-prompt_en_building.mp3` | ok | 100% | 167.07–169.83 s |
+| part-08 | `mm_txt_B5-R3-prompt_en_building.mp3` | ok | 100% | 169.83–172.96 s |
+| part-08 | `mm_txt_B5-night-body_en_building.mp3` | ok | 100% | 172.96–180.06 s |
+| part-08 | `mm_txt_B5-T1-prompt_en_building.mp3` | ok | 100% | 180.06–185.69 s |
+| part-08 | `mm_txt_B5-T1-hint1_en_building.mp3` | ok | 95% | 185.69–191.73 s |
+| part-08 | `mm_txt_B5-T1-fb-correct_en_building.mp3` | ok | 100% | 191.73–199.20 s |
+| part-08 | `mm_txt_gel-result-figTail_en_building.mp3` | ok | 93% | 199.20–205.83 s |
+| part-08 | `mm_txt_gel-result-figSkin_en_building.mp3` | ok | 100% | 205.83–211.02 s |
+| part-08 | `mm_txt_gel-result-figBlood_en_building.mp3` | ok | 100% | 211.02–216.19 s |
+| part-08 | `mm_txt_gel-result-figEggs_en_building.mp3` | ok | 100% | 216.19–222.45 s |
+| part-08 | `mm_txt_B5-I1-prompt_en_building.mp3` | ok | 100% | 222.45–225.85 s |
+| part-08 | `mm_txt_B5-I1-opt-tail_en_building.mp3` | ok | 100% | 225.85–227.07 s |
+| part-08 | `mm_txt_B5-I1-fb-tail_en_building.mp3` | ok | 100% | 227.07–230.60 s |
+| part-08 | `mm_txt_mis-b-dna-same-everywhere_en_building.mp3` | ok | 100% | 230.60–234.44 s |
+| part-08 | `mm_txt_B5-I1-opt-blood_en_building.mp3` | ok | 100% | 234.44–235.51 s |
+| part-08 | `mm_txt_B5-I1-fb-blood_en_building.mp3` | ok | 100% | 235.51–239.21 s |
+| part-08 | `mm_txt_B5-I1-opt-eggs_en_building.mp3` | ok | 100% | 239.21–240.52 s |
+| part-08 | `mm_txt_B5-I1-fb-eggs_en_building.mp3` | ok | 89% | 240.52–243.91 s |
+| part-08 | `mm_txt_B5-I1-opt-none_en_building.mp3` | ok | 100% | 243.91–246.87 s |
+| part-08 | `mm_txt_B5-I1-fb-none_en_building.mp3` | ok | 100% | 246.87–251.31 s |
+| part-08 | `mm_txt_mis-b-eggs-swapped_en_building.mp3` | ok | 100% | 251.31–253.91 s |
+| part-08 | `mm_txt_B5-reveal-body_en_building.mp3` | ok | 100% | 253.91–257.65 s |
+| part-08 | `mm_txt_B5-lines-body1_en_building.mp3` | ok | 100% | 257.65–266.30 s |
+| part-08 | `mm_txt_B5-lines-body2_en_building.mp3` | ok | 100% | 266.30–274.76 s |
+| part-08 | `mm_txt_B5-I2-prompt_en_building.mp3` | ok | 100% | 274.76–278.17 s |
+| part-08 | `mm_txt_B5-I2-opt-machine_en_building.mp3` | ok | 100% | 278.17–280.40 s |
+| part-08 | `mm_txt_B5-I2-fb-machine_en_building.mp3` | ok | 100% | 280.40–285.48 s |
+| part-08 | `mm_txt_B5-I2-opt-mutation_en_building.mp3` | ok | 100% | 285.48–288.60 s |
+| part-08 | `mm_txt_B5-I2-fb-mutation_en_building.mp3` | ok | 100% | 288.60–294.75 s |
+| part-08 | `mm_txt_mis-b-one-mutation_en_building.mp3` | ok | 100% | 294.75–297.96 s |
+| part-08 | `mm_txt_B5-I2-opt-lines_en_building.mp3` | ok | 100% | 297.96–301.32 s |
+| part-08 | `mm_txt_B5-I2-fb-lines_en_building.mp3` | ok | 100% | 301.32–305.32 s |
+| part-08 | `mm_txt_B5-I2-opt-swap_en_building.mp3` | ok | 100% | 305.32–307.37 s |
+| part-08 | `mm_txt_B6-I4-opt-sat_en_building.mp3` | ok | 83% | 307.37–311.49 s |

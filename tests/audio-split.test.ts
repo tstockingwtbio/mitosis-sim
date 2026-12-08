@@ -40,3 +40,12 @@ describe('checking a cut clip', () => {
     expect(edgesMatch('[gently] You already made that egg. Try a different mix.', 'made that egg. Try a different mix.')).toBe(false);
   });
 });
+
+describe('checking a cut clip: run-together words', () => {
+  // @ts-expect-error plain JS build script
+  const load = () => import('../scripts/audio/split.mjs');
+  it('accepts two last words heard as one', async () => {
+    const { edgesMatch } = await load();
+    expect(edgesMatch('Yes: if the mother sat under the lamp, the young inherit it.', 'Yes, if the mother sat under the lamp, the young inherited.')).toBe(true);
+  });
+});
