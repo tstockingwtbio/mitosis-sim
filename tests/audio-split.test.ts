@@ -21,7 +21,22 @@ describe('cutting a batch take into lines', () => {
     expect(a.ok).toBe(true);
     expect(c.ok).toBe(true);
     expect(b.ok).toBe(false);
-    expect(a.cutEnd).toBeCloseTo(2.25); // 0.6 s tail at most
-    expect(c.cutStart).toBeCloseTo(2.6);
+    expect(a.cutEnd).toBeCloseTo(2.3); // middle of the silence
+    expect(c.cutStart).toBeCloseTo(2.4); // 0.6 s lead-in at most
+  });
+});
+
+describe('checking a cut clip', () => {
+  // @ts-expect-error plain JS build script
+  const load = () => import('../scripts/audio/split.mjs');
+  it('passes a clean clip, even with names Whisper mishears', async () => {
+    const { edgesMatch } = await load();
+    expect(edgesMatch('[curious] Tomás still says someone swapped the eggs.', 'Thomas still says someone swapped the eggs.')).toBe(true);
+    expect(edgesMatch('Meiosis makes identical copies, like mitosis.', 'Myosis makes identical copies like mitosis.')).toBe(true);
+  });
+  it("fails a clip with a neighbour's words or a missing first word", async () => {
+    const { edgesMatch } = await load();
+    expect(edgesMatch('[warm] A with E, and a with e.', 'A with E and a with E. One.')).toBe(false);
+    expect(edgesMatch('[gently] You already made that egg. Try a different mix.', 'made that egg. Try a different mix.')).toBe(false);
   });
 });

@@ -12,7 +12,7 @@ Anything without a recording is read by the browser's built-in voice, so nothing
 ## Summary
 
 - Story narration: 39 of 39 recorded.
-- Panel text, Building (English): 224 of 732 recorded; **508 needed**.
+- Panel text, Building (English): 660 of 732 recorded; **72 needed**.
 - Panel text, Beginning (English): 0 of 516 recorded; **516 needed**. Only used when a student picks the Beginning support level in English.
 
 Building lines are written for ElevenLabs v3 with direction tags (from scripts/recording-tags.json), following the bible's tag rules: paste them in as they are. A few words are spelled out where a voice would misread a symbol (blank, divided by, capital A and small a); the captions on screen do not change. Beginning lines have no tags: record them slowly, as written.
@@ -236,7 +236,7 @@ Building lines are written for ElevenLabs v3 with direction tags (from scripts/r
 | ✓ recorded | `mm_txt_mis-interphaseResting_en_building.mp3` | Interphase is a resting phase. | A2b · A2b-s08 (A2b-I2) mix-up |
 | ✓ recorded | `mm_txt_A2b-GF-prompt_en_building.mp3` | [curious] A chemical stops cells from moving past metaphase. [pause] After a few hours, what happens to the counts on a slide? | A2b · A2b-s08 (A2b-I2-GF, Go further) |
 | ✓ recorded | `mm_txt_A2b-GF-hint_en_building.mp3` | [helpful] Cells keep arriving at metaphase, but none leave. | A2b · A2b-s08 (A2b-I2-GF, Go further) hint |
-| ✓ recorded | `mm_txt_A2b-GF-optPile_en_building.mp3` | Metaphase cells pile up, and anaphase and telophase cells disappear. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
+| **needed** | `mm_txt_A2b-GF-optPile_en_building.mp3` | Metaphase cells pile up, and anaphase and telophase cells disappear. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
 | ✓ recorded | `mm_txt_A2b-GF-fbPile_en_building.mp3` | [pleased] Cells flow into metaphase and get stuck, so they pile up there. [pause] Controlling when cells move on is how bodies control growth. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
 | ✓ recorded | `mm_txt_A2b-GF-optNone_en_building.mp3` | Nothing changes; each phase is separate. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
 | ✓ recorded | `mm_txt_A2b-GF-fbNone_en_building.mp3` | [gently] The phases are connected: [pause] blocking one backs up the cells behind it. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
@@ -245,347 +245,347 @@ Building lines are written for ElevenLabs v3 with direction tags (from scripts/r
 | ✓ recorded | `mm_txt_A2b-GF-fbSame_en_building.mp3` | [gently] Cells still flow in, but none flow out, so the metaphase count grows. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
 | ✓ recorded | `mm_txt_A2b-GF-optInter_en_building.mp3` | Interphase disappears, because metaphase is now faster. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
 | ✓ recorded | `mm_txt_A2b-GF-fbInter_en_building.mp3` | [gently] Cells still leave interphase as usual; they just cannot get past metaphase. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
-| **needed** | `mm_txt_A2b-O1-prompt_en_building.mp3` | [warm] This slide comes from Fig's old tail. [pause] Sort every cell, then check. | A2b · A2b-s09 (A2b-O1) |
-| **needed** | `mm_txt_A2b-O2-prompt_en_building.mp3` | [curious] Almost every cell in the old tail is in interphase. [pause] Why? | A2b · A2b-s10 (A2b-O2) |
-| **needed** | `mm_txt_A2b-O2-hint_en_building.mp3` | [helpful] Compare with the new tail tip: [pause] which one is still growing? | A2b · A2b-s10 (A2b-O2) hint |
-| **needed** | `mm_txt_A2b-O2-optDone_en_building.mp3` | The old tail has finished growing, so few cells are dividing. | A2b · A2b-s10 (A2b-O2) choice |
-| **needed** | `mm_txt_A2b-O2-fbDone_en_building.mp3` | [pleased] Finished tissue does its job instead of growing, so most cells stay in interphase. [pause] The growing tip has more dividing cells. | A2b · A2b-s10 (A2b-O2) choice feedback |
-| **needed** | `mm_txt_A2b-O2-optDead_en_building.mp3` | Cells in interphase are resting and not doing anything. | A2b · A2b-s10 (A2b-O2) choice |
-| **needed** | `mm_txt_A2b-O2-fbDead_en_building.mp3` | [gently] Interphase cells are busy: [pause] they do their jobs, and they grow and copy their DNA when they are getting ready to divide. | A2b · A2b-s10 (A2b-O2) choice feedback |
-| **needed** | `mm_txt_A2b-O2-optFast_en_building.mp3` | Interphase is very fast in old tissue. | A2b · A2b-s10 (A2b-O2) choice |
-| **needed** | `mm_txt_A2b-O2-fbFast_en_building.mp3` | [gently] If interphase were fast, few cells would be caught in it. [pause] Almost all are. | A2b · A2b-s10 (A2b-O2) choice feedback |
-| **needed** | `mm_txt_A2b-O2-optDiffDna_en_building.mp3` | Old-tail cells have different DNA from new-tail cells. | A2b · A2b-s10 (A2b-O2) choice |
-| **needed** | `mm_txt_A2b-O2-fbDiffDna_en_building.mp3` | [gently] Every cell in Fig has the same DNA, made by mitosis. | A2b · A2b-s10 (A2b-O2) choice feedback |
-| **needed** | `mm_txt_A2b-onion-body_en_building.mp3` | [warm] Onion root tips grow fast, like Fig's new tail. [pause] Count a slice of root tip the same way. | A2b · A2b-s11 |
-| **needed** | `mm_txt_A2b-N1-prompt_en_building.mp3` | [warm] Sort every cell in the onion root tip, then check. | A2b · A2b-s12 (A2b-N1) |
-| **needed** | `mm_txt_A2b-N2-fb-correct_en_building.mp3` | [pleased] Right. [pause] The same method works for any growing tissue. | A2b · A2b-s13 (A2b-N2) feedback |
-| **needed** | `mm_txt_A2b-check-body_en_building.mp3` | [encouraging] Three questions about the cell cycle. [pause] Show what you know on your own: hints are off. | A2b · A2b-s14 |
-| **needed** | `mm_txt_A2b-C1-prompt_en_building.mp3` | [curious] In a slice of a growing leaf, thirty of thirty-six cells are in interphase. [pause] What does this tell you? | A2b · A2b-s15 (A2b-C1) |
-| **needed** | `mm_txt_A2b-C1-optFast_en_building.mp3` | Interphase is the fastest phase. | A2b · A2b-s15 (A2b-C1) choice |
-| **needed** | `mm_txt_A2b-C1-fbFast_en_building.mp3` | [gently] More cells in a phase means a longer phase, not a faster one. | A2b · A2b-s15 (A2b-C1) choice feedback |
-| **needed** | `mm_txt_A2b-C1-optRest_en_building.mp3` | Most of these cells are resting and doing nothing. | A2b · A2b-s15 (A2b-C1) choice |
-| **needed** | `mm_txt_A2b-C1-fbRest_en_building.mp3` | [gently] Interphase cells grow, work and copy their DNA. | A2b · A2b-s15 (A2b-C1) choice feedback |
-| **needed** | `mm_txt_A2b-C1-optLong_en_building.mp3` | Cells spend most of their cycle in interphase. | A2b · A2b-s15 (A2b-C1) choice |
-| **needed** | `mm_txt_A2b-C1-fbLong_en_building.mp3` | [pleased] Most cells are caught in interphase because it takes most of the cycle. | A2b · A2b-s15 (A2b-C1) choice feedback |
-| **needed** | `mm_txt_A2b-C1-optBroken_en_building.mp3` | The leaf cells cannot divide. | A2b · A2b-s15 (A2b-C1) choice |
-| **needed** | `mm_txt_A2b-C1-fbBroken_en_building.mp3` | [gently] Six cells are dividing, so the leaf cells can divide. | A2b · A2b-s15 (A2b-C1) choice feedback |
-| **needed** | `mm_txt_A2b-C2-prompt_en_building.mp3` | [curious] In a slice of root tip, six of forty-eight cells are in metaphase. The cycle takes twenty-four hours. [pause] About how long is metaphase? | A2b · A2b-s16 (A2b-C2) |
-| **needed** | `mm_txt_A2b-C2-opt6_en_building.mp3` | Six hours. | A2b · A2b-s16 (A2b-C2) choice |
-| **needed** | `mm_txt_A2b-C2-fb6_en_building.mp3` | [gently] Six is the number of cells. [pause] Six divided by forty-eight is the share: one eighth. | A2b · A2b-s16 (A2b-C2) choice feedback |
-| **needed** | `mm_txt_mis-percentIsCount_en_building.mp3` | The number of cells is the same as the share of cells. | A2b · A2b-s16 (A2b-C2) mix-up |
-| **needed** | `mm_txt_A2b-C2-opt3_en_building.mp3` | Three hours. | A2b · A2b-s16 (A2b-C2) choice |
-| **needed** | `mm_txt_A2b-C2-fb3_en_building.mp3` | [pleased] Six divided by forty-eight equals one eighth, and one eighth of twenty-four hours is three hours. | A2b · A2b-s16 (A2b-C2) choice feedback |
-| **needed** | `mm_txt_A2b-C2-opt12_en_building.mp3` | Twelve point five hours. | A2b · A2b-s16 (A2b-C2) choice |
-| **needed** | `mm_txt_A2b-C2-fb12_en_building.mp3` | [gently] Twelve point five is the percent. [pause] Hours are twelve point five percent of twenty-four, not of one hundred. | A2b · A2b-s16 (A2b-C2) choice feedback |
-| **needed** | `mm_txt_mis-hoursIsPercent_en_building.mp3` | The percent is the number of hours. | A2b · A2b-s16 (A2b-C2) mix-up |
-| **needed** | `mm_txt_A2b-C2-opt8_en_building.mp3` | Eight hours. | A2b · A2b-s16 (A2b-C2) choice |
-| **needed** | `mm_txt_A2b-C2-fb8_en_building.mp3` | [gently] Check the share: [pause] six divided by forty-eight is one eighth, so one eighth of twenty-four hours. | A2b · A2b-s16 (A2b-C2) choice feedback |
-| **needed** | `mm_txt_mis-hoursNotScaled_en_building.mp3` | The hours don't depend on the length of the cycle. | A2b · A2b-s16 (A2b-C2) mix-up |
-| **needed** | `mm_txt_A2b-C3-prompt_en_building.mp3` | [curious] On one slide, phase A has nine cells and phase B has two cells. [pause] Which phase lasts longer? | A2b · A2b-s17 (A2b-C3) |
-| **needed** | `mm_txt_A2b-C3-optA_en_building.mp3` | Phase A. | A2b · A2b-s17 (A2b-C3) choice |
-| **needed** | `mm_txt_A2b-C3-fbA_en_building.mp3` | [pleased] More cells caught in a phase means cells spend longer in it. | A2b · A2b-s17 (A2b-C3) choice feedback |
-| **needed** | `mm_txt_A2b-C3-optB_en_building.mp3` | Phase B. | A2b · A2b-s17 (A2b-C3) choice |
-| **needed** | `mm_txt_A2b-C3-fbB_en_building.mp3` | [gently] Fewer cells means cells pass through quickly: [pause] phase B is shorter. | A2b · A2b-s17 (A2b-C3) choice feedback |
-| **needed** | `mm_txt_A2b-C3-optSame_en_building.mp3` | They last the same time. | A2b · A2b-s17 (A2b-C3) choice |
-| **needed** | `mm_txt_A2b-C3-fbSame_en_building.mp3` | [gently] Equal times would give about equal counts. | A2b · A2b-s17 (A2b-C3) choice feedback |
-| **needed** | `mm_txt_A2b-C3-optCannot_en_building.mp3` | You cannot tell from a slide. | A2b · A2b-s17 (A2b-C3) choice |
-| **needed** | `mm_txt_A2b-C3-fbCannot_en_building.mp3` | [gently] A slide is a snapshot of many cells at once, so the counts estimate the times. | A2b · A2b-s17 (A2b-C3) choice feedback |
-| **needed** | `mm_txt_A2b-end-body1_en_building.mp3` | [warm] The cell cycle is continuous. [pause] Cells spend most of it in interphase, growing, working and copying their DNA; mitosis is the short part. | A2b · A2b-s18 |
-| **needed** | `mm_txt_A2b-end-body2_en_building.mp3` | [warm] Growing tissue has more dividing cells than finished tissue, and the share of cells in a phase estimates the share of time. [pause] Next: same DNA, different cells. | A2b · A2b-s18 |
-| **needed** | `mm_txt_A3-R1-prompt_en_building.mp3` | [curious] In a slice of a growing tail tip, why are more cells dividing than in an old tail? | A3 · A3-s01 (A3-R1) |
-| **needed** | `mm_txt_A3-R2-prompt_en_building.mp3` | [curious] After mitosis, how does the DNA in the two new cells compare with the parent? | A3 · A3-s01 (A3-R2) |
-| **needed** | `mm_txt_A3-R3-prompt_en_building.mp3` | [curious] What is a gene? | A3 · A3-s01 (A3-R3) |
-| **needed** | `mm_txt_A3-R4-prompt_en_building.mp3` | [curious] Name two kinds of tissue in Fig's tail. | A3 · A3-s01 (A3-R4) |
-| **needed** | `mm_txt_A3-stump-body1_en_building.mp3` | [warm] At the stump, cells divide by mitosis and make a lump of new cells. [pause] Every one of them has exactly the same chromosomes. | A3 · A3-s02 |
-| **needed** | `mm_txt_A3-stump-body2_en_building.mp3` | [warm] Look at the count strip: same information as the parent. [pause] So how do some become bone and others skin? | A3 · A3-s02 |
-| **needed** | `mm_txt_A3-T1-prompt_en_building.mp3` | [warm] Here is one cell from the lump. Try to make it into a bone cell. [pause] Switch genes on and off, then check. | A3 · A3-s03 (A3-T1) |
-| **needed** | `mm_txt_A3-T1-fb-correct_en_building.mp3` | [pleased] A bone cell: only the bone gene is switched on. [pause] The chromosomes did not change at all. | A3 · A3-s03 (A3-T1) feedback |
-| **needed** | `mm_txt_A3-fb-none_en_building.mp3` | [gently] No genes are switched on, so the cell is still undecided. [pause] Switch on the gene for the kind of cell you want. | A3 · A3-s03 (A3-T1) feedback |
-| **needed** | `mm_txt_mis-undecidedIsDone_en_building.mp3` | A cell with no tissue genes switched on is finished. | A3 · A3-s03 (A3-T1) mix-up |
-| **needed** | `mm_txt_A3-fb-wrong_en_building.mp3` | [gently] That gene makes a different kind of cell. [pause] Every cell has all three genes: choose which one to switch on. | A3 · A3-s03 (A3-T1) feedback |
-| **needed** | `mm_txt_mis-genesAdded_en_building.mp3` | A cell becomes a new type by gaining new genes. | A3 · A3-s03 (A3-T1) mix-up |
-| **needed** | `mm_txt_A3-fb-extra_en_building.mp3` | [gently] More than one gene is switched on, so the cell is mixed up. [pause] A finished cell uses only the genes for its own job. | A3 · A3-s03 (A3-T1) feedback |
-| **needed** | `mm_txt_mis-allGenesOn_en_building.mp3` | A cell switches on all of its genes. | A3 · A3-s03 (A3-T1) mix-up |
-| **needed** | `mm_txt_A3-trick-body1_en_building.mp3` | [warm] Every cell in Fig has every gene. [pause] A bone cell switches on the bone gene; a muscle cell, the muscle gene; a skin cell, the skin gene. | A3 · A3-s04 |
-| **needed** | `mm_txt_A3-trick-body2_en_building.mp3` | [warm] Look at the chromosomes under each cell: they are identical. [pause] Only the switched-on gene (glowing) is different. | A3 · A3-s04 |
-| **needed** | `mm_txt_A3-G1-prompt_en_building.mp3` | [warm] Make this cell into a muscle cell. | A3 · A3-s05 (A3-G1) |
-| **needed** | `mm_txt_A3-G1-step1_en_building.mp3` | [teacherly] Find the muscle gene and switch it on. | A3 · A3-s05 (A3-G1) worked step |
-| **needed** | `mm_txt_A3-G1-step2_en_building.mp3` | [teacherly] Make sure the other genes are switched off, then check. | A3 · A3-s05 (A3-G1) worked step |
-| **needed** | `mm_txt_A3-hint1_en_building.mp3` | [helpful] Each kind of cell uses the gene for its own job. | A3 · A3-s05 (A3-G1) hint |
-| **needed** | `mm_txt_A3-hint2_en_building.mp3` | [helpful] Only one tissue gene should be on. [pause] Switching a gene does not add or remove any DNA. | A3 · A3-s05 (A3-G1) hint |
-| **needed** | `mm_txt_A3-G1-fb-correct_en_building.mp3` | [pleased] A muscle cell: [pause] same chromosomes, with the muscle gene switched on. | A3 · A3-s05 (A3-G1) feedback |
-| **needed** | `mm_txt_A3-I1-prompt_en_building.mp3` | [warm] Make this cell into a skin cell, with Fig's orange colour. | A3 · A3-s06 (A3-I1) |
-| **needed** | `mm_txt_A3-I1-fb-correct_en_building.mp3` | [pleased] A skin cell. [pause] Three cell types so far, all from the same chromosomes. | A3 · A3-s06 (A3-I1) feedback |
-| **needed** | `mm_txt_A3-I2-prompt_en_building.mp3` | [warm] Compare the DNA in one of Fig's skin cells and one of her bone cells. | A3 · A3-s07 (A3-I2) |
-| **needed** | `mm_txt_A3-I2-hint_en_building.mp3` | [helpful] Both cells came from the same lump, by mitosis. | A3 · A3-s07 (A3-I2) hint |
-| **needed** | `mm_txt_A3-I2-optDiffDna_en_building.mp3` | Different DNA: skin DNA and bone DNA. | A3 · A3-s07 (A3-I2) choice |
-| **needed** | `mm_txt_A3-I2-fbDiffDna_en_building.mp3` | [gently] Mitosis copies the DNA exactly, so every cell has the same DNA. | A3 · A3-s07 (A3-I2) choice feedback |
-| **needed** | `mm_txt_mis-differentDnaPerTissue_en_building.mp3` | Each kind of tissue has its own DNA. | A3 · A3-s07 (A3-I2) mix-up |
-| **needed** | `mm_txt_A3-I2-optSame_en_building.mp3` | The same DNA, with different genes switched on. | A3 · A3-s07 (A3-I2) choice |
-| **needed** | `mm_txt_A3-I2-fbSame_en_building.mp3` | [pleased] Same DNA in every cell; what differs is which genes are switched on. | A3 · A3-s07 (A3-I2) choice feedback |
-| **needed** | `mm_txt_A3-I2-optLost_en_building.mp3` | The skin cell lost its bone genes. | A3 · A3-s07 (A3-I2) choice |
-| **needed** | `mm_txt_A3-I2-fbLost_en_building.mp3` | [gently] The bone gene is still there in a skin cell, just switched off. | A3 · A3-s07 (A3-I2) choice feedback |
-| **needed** | `mm_txt_mis-genesLost_en_building.mp3` | Cells lose the genes they don't use. | A3 · A3-s07 (A3-I2) mix-up |
-| **needed** | `mm_txt_A3-I2-optHalf_en_building.mp3` | Each has half of Fig's DNA. | A3 · A3-s07 (A3-I2) choice |
-| **needed** | `mm_txt_A3-I2-fbHalf_en_building.mp3` | [gently] Mitosis gives every cell a full set. | A3 · A3-s07 (A3-I2) choice feedback |
-| **needed** | `mm_txt_A3-GF-prompt_en_building.mp3` | [curious] Does a muscle cell in Fig's tail still have the skin gene? | A3 · A3-s07 (A3-I2-GF, Go further) |
-| **needed** | `mm_txt_A3-GF-hint_en_building.mp3` | [helpful] Think about what mitosis copies. | A3 · A3-s07 (A3-I2-GF, Go further) hint |
-| **needed** | `mm_txt_A3-GF-optGone_en_building.mp3` | No, it was removed when the cell became muscle. | A3 · A3-s07 (A3-I2-GF, Go further) choice |
-| **needed** | `mm_txt_A3-GF-fbGone_en_building.mp3` | [gently] Nothing is removed. [pause] The skin gene is still on the chromosome, switched off. | A3 · A3-s07 (A3-I2-GF, Go further) choice feedback |
-| **needed** | `mm_txt_A3-GF-optThere_en_building.mp3` | Yes, but it is switched off. | A3 · A3-s07 (A3-I2-GF, Go further) choice |
-| **needed** | `mm_txt_A3-GF-fbThere_en_building.mp3` | [pleased] Every cell keeps every gene. [pause] A muscle cell just doesn't use the skin gene. | A3 · A3-s07 (A3-I2-GF, Go further) choice feedback |
-| **needed** | `mm_txt_A3-GF-optOther_en_building.mp3` | No, muscle cells have muscle DNA. | A3 · A3-s07 (A3-I2-GF, Go further) choice |
-| **needed** | `mm_txt_A3-GF-fbOther_en_building.mp3` | [gently] All of Fig's cells have the same DNA. | A3 · A3-s07 (A3-I2-GF, Go further) choice feedback |
-| **needed** | `mm_txt_A3-GF-optMutant_en_building.mp3` | Only if the cell has a mutation. | A3 · A3-s07 (A3-I2-GF, Go further) choice |
-| **needed** | `mm_txt_A3-GF-fbMutant_en_building.mp3` | [gently] No mutation is needed: [pause] the gene is there in every cell. | A3 · A3-s07 (A3-I2-GF, Go further) choice feedback |
-| **needed** | `mm_txt_A3-regrow-body_en_building.mp3` | [warm] Mitosis made enough cells; switching genes on made them bone, muscle and skin. [pause] Step through the regrowth again. | A3 · A3-s08 |
-| **needed** | `mm_txt_A3-P1-prompt_en_building.mp3` | [curious] In the cold open, you predicted where Fig's body got the instructions to build a new tail. Read your prediction. [pause] What would you change or add now? | A3 · A3-s09 (A3-P1) |
-| **needed** | `mm_txt_frame-revise_en_building.mp3` | [encouraging] Now I think the instructions came from blank, and the cells became different because blank. | A3 · A3-s09 (A3-P1) sentence starter |
-| **needed** | `mm_txt_A3-check-body_en_building.mp3` | [encouraging] Three questions about how cells become different. [pause] Show what you know on your own: hints are off. | A3 · A3-s10 |
-| **needed** | `mm_txt_A3-C1-prompt_en_building.mp3` | [curious] A person's liver cell and nerve cell look and act very differently. [pause] Which is true about their genes? | A3 · A3-s11 (A3-C1) |
-| **needed** | `mm_txt_A3-C1-optLiverMore_en_building.mp3` | The liver cell has extra genes the nerve cell does not. | A3 · A3-s11 (A3-C1) choice |
-| **needed** | `mm_txt_A3-C1-fbLiverMore_en_building.mp3` | [gently] Every cell has the same genes; none gets extra. | A3 · A3-s11 (A3-C1) choice feedback |
-| **needed** | `mm_txt_A3-C1-optDifferent_en_building.mp3` | They have completely different DNA. | A3 · A3-s11 (A3-C1) choice |
-| **needed** | `mm_txt_A3-C1-fbDifferent_en_building.mp3` | [gently] Cells in one body have the same DNA, made by mitosis. | A3 · A3-s11 (A3-C1) choice feedback |
-| **needed** | `mm_txt_A3-C1-optSame_en_building.mp3` | They have the same genes, but use different ones. | A3 · A3-s11 (A3-C1) choice |
-| **needed** | `mm_txt_A3-C1-fbSame_en_building.mp3` | [pleased] Same genes in both; each switches on the ones for its job. | A3 · A3-s11 (A3-C1) choice feedback |
-| **needed** | `mm_txt_A3-C1-optNoGenes_en_building.mp3` | The nerve cell has no genes left. | A3 · A3-s11 (A3-C1) choice |
-| **needed** | `mm_txt_A3-C1-fbNoGenes_en_building.mp3` | [gently] Every cell keeps all its genes. | A3 · A3-s11 (A3-C1) choice feedback |
-| **needed** | `mm_txt_A3-C2-prompt_en_building.mp3` | [warm] Make this cell into a skin cell. | A3 · A3-s12 (A3-C2) |
-| **needed** | `mm_txt_A3-C2-fb-correct_en_building.mp3` | [pleased] Skin gene on, the others off. | A3 · A3-s12 (A3-C2) feedback |
-| **needed** | `mm_txt_A3-C3-prompt_en_building.mp3` | [curious] Why is a muscle cell not a skin cell? | A3 · A3-s13 (A3-C3) |
-| **needed** | `mm_txt_A3-C3-optSwitched_en_building.mp3` | It has the muscle gene switched on and the skin gene switched off. | A3 · A3-s13 (A3-C3) choice |
-| **needed** | `mm_txt_A3-C3-fbSwitched_en_building.mp3` | [pleased] Same genes, different ones switched on. | A3 · A3-s13 (A3-C3) choice feedback |
-| **needed** | `mm_txt_A3-C3-optMutation_en_building.mp3` | A mutation turned its skin gene into a muscle gene. | A3 · A3-s13 (A3-C3) choice |
-| **needed** | `mm_txt_A3-C3-fbMutation_en_building.mp3` | [gently] No mutation is needed: [pause] both genes are in every cell. | A3 · A3-s13 (A3-C3) choice feedback |
-| **needed** | `mm_txt_A3-C3-optFewer_en_building.mp3` | It has fewer chromosomes than a skin cell. | A3 · A3-s13 (A3-C3) choice |
-| **needed** | `mm_txt_A3-C3-fbFewer_en_building.mp3` | [gently] Mitosis gives every cell the same chromosomes. | A3 · A3-s13 (A3-C3) choice feedback |
-| **needed** | `mm_txt_A3-C3-optParent_en_building.mp3` | It came from a different parent cell with different DNA. | A3 · A3-s13 (A3-C3) choice |
-| **needed** | `mm_txt_A3-C3-fbParent_en_building.mp3` | [gently] All the cells came from the same lump, with the same DNA. | A3 · A3-s13 (A3-C3) choice feedback |
-| **needed** | `mm_txt_A3-end-body1_en_building.mp3` | [warm] Every cell has the same DNA, copied by mitosis. [pause] Cells become bone, muscle or skin by switching on different genes. | A3 · A3-s14 |
-| **needed** | `mm_txt_A3-end-body2_en_building.mp3` | [warm] That is how Fig rebuilt her tail. [pause] Next: where this model is wrong. | A3 · A3-s14 |
-| **needed** | `mm_txt_A4-R1-prompt_en_building.mp3` | [curious] An X-shaped chromosome: [pause] how many chromosomes, and how many DNA molecules? | A4 · A4-s01 (A4-R1) |
-| **needed** | `mm_txt_A4-R2-prompt_en_building.mp3` | [curious] What does mitosis make? | A4 · A4-s01 (A4-R2) |
-| **needed** | `mm_txt_A4-R3-prompt_en_building.mp3` | [curious] Why do most cells on a slide look like they are in interphase? | A4 · A4-s01 (A4-R3) |
-| **needed** | `mm_txt_A4-R4-prompt_en_building.mp3` | [curious] How can a bone cell and a skin cell have the same DNA but be different? | A4 · A4-s01 (A4-R4) |
-| **needed** | `mm_txt_A4-limits-body1_en_building.mp3` | [warm] Every model leaves things out. [pause] The card shows what ours simplifies, and what is really true. | A4 · A4-s02 |
-| **needed** | `mm_txt_A4-limits-body2_en_building.mp3` | [warm] Leaving things out is what makes a model useful: it shows the main idea clearly. [pause] The trick is knowing what was left out. | A4 · A4-s02 |
-| **needed** | `mm_txt_A4-L1-prompt_en_building.mp3` | [curious] Which is a real way our model newt is different from a real newt? | A4 · A4-s03 (A4-L1) |
-| **needed** | `mm_txt_A4-L1-hint_en_building.mp3` | [helpful] Look at the first row of the card. | A4 · A4-s03 (A4-L1) hint |
-| **needed** | `mm_txt_A4-L1-optMore_en_building.mp3` | Real newts have many more chromosomes. | A4 · A4-s03 (A4-L1) choice |
-| **needed** | `mm_txt_A4-L1-fbMore_en_building.mp3` | [pleased] Our newt has four to keep the counting simple; real newts have many more. | A4 · A4-s03 (A4-L1) choice feedback |
-| **needed** | `mm_txt_A4-L1-optNoCopy_en_building.mp3` | Real cells divide without copying. | A4 · A4-s03 (A4-L1) choice |
-| **needed** | `mm_txt_A4-L1-fbNoCopy_en_building.mp3` | [gently] Real cells copy their chromosomes before mitosis too; the model got that part right. | A4 · A4-s03 (A4-L1) choice feedback |
-| **needed** | `mm_txt_A4-L1-optLabels_en_building.mp3` | Real chromosomes are labelled M and P. | A4 · A4-s03 (A4-L1) choice |
-| **needed** | `mm_txt_A4-L1-fbLabels_en_building.mp3` | [gently] The labels are a model trick. [pause] Real chromosomes are not coloured or labelled. | A4 · A4-s03 (A4-L1) choice feedback |
-| **needed** | `mm_txt_mis-labelsAreReal_en_building.mp3` | Real chromosomes come labelled and coloured. | A4 · A4-s03 (A4-L1) mix-up |
-| **needed** | `mm_txt_A4-L1-optHalf_en_building.mp3` | Real mitosis halves the chromosomes. | A4 · A4-s03 (A4-L1) choice |
-| **needed** | `mm_txt_A4-L1-fbHalf_en_building.mp3` | [gently] Real mitosis keeps the full set, just like the model. | A4 · A4-s03 (A4-L1) choice feedback |
-| **needed** | `mm_txt_A4-L2-prompt_en_building.mp3` | [curious] "Share of cells equals share of time" only works if which is true? | A4 · A4-s04 (A4-L2) |
-| **needed** | `mm_txt_A4-L2-hint_en_building.mp3` | [helpful] Look at the timing row of the card. | A4 · A4-s04 (A4-L2) hint |
-| **needed** | `mm_txt_A4-L2-optSame_en_building.mp3` | Every phase takes the same time. | A4 · A4-s04 (A4-L2) choice |
-| **needed** | `mm_txt_A4-L2-fbSame_en_building.mp3` | [gently] If phases took the same time, the counts would be equal; the method is for when they differ. | A4 · A4-s04 (A4-L2) choice feedback |
-| **needed** | `mm_txt_A4-L2-optRandom_en_building.mp3` | Cells divide at random, independent times. | A4 · A4-s04 (A4-L2) choice |
-| **needed** | `mm_txt_A4-L2-fbRandom_en_building.mp3` | [pleased] If cells were in step with each other, a slide would catch them all in one phase. | A4 · A4-s04 (A4-L2) choice feedback |
-| **needed** | `mm_txt_A4-L2-optFast_en_building.mp3` | Phases with more cells are faster. | A4 · A4-s04 (A4-L2) choice |
-| **needed** | `mm_txt_A4-L2-fbFast_en_building.mp3` | [gently] More cells means a longer phase, not a faster one. | A4 · A4-s04 (A4-L2) choice feedback |
-| **needed** | `mm_txt_A4-L2-optRest_en_building.mp3` | Cells rest during interphase. | A4 · A4-s04 (A4-L2) choice |
-| **needed** | `mm_txt_A4-L2-fbRest_en_building.mp3` | [gently] Interphase cells are busy, and that is not what makes the method work. | A4 · A4-s04 (A4-L2) choice feedback |
-| **needed** | `mm_txt_A4-check-body1_en_building.mp3` | [encouraging] Five questions about new situations. [pause] Show what you know on your own: hints, worked steps and sentence starters are off. | A4 · A4-s05 |
-| **needed** | `mm_txt_A4-check-body2_en_building.mp3` | [encouraging] Your first answer counts. [pause] The last question asks you to explain in your own words; your teacher will read it. | A4 · A4-s05 |
-| **needed** | `mm_txt_A4-C1-prompt_en_building.mp3` | [warm] This cell comes from a sea star's arm, which is regrowing. [pause] Divide it so both new cells match the parent. | A4 · A4-s06 (A4-C1) |
-| **needed** | `mm_txt_A4-C1-fb-correct_en_building.mp3` | [pleased] Both new cells match the parent. | A4 · A4-s06 (A4-C1) feedback |
-| **needed** | `mm_txt_A4-C2-prompt_en_building.mp3` | [curious] You cut your finger. New skin cells fill the cut. [pause] How does their DNA compare with the skin cells next to the cut? | A4 · A4-s07 (A4-C2) |
-| **needed** | `mm_txt_A4-C2-optHalf_en_building.mp3` | They have half as much DNA. | A4 · A4-s07 (A4-C2) choice |
-| **needed** | `mm_txt_A4-C2-fbHalf_en_building.mp3` | [gently] Mitosis gives each new cell a full set. | A4 · A4-s07 (A4-C2) choice feedback |
-| **needed** | `mm_txt_A4-C2-optNeighbour_en_building.mp3` | The same DNA as the cells next to them. | A4 · A4-s07 (A4-C2) choice |
-| **needed** | `mm_txt_A4-C2-fbNeighbour_en_building.mp3` | [pleased] The new cells were made by mitosis, so they have the same DNA. | A4 · A4-s07 (A4-C2) choice feedback |
-| **needed** | `mm_txt_A4-C2-optNew_en_building.mp3` | New genes for healing were added. | A4 · A4-s07 (A4-C2) choice |
-| **needed** | `mm_txt_A4-C2-fbNew_en_building.mp3` | [gently] No genes are added; healing uses the genes every cell already has. | A4 · A4-s07 (A4-C2) choice feedback |
-| **needed** | `mm_txt_A4-C2-optBlood_en_building.mp3` | They copy DNA from the blood. | A4 · A4-s07 (A4-C2) choice |
-| **needed** | `mm_txt_A4-C2-fbBlood_en_building.mp3` | [gently] Each new cell gets its DNA by mitosis from the cell that divided. | A4 · A4-s07 (A4-C2) choice feedback |
-| **needed** | `mm_txt_A4-C3-prompt_en_building.mp3` | [curious] A plant's root cells and leaf cells look very different. [pause] Which is the best explanation? | A4 · A4-s08 (A4-C3) |
-| **needed** | `mm_txt_A4-C3-optLost_en_building.mp3` | Root cells lost their leaf genes. | A4 · A4-s08 (A4-C3) choice |
-| **needed** | `mm_txt_A4-C3-fbLost_en_building.mp3` | [gently] Root cells keep every gene; the leaf genes are switched off. | A4 · A4-s08 (A4-C3) choice feedback |
-| **needed** | `mm_txt_A4-C3-optDiff_en_building.mp3` | Roots and leaves have different DNA. | A4 · A4-s08 (A4-C3) choice |
-| **needed** | `mm_txt_A4-C3-fbDiff_en_building.mp3` | [gently] A plant's cells all have the same DNA, made by mitosis. | A4 · A4-s08 (A4-C3) choice feedback |
-| **needed** | `mm_txt_A4-C3-optSwitched_en_building.mp3` | They have the same genes, but different genes are switched on. | A4 · A4-s08 (A4-C3) choice |
-| **needed** | `mm_txt_A4-C3-fbSwitched_en_building.mp3` | [pleased] Same genes everywhere; root and leaf cells switch on different ones. | A4 · A4-s08 (A4-C3) choice feedback |
-| **needed** | `mm_txt_A4-C3-optSun_en_building.mp3` | Sunlight adds new genes to the leaves. | A4 · A4-s08 (A4-C3) choice |
-| **needed** | `mm_txt_A4-C3-fbSun_en_building.mp3` | [gently] Light does not add genes; leaf cells use genes they already have. | A4 · A4-s08 (A4-C3) choice feedback |
-| **needed** | `mm_txt_A4-C4-prompt_en_building.mp3` | [curious] Two skin slides: slide X, from a healing wound, has fourteen of thirty-six cells dividing; slide Y, from healthy skin, has two of thirty-six. [pause] Which came from the part that is growing faster? | A4 · A4-s09 (A4-C4) |
-| **needed** | `mm_txt_A4-C4-optX_en_building.mp3` | Slide X. | A4 · A4-s09 (A4-C4) choice |
-| **needed** | `mm_txt_A4-C4-fbX_en_building.mp3` | [pleased] More dividing cells means more mitosis, so faster growth: [pause] healing tissue. | A4 · A4-s09 (A4-C4) choice feedback |
-| **needed** | `mm_txt_A4-C4-optY_en_building.mp3` | Slide Y. | A4 · A4-s09 (A4-C4) choice |
-| **needed** | `mm_txt_A4-C4-fbY_en_building.mp3` | [gently] Fewer dividing cells means slower growth. | A4 · A4-s09 (A4-C4) choice feedback |
-| **needed** | `mm_txt_A4-C4-optSame_en_building.mp3` | Both are growing at the same rate. | A4 · A4-s09 (A4-C4) choice |
-| **needed** | `mm_txt_A4-C4-fbSame_en_building.mp3` | [gently] The counts are very different, so the growth is too. | A4 · A4-s09 (A4-C4) choice feedback |
-| **needed** | `mm_txt_A4-C4-optNeither_en_building.mp3` | Neither; skin cells only rest. | A4 · A4-s09 (A4-C4) choice |
-| **needed** | `mm_txt_A4-C4-fbNeither_en_building.mp3` | [gently] Skin cells divide all the time to replace old ones, faster in a wound. | A4 · A4-s09 (A4-C4) choice feedback |
-| **needed** | `mm_txt_A4-C5-prompt_en_building.mp3` | [warm] In your own words: how can a body rebuild a lost part, like Fig's tail? [pause] Use the words mitosis, DNA and genes. | A4 · A4-s10 (A4-C5) |
-| **needed** | `mm_txt_A4-end-body1_en_building.mp3` | [warm] You used a model of chromosomes, mitosis and gene switches to explain how a body grows and repairs itself. | A4 · A4-s11 |
-| **needed** | `mm_txt_A4-end-body2_en_building.mp3` | [warm] Models leave things out; knowing what they leave out is part of using them well. | A4 · A4-s11 |
-| **needed** | `mm_txt_A-end-body1_en_building.mp3` | [warm] Mitosis builds and repairs Fig, and every cell it makes has the same DNA. [pause] The life cycle shows where that happens. | A-end · Aend-s01 |
-| **needed** | `mm_txt_A-end-body2_en_building.mp3` | [warm] The grey half (making eggs and sperm, and fertilisation) is Part B. [pause] Something about it is going to surprise everyone. | A-end · Aend-s01 |
-| **needed** | `mm_txt_A-end-done-body1_en_building.mp3` | [warm] Every cell in Fig's body has the same DNA: [pause] mitosis copies it faithfully, and genes switched on or off make bone, muscle and skin. | A-end · Aend-s02 |
-| **needed** | `mm_txt_A-end-done-body2_en_building.mp3` | [warm] Hold that thought. [pause] In Part B, a DNA test says Fig is not the mother of her own hatchlings. | A-end · Aend-s02 |
-| **needed** | `mm_txt_B0-title-body_en_building.mp3` | [warm] Breeding season at Mossbank. [pause] Six hatchlings, one routine DNA test, and a result nobody expected. | B0 · B0-s01 |
-| **needed** | `mm_txt_B0-story1-body_en_building.mp3` | [warm] Barty and Fig are the only adults in the breeding tank. | B0 · B0-s02 |
-| **needed** | `mm_txt_B0-story2-body_en_building.mp3` | [warm] A DNA profile shows bands. [pause] A parent and a young newt share one band in every marker, because the young newt got half its DNA from each parent. | B0 · B0-s03 |
-| **needed** | `mm_txt_B0-T1-prompt_en_building.mp3` | [warm] Mark every band in Hatchling two's lane that matches a band in Barty's lane. | B0 · B0-s04 (B0-T1) |
-| **needed** | `mm_txt_B0-T1-step1_en_building.mp3` | [teacherly] Find Hatchling two's lane and Barty's lane. [pause] Each lane has two bands in every marker. | B0 · B0-s04 (B0-T1) worked step |
-| **needed** | `mm_txt_B0-T1-step2_en_building.mp3` | [teacherly] Look at marker one. [pause] Hatchling two's lower band sits at the same height as one of Barty's bands: that band matches. | B0 · B0-s04 (B0-T1) worked step |
-| **needed** | `mm_txt_B0-T1-step3_en_building.mp3` | [teacherly] Do the same for every marker. [pause] A father matches once in each marker. | B0 · B0-s04 (B0-T1) worked step |
-| **needed** | `mm_txt_B0-T1-hint1_en_building.mp3` | [helpful] Go one marker at a time. [pause] Is either of Hatchling two's bands at the same height as a Barty band? | B0 · B0-s04 (B0-T1) hint |
-| **needed** | `mm_txt_B0-T1-hint2_en_building.mp3` | [helpful] There is exactly one match in every marker: [pause] six in all. | B0 · B0-s04 (B0-T1) hint |
-| **needed** | `mm_txt_B0-T1-fb-correct_en_building.mp3` | [pleased] One band from Barty in every marker. [pause] Half of Hatchling two's DNA came from him: Barty is the father. | B0 · B0-s04 (B0-T1) feedback |
-| **needed** | `mm_txt_gel-fb-missed_en_building.mp3` | [gently] Some matching bands aren't marked yet. [pause] Check each marker again. | B0 · B0-s04 (B0-T1) feedback |
-| **needed** | `mm_txt_gel-fb-extra_en_building.mp3` | [gently] A marked band doesn't match. [pause] A band only matches if it sits at exactly the same height, in the same marker. | B0 · B0-s04 (B0-T1) feedback |
-| **needed** | `mm_txt_mis-b-band-near-match_en_building.mp3` | Bands that are close in height count as a match. | B0 · B0-s04 (B0-T1) mix-up |
-| **needed** | `mm_txt_B0-T2-prompt_en_building.mp3` | [warm] Now mark every band in Hatchling two's lane that matches Fig's tail clip. | B0 · B0-s05 (B0-T2) |
-| **needed** | `mm_txt_B0-T2-hint1_en_building.mp3` | [helpful] Compare Hatchling two with Fig's tail clip, one marker at a time. | B0 · B0-s05 (B0-T2) hint |
-| **needed** | `mm_txt_B0-T2-fb-correct_en_building.mp3` | [pleased] Only one band matches, in marker three. [pause] A mother should match once in every marker, so this test says Fig is not the mother. | B0 · B0-s05 (B0-T2) feedback |
-| **needed** | `mm_txt_B0-T3-prompt_en_building.mp3` | [curious] Five of Hatchling two's bands match neither Barty nor Fig's tail clip. [pause] Where must those bands have come from? | B0 · B0-s06 (B0-T3) |
-| **needed** | `mm_txt_B0-T3-opt-mother_en_building.mp3` | From the hatchling's mother, whoever she is. | B0 · B0-s06 (B0-T3) choice |
-| **needed** | `mm_txt_B0-T3-fb-mother_en_building.mp3` | [pleased] Every hatchling gets half its DNA from its mother. [pause] Those bands are the mother's half. | B0 · B0-s06 (B0-T3) choice feedback |
-| **needed** | `mm_txt_B0-T3-opt-itself_en_building.mp3` | The hatchling made new DNA for itself. | B0 · B0-s06 (B0-T3) choice |
-| **needed** | `mm_txt_B0-T3-fb-itself_en_building.mp3` | [gently] Young animals don't make new DNA; they get it all from their parents. | B0 · B0-s06 (B0-T3) choice feedback |
-| **needed** | `mm_txt_mis-b-dna-from-nowhere_en_building.mp3` | Young animals make new DNA for themselves. | B0 · B0-s06 (B0-T3) mix-up |
-| **needed** | `mm_txt_B0-T3-opt-barty_en_building.mp3` | From Barty, but they changed on the way. | B0 · B0-s06 (B0-T3) choice |
-| **needed** | `mm_txt_B0-T3-fb-barty_en_building.mp3` | [gently] Barty's half already matched, one band per marker. [pause] These are the other half. | B0 · B0-s06 (B0-T3) choice feedback |
-| **needed** | `mm_txt_mis-b-all-from-father_en_building.mp3` | All of a hatchling's DNA can come from one parent. | B0 · B0-s06 (B0-T3) mix-up |
-| **needed** | `mm_txt_B0-T3-opt-broken_en_building.mp3` | Nowhere: the test must be broken. | B0 · B0-s06 (B0-T3) choice |
-| **needed** | `mm_txt_B0-T3-fb-broken_en_building.mp3` | [gently] Barty's matches came from the same test, and they worked perfectly. | B0 · B0-s06 (B0-T3) choice feedback |
-| **needed** | `mm_txt_mis-b-test-error_en_building.mp3` | A surprising result means the test is wrong. | B0 · B0-s06 (B0-T3) mix-up |
-| **needed** | `mm_txt_B0-P1-prompt_en_building.mp3` | [warm] Tomás thinks someone swapped the eggs. What do you think could explain the test? [pause] Write your best idea. | B0 · B0-s07 (B0-P1) |
-| **needed** | `mm_txt_B0-P1-frame_en_building.mp3` | [encouraging] I think the test says Fig is not the mother because blank. | B0 · B0-s07 (B0-P1) sentence starter |
-| **needed** | `mm_txt_B1-body_en_building.mp3` | [warm] The evidence board is empty. [pause] Start with what you already know from Part A. | B1 · B1-s01 |
-| **needed** | `mm_txt_B1-R1-prompt_en_building.mp3` | [curious] What does mitosis make? | B1 · B1-s02 (B1-R1) |
-| **needed** | `mm_txt_B1-R2-prompt_en_building.mp3` | [curious] Fig's cells have two pairs of chromosomes. [pause] Where did the two chromosomes of a pair come from? | B1 · B1-s02 (B1-R2) |
-| **needed** | `mm_txt_B1-R3-prompt_en_building.mp3` | [curious] An X-shaped chromosome: [pause] how many DNA molecules does it hold? | B1 · B1-s02 (B1-R3) |
-| **needed** | `mm_txt_B1-R4-prompt_en_building.mp3` | [curious] A tail cell and a skin cell from Fig: same DNA or different? [pause] Why? | B1 · B1-s02 (B1-R4) |
-| **needed** | `mm_txt_B1-end-body1_en_building.mp3` | [encouraging] Every body cell has the same DNA, because mitosis copies it exactly. [pause] A hatchling gets half its DNA from each parent. | B1 · B1-s03 |
-| **needed** | `mm_txt_B1-end-body2_en_building.mp3` | [encouraging] So if Fig is the mother, Hatchling two should match her in every marker. It doesn't. [pause] Something in that reasoning has to give. | B1 · B1-s03 |
-| **needed** | `mm_txt_B2-R1-prompt_en_building.mp3` | [curious] How much of Hatchling two's DNA came from Barty? | B2 · B2-s01 (B2-R1) |
-| **needed** | `mm_txt_B2-R2-prompt_en_building.mp3` | [curious] What does mitosis do to the number of chromosomes? | B2 · B2-s01 (B2-R2) |
-| **needed** | `mm_txt_B2-R3-prompt_en_building.mp3` | [curious] What is a homologous pair? | B2 · B2-s01 (B2-R3) |
-| **needed** | `mm_txt_B2-meiosis-body1_en_building.mp3` | [warm] Watch one of Fig's egg-making cells. [pause] It copies its chromosomes, then divides twice, so each new cell gets one chromosome from every pair. | B2 · B2-s02 |
-| **needed** | `mm_txt_B2-meiosis-body2_en_building.mp3` | [warm] Keep an eye on the counts: [pause] four chromosomes in the starting cell, two in each new cell. | B2 · B2-s02 |
-| **needed** | `mm_txt_B2-G1-prompt_en_building.mp3` | [warm] Make one egg from Fig's egg-making cell. | B2 · B2-s03 (B2-G1) |
-| **needed** | `mm_txt_B2-G1-step1_en_building.mp3` | [teacherly] Pair one has two versions: the one from Fig's mother (A, E) and the one from her father (a, e). An egg gets one of them. [pause] Pick either. | B2 · B2-s03 (B2-G1) worked step |
-| **needed** | `mm_txt_B2-G1-step2_en_building.mp3` | [teacherly] Do the same for pair two: [pause] one of B or b. | B2 · B2-s03 (B2-G1) worked step |
-| **needed** | `mm_txt_B2-G1-step3_en_building.mp3` | [teacherly] Check: one chromosome from each pair, two in all. [pause] That is half of Fig's four. | B2 · B2-s03 (B2-G1) worked step |
-| **needed** | `mm_txt_B2-G1-hint1_en_building.mp3` | [helpful] An egg gets one chromosome from every pair: [pause] not both, and not none. | B2 · B2-s03 (B2-G1) hint |
-| **needed** | `mm_txt_B2-G1-hint2_en_building.mp3` | [helpful] Fig has two pairs, so an egg has two chromosomes. | B2 · B2-s03 (B2-G1) hint |
-| **needed** | `mm_txt_B2-G1-fb-correct_en_building.mp3` | [pleased] One from each pair: two chromosomes. [pause] When this egg meets a sperm with two more, the hatchling has four. | B2 · B2-s03 (B2-G1) feedback |
-| **needed** | `mm_txt_gamete-fb-full-set_en_building.mp3` | [gently] That is all of them: a full set. [pause] If eggs and sperm had full sets, the young would end up with twice as many chromosomes as their parents. | B2 · B2-s03 (B2-G1) feedback |
-| **needed** | `mm_txt_mis-b-gamete-full-set_en_building.mp3` | Eggs and sperm get a full set of chromosomes, like body cells. | B2 · B2-s03 (B2-G1) mix-up |
-| **needed** | `mm_txt_gamete-fb-both-of-pair_en_building.mp3` | [gently] This one has both chromosomes of a pair and is missing another pair. [pause] Every pair must send exactly one. | B2 · B2-s03 (B2-G1) feedback |
-| **needed** | `mm_txt_mis-b-gamete-both-of-pair_en_building.mp3` | An egg or sperm can get both chromosomes of a pair. | B2 · B2-s03 (B2-G1) mix-up |
-| **needed** | `mm_txt_gamete-fb-missing-pair_en_building.mp3` | [gently] One pair has no chromosome here. [pause] Every pair must send one, or the young would be missing those genes. | B2 · B2-s03 (B2-G1) feedback |
-| **needed** | `mm_txt_mis-b-gamete-missing-pair_en_building.mp3` | An egg or sperm can leave out a whole pair. | B2 · B2-s03 (B2-G1) mix-up |
-| **needed** | `mm_txt_B2-I1-prompt_en_building.mp3` | [warm] Make one sperm from Barty's sperm-making cell. | B2 · B2-s04 (B2-I1) |
-| **needed** | `mm_txt_B2-I1-hint1_en_building.mp3` | [helpful] Same rule as for eggs: [pause] one chromosome from every pair. | B2 · B2-s04 (B2-I1) hint |
+| ✓ recorded | `mm_txt_A2b-O1-prompt_en_building.mp3` | [warm] This slide comes from Fig's old tail. [pause] Sort every cell, then check. | A2b · A2b-s09 (A2b-O1) |
+| ✓ recorded | `mm_txt_A2b-O2-prompt_en_building.mp3` | [curious] Almost every cell in the old tail is in interphase. [pause] Why? | A2b · A2b-s10 (A2b-O2) |
+| ✓ recorded | `mm_txt_A2b-O2-hint_en_building.mp3` | [helpful] Compare with the new tail tip: [pause] which one is still growing? | A2b · A2b-s10 (A2b-O2) hint |
+| ✓ recorded | `mm_txt_A2b-O2-optDone_en_building.mp3` | The old tail has finished growing, so few cells are dividing. | A2b · A2b-s10 (A2b-O2) choice |
+| ✓ recorded | `mm_txt_A2b-O2-fbDone_en_building.mp3` | [pleased] Finished tissue does its job instead of growing, so most cells stay in interphase. [pause] The growing tip has more dividing cells. | A2b · A2b-s10 (A2b-O2) choice feedback |
+| ✓ recorded | `mm_txt_A2b-O2-optDead_en_building.mp3` | Cells in interphase are resting and not doing anything. | A2b · A2b-s10 (A2b-O2) choice |
+| ✓ recorded | `mm_txt_A2b-O2-fbDead_en_building.mp3` | [gently] Interphase cells are busy: [pause] they do their jobs, and they grow and copy their DNA when they are getting ready to divide. | A2b · A2b-s10 (A2b-O2) choice feedback |
+| ✓ recorded | `mm_txt_A2b-O2-optFast_en_building.mp3` | Interphase is very fast in old tissue. | A2b · A2b-s10 (A2b-O2) choice |
+| ✓ recorded | `mm_txt_A2b-O2-fbFast_en_building.mp3` | [gently] If interphase were fast, few cells would be caught in it. [pause] Almost all are. | A2b · A2b-s10 (A2b-O2) choice feedback |
+| ✓ recorded | `mm_txt_A2b-O2-optDiffDna_en_building.mp3` | Old-tail cells have different DNA from new-tail cells. | A2b · A2b-s10 (A2b-O2) choice |
+| ✓ recorded | `mm_txt_A2b-O2-fbDiffDna_en_building.mp3` | [gently] Every cell in Fig has the same DNA, made by mitosis. | A2b · A2b-s10 (A2b-O2) choice feedback |
+| ✓ recorded | `mm_txt_A2b-onion-body_en_building.mp3` | [warm] Onion root tips grow fast, like Fig's new tail. [pause] Count a slice of root tip the same way. | A2b · A2b-s11 |
+| ✓ recorded | `mm_txt_A2b-N1-prompt_en_building.mp3` | [warm] Sort every cell in the onion root tip, then check. | A2b · A2b-s12 (A2b-N1) |
+| ✓ recorded | `mm_txt_A2b-N2-fb-correct_en_building.mp3` | [pleased] Right. [pause] The same method works for any growing tissue. | A2b · A2b-s13 (A2b-N2) feedback |
+| ✓ recorded | `mm_txt_A2b-check-body_en_building.mp3` | [encouraging] Three questions about the cell cycle. [pause] Show what you know on your own: hints are off. | A2b · A2b-s14 |
+| ✓ recorded | `mm_txt_A2b-C1-prompt_en_building.mp3` | [curious] In a slice of a growing leaf, thirty of thirty-six cells are in interphase. [pause] What does this tell you? | A2b · A2b-s15 (A2b-C1) |
+| ✓ recorded | `mm_txt_A2b-C1-optFast_en_building.mp3` | Interphase is the fastest phase. | A2b · A2b-s15 (A2b-C1) choice |
+| ✓ recorded | `mm_txt_A2b-C1-fbFast_en_building.mp3` | [gently] More cells in a phase means a longer phase, not a faster one. | A2b · A2b-s15 (A2b-C1) choice feedback |
+| ✓ recorded | `mm_txt_A2b-C1-optRest_en_building.mp3` | Most of these cells are resting and doing nothing. | A2b · A2b-s15 (A2b-C1) choice |
+| ✓ recorded | `mm_txt_A2b-C1-fbRest_en_building.mp3` | [gently] Interphase cells grow, work and copy their DNA. | A2b · A2b-s15 (A2b-C1) choice feedback |
+| ✓ recorded | `mm_txt_A2b-C1-optLong_en_building.mp3` | Cells spend most of their cycle in interphase. | A2b · A2b-s15 (A2b-C1) choice |
+| ✓ recorded | `mm_txt_A2b-C1-fbLong_en_building.mp3` | [pleased] Most cells are caught in interphase because it takes most of the cycle. | A2b · A2b-s15 (A2b-C1) choice feedback |
+| ✓ recorded | `mm_txt_A2b-C1-optBroken_en_building.mp3` | The leaf cells cannot divide. | A2b · A2b-s15 (A2b-C1) choice |
+| ✓ recorded | `mm_txt_A2b-C1-fbBroken_en_building.mp3` | [gently] Six cells are dividing, so the leaf cells can divide. | A2b · A2b-s15 (A2b-C1) choice feedback |
+| ✓ recorded | `mm_txt_A2b-C2-prompt_en_building.mp3` | [curious] In a slice of root tip, six of forty-eight cells are in metaphase. The cycle takes twenty-four hours. [pause] About how long is metaphase? | A2b · A2b-s16 (A2b-C2) |
+| ✓ recorded | `mm_txt_A2b-C2-opt6_en_building.mp3` | Six hours. | A2b · A2b-s16 (A2b-C2) choice |
+| ✓ recorded | `mm_txt_A2b-C2-fb6_en_building.mp3` | [gently] Six is the number of cells. [pause] Six divided by forty-eight is the share: one eighth. | A2b · A2b-s16 (A2b-C2) choice feedback |
+| ✓ recorded | `mm_txt_mis-percentIsCount_en_building.mp3` | The number of cells is the same as the share of cells. | A2b · A2b-s16 (A2b-C2) mix-up |
+| ✓ recorded | `mm_txt_A2b-C2-opt3_en_building.mp3` | Three hours. | A2b · A2b-s16 (A2b-C2) choice |
+| ✓ recorded | `mm_txt_A2b-C2-fb3_en_building.mp3` | [pleased] Six divided by forty-eight equals one eighth, and one eighth of twenty-four hours is three hours. | A2b · A2b-s16 (A2b-C2) choice feedback |
+| ✓ recorded | `mm_txt_A2b-C2-opt12_en_building.mp3` | Twelve point five hours. | A2b · A2b-s16 (A2b-C2) choice |
+| ✓ recorded | `mm_txt_A2b-C2-fb12_en_building.mp3` | [gently] Twelve point five is the percent. [pause] Hours are twelve point five percent of twenty-four, not of one hundred. | A2b · A2b-s16 (A2b-C2) choice feedback |
+| ✓ recorded | `mm_txt_mis-hoursIsPercent_en_building.mp3` | The percent is the number of hours. | A2b · A2b-s16 (A2b-C2) mix-up |
+| ✓ recorded | `mm_txt_A2b-C2-opt8_en_building.mp3` | Eight hours. | A2b · A2b-s16 (A2b-C2) choice |
+| ✓ recorded | `mm_txt_A2b-C2-fb8_en_building.mp3` | [gently] Check the share: [pause] six divided by forty-eight is one eighth, so one eighth of twenty-four hours. | A2b · A2b-s16 (A2b-C2) choice feedback |
+| ✓ recorded | `mm_txt_mis-hoursNotScaled_en_building.mp3` | The hours don't depend on the length of the cycle. | A2b · A2b-s16 (A2b-C2) mix-up |
+| ✓ recorded | `mm_txt_A2b-C3-prompt_en_building.mp3` | [curious] On one slide, phase A has nine cells and phase B has two cells. [pause] Which phase lasts longer? | A2b · A2b-s17 (A2b-C3) |
+| ✓ recorded | `mm_txt_A2b-C3-optA_en_building.mp3` | Phase A. | A2b · A2b-s17 (A2b-C3) choice |
+| ✓ recorded | `mm_txt_A2b-C3-fbA_en_building.mp3` | [pleased] More cells caught in a phase means cells spend longer in it. | A2b · A2b-s17 (A2b-C3) choice feedback |
+| ✓ recorded | `mm_txt_A2b-C3-optB_en_building.mp3` | Phase B. | A2b · A2b-s17 (A2b-C3) choice |
+| ✓ recorded | `mm_txt_A2b-C3-fbB_en_building.mp3` | [gently] Fewer cells means cells pass through quickly: [pause] phase B is shorter. | A2b · A2b-s17 (A2b-C3) choice feedback |
+| ✓ recorded | `mm_txt_A2b-C3-optSame_en_building.mp3` | They last the same time. | A2b · A2b-s17 (A2b-C3) choice |
+| ✓ recorded | `mm_txt_A2b-C3-fbSame_en_building.mp3` | [gently] Equal times would give about equal counts. | A2b · A2b-s17 (A2b-C3) choice feedback |
+| ✓ recorded | `mm_txt_A2b-C3-optCannot_en_building.mp3` | You cannot tell from a slide. | A2b · A2b-s17 (A2b-C3) choice |
+| ✓ recorded | `mm_txt_A2b-C3-fbCannot_en_building.mp3` | [gently] A slide is a snapshot of many cells at once, so the counts estimate the times. | A2b · A2b-s17 (A2b-C3) choice feedback |
+| ✓ recorded | `mm_txt_A2b-end-body1_en_building.mp3` | [warm] The cell cycle is continuous. [pause] Cells spend most of it in interphase, growing, working and copying their DNA; mitosis is the short part. | A2b · A2b-s18 |
+| ✓ recorded | `mm_txt_A2b-end-body2_en_building.mp3` | [warm] Growing tissue has more dividing cells than finished tissue, and the share of cells in a phase estimates the share of time. [pause] Next: same DNA, different cells. | A2b · A2b-s18 |
+| ✓ recorded | `mm_txt_A3-R1-prompt_en_building.mp3` | [curious] In a slice of a growing tail tip, why are more cells dividing than in an old tail? | A3 · A3-s01 (A3-R1) |
+| ✓ recorded | `mm_txt_A3-R2-prompt_en_building.mp3` | [curious] After mitosis, how does the DNA in the two new cells compare with the parent? | A3 · A3-s01 (A3-R2) |
+| ✓ recorded | `mm_txt_A3-R3-prompt_en_building.mp3` | [curious] What is a gene? | A3 · A3-s01 (A3-R3) |
+| ✓ recorded | `mm_txt_A3-R4-prompt_en_building.mp3` | [curious] Name two kinds of tissue in Fig's tail. | A3 · A3-s01 (A3-R4) |
+| ✓ recorded | `mm_txt_A3-stump-body1_en_building.mp3` | [warm] At the stump, cells divide by mitosis and make a lump of new cells. [pause] Every one of them has exactly the same chromosomes. | A3 · A3-s02 |
+| ✓ recorded | `mm_txt_A3-stump-body2_en_building.mp3` | [warm] Look at the count strip: same information as the parent. [pause] So how do some become bone and others skin? | A3 · A3-s02 |
+| ✓ recorded | `mm_txt_A3-T1-prompt_en_building.mp3` | [warm] Here is one cell from the lump. Try to make it into a bone cell. [pause] Switch genes on and off, then check. | A3 · A3-s03 (A3-T1) |
+| ✓ recorded | `mm_txt_A3-T1-fb-correct_en_building.mp3` | [pleased] A bone cell: only the bone gene is switched on. [pause] The chromosomes did not change at all. | A3 · A3-s03 (A3-T1) feedback |
+| ✓ recorded | `mm_txt_A3-fb-none_en_building.mp3` | [gently] No genes are switched on, so the cell is still undecided. [pause] Switch on the gene for the kind of cell you want. | A3 · A3-s03 (A3-T1) feedback |
+| ✓ recorded | `mm_txt_mis-undecidedIsDone_en_building.mp3` | A cell with no tissue genes switched on is finished. | A3 · A3-s03 (A3-T1) mix-up |
+| ✓ recorded | `mm_txt_A3-fb-wrong_en_building.mp3` | [gently] That gene makes a different kind of cell. [pause] Every cell has all three genes: choose which one to switch on. | A3 · A3-s03 (A3-T1) feedback |
+| ✓ recorded | `mm_txt_mis-genesAdded_en_building.mp3` | A cell becomes a new type by gaining new genes. | A3 · A3-s03 (A3-T1) mix-up |
+| ✓ recorded | `mm_txt_A3-fb-extra_en_building.mp3` | [gently] More than one gene is switched on, so the cell is mixed up. [pause] A finished cell uses only the genes for its own job. | A3 · A3-s03 (A3-T1) feedback |
+| ✓ recorded | `mm_txt_mis-allGenesOn_en_building.mp3` | A cell switches on all of its genes. | A3 · A3-s03 (A3-T1) mix-up |
+| ✓ recorded | `mm_txt_A3-trick-body1_en_building.mp3` | [warm] Every cell in Fig has every gene. [pause] A bone cell switches on the bone gene; a muscle cell, the muscle gene; a skin cell, the skin gene. | A3 · A3-s04 |
+| ✓ recorded | `mm_txt_A3-trick-body2_en_building.mp3` | [warm] Look at the chromosomes under each cell: they are identical. [pause] Only the switched-on gene (glowing) is different. | A3 · A3-s04 |
+| ✓ recorded | `mm_txt_A3-G1-prompt_en_building.mp3` | [warm] Make this cell into a muscle cell. | A3 · A3-s05 (A3-G1) |
+| ✓ recorded | `mm_txt_A3-G1-step1_en_building.mp3` | [teacherly] Find the muscle gene and switch it on. | A3 · A3-s05 (A3-G1) worked step |
+| ✓ recorded | `mm_txt_A3-G1-step2_en_building.mp3` | [teacherly] Make sure the other genes are switched off, then check. | A3 · A3-s05 (A3-G1) worked step |
+| ✓ recorded | `mm_txt_A3-hint1_en_building.mp3` | [helpful] Each kind of cell uses the gene for its own job. | A3 · A3-s05 (A3-G1) hint |
+| ✓ recorded | `mm_txt_A3-hint2_en_building.mp3` | [helpful] Only one tissue gene should be on. [pause] Switching a gene does not add or remove any DNA. | A3 · A3-s05 (A3-G1) hint |
+| ✓ recorded | `mm_txt_A3-G1-fb-correct_en_building.mp3` | [pleased] A muscle cell: [pause] same chromosomes, with the muscle gene switched on. | A3 · A3-s05 (A3-G1) feedback |
+| ✓ recorded | `mm_txt_A3-I1-prompt_en_building.mp3` | [warm] Make this cell into a skin cell, with Fig's orange colour. | A3 · A3-s06 (A3-I1) |
+| ✓ recorded | `mm_txt_A3-I1-fb-correct_en_building.mp3` | [pleased] A skin cell. [pause] Three cell types so far, all from the same chromosomes. | A3 · A3-s06 (A3-I1) feedback |
+| ✓ recorded | `mm_txt_A3-I2-prompt_en_building.mp3` | [warm] Compare the DNA in one of Fig's skin cells and one of her bone cells. | A3 · A3-s07 (A3-I2) |
+| ✓ recorded | `mm_txt_A3-I2-hint_en_building.mp3` | [helpful] Both cells came from the same lump, by mitosis. | A3 · A3-s07 (A3-I2) hint |
+| ✓ recorded | `mm_txt_A3-I2-optDiffDna_en_building.mp3` | Different DNA: skin DNA and bone DNA. | A3 · A3-s07 (A3-I2) choice |
+| ✓ recorded | `mm_txt_A3-I2-fbDiffDna_en_building.mp3` | [gently] Mitosis copies the DNA exactly, so every cell has the same DNA. | A3 · A3-s07 (A3-I2) choice feedback |
+| ✓ recorded | `mm_txt_mis-differentDnaPerTissue_en_building.mp3` | Each kind of tissue has its own DNA. | A3 · A3-s07 (A3-I2) mix-up |
+| ✓ recorded | `mm_txt_A3-I2-optSame_en_building.mp3` | The same DNA, with different genes switched on. | A3 · A3-s07 (A3-I2) choice |
+| ✓ recorded | `mm_txt_A3-I2-fbSame_en_building.mp3` | [pleased] Same DNA in every cell; what differs is which genes are switched on. | A3 · A3-s07 (A3-I2) choice feedback |
+| ✓ recorded | `mm_txt_A3-I2-optLost_en_building.mp3` | The skin cell lost its bone genes. | A3 · A3-s07 (A3-I2) choice |
+| ✓ recorded | `mm_txt_A3-I2-fbLost_en_building.mp3` | [gently] The bone gene is still there in a skin cell, just switched off. | A3 · A3-s07 (A3-I2) choice feedback |
+| ✓ recorded | `mm_txt_mis-genesLost_en_building.mp3` | Cells lose the genes they don't use. | A3 · A3-s07 (A3-I2) mix-up |
+| ✓ recorded | `mm_txt_A3-I2-optHalf_en_building.mp3` | Each has half of Fig's DNA. | A3 · A3-s07 (A3-I2) choice |
+| ✓ recorded | `mm_txt_A3-I2-fbHalf_en_building.mp3` | [gently] Mitosis gives every cell a full set. | A3 · A3-s07 (A3-I2) choice feedback |
+| ✓ recorded | `mm_txt_A3-GF-prompt_en_building.mp3` | [curious] Does a muscle cell in Fig's tail still have the skin gene? | A3 · A3-s07 (A3-I2-GF, Go further) |
+| ✓ recorded | `mm_txt_A3-GF-hint_en_building.mp3` | [helpful] Think about what mitosis copies. | A3 · A3-s07 (A3-I2-GF, Go further) hint |
+| ✓ recorded | `mm_txt_A3-GF-optGone_en_building.mp3` | No, it was removed when the cell became muscle. | A3 · A3-s07 (A3-I2-GF, Go further) choice |
+| ✓ recorded | `mm_txt_A3-GF-fbGone_en_building.mp3` | [gently] Nothing is removed. [pause] The skin gene is still on the chromosome, switched off. | A3 · A3-s07 (A3-I2-GF, Go further) choice feedback |
+| ✓ recorded | `mm_txt_A3-GF-optThere_en_building.mp3` | Yes, but it is switched off. | A3 · A3-s07 (A3-I2-GF, Go further) choice |
+| ✓ recorded | `mm_txt_A3-GF-fbThere_en_building.mp3` | [pleased] Every cell keeps every gene. [pause] A muscle cell just doesn't use the skin gene. | A3 · A3-s07 (A3-I2-GF, Go further) choice feedback |
+| ✓ recorded | `mm_txt_A3-GF-optOther_en_building.mp3` | No, muscle cells have muscle DNA. | A3 · A3-s07 (A3-I2-GF, Go further) choice |
+| ✓ recorded | `mm_txt_A3-GF-fbOther_en_building.mp3` | [gently] All of Fig's cells have the same DNA. | A3 · A3-s07 (A3-I2-GF, Go further) choice feedback |
+| ✓ recorded | `mm_txt_A3-GF-optMutant_en_building.mp3` | Only if the cell has a mutation. | A3 · A3-s07 (A3-I2-GF, Go further) choice |
+| ✓ recorded | `mm_txt_A3-GF-fbMutant_en_building.mp3` | [gently] No mutation is needed: [pause] the gene is there in every cell. | A3 · A3-s07 (A3-I2-GF, Go further) choice feedback |
+| ✓ recorded | `mm_txt_A3-regrow-body_en_building.mp3` | [warm] Mitosis made enough cells; switching genes on made them bone, muscle and skin. [pause] Step through the regrowth again. | A3 · A3-s08 |
+| ✓ recorded | `mm_txt_A3-P1-prompt_en_building.mp3` | [curious] In the cold open, you predicted where Fig's body got the instructions to build a new tail. Read your prediction. [pause] What would you change or add now? | A3 · A3-s09 (A3-P1) |
+| ✓ recorded | `mm_txt_frame-revise_en_building.mp3` | [encouraging] Now I think the instructions came from blank, and the cells became different because blank. | A3 · A3-s09 (A3-P1) sentence starter |
+| ✓ recorded | `mm_txt_A3-check-body_en_building.mp3` | [encouraging] Three questions about how cells become different. [pause] Show what you know on your own: hints are off. | A3 · A3-s10 |
+| ✓ recorded | `mm_txt_A3-C1-prompt_en_building.mp3` | [curious] A person's liver cell and nerve cell look and act very differently. [pause] Which is true about their genes? | A3 · A3-s11 (A3-C1) |
+| ✓ recorded | `mm_txt_A3-C1-optLiverMore_en_building.mp3` | The liver cell has extra genes the nerve cell does not. | A3 · A3-s11 (A3-C1) choice |
+| ✓ recorded | `mm_txt_A3-C1-fbLiverMore_en_building.mp3` | [gently] Every cell has the same genes; none gets extra. | A3 · A3-s11 (A3-C1) choice feedback |
+| ✓ recorded | `mm_txt_A3-C1-optDifferent_en_building.mp3` | They have completely different DNA. | A3 · A3-s11 (A3-C1) choice |
+| ✓ recorded | `mm_txt_A3-C1-fbDifferent_en_building.mp3` | [gently] Cells in one body have the same DNA, made by mitosis. | A3 · A3-s11 (A3-C1) choice feedback |
+| ✓ recorded | `mm_txt_A3-C1-optSame_en_building.mp3` | They have the same genes, but use different ones. | A3 · A3-s11 (A3-C1) choice |
+| ✓ recorded | `mm_txt_A3-C1-fbSame_en_building.mp3` | [pleased] Same genes in both; each switches on the ones for its job. | A3 · A3-s11 (A3-C1) choice feedback |
+| ✓ recorded | `mm_txt_A3-C1-optNoGenes_en_building.mp3` | The nerve cell has no genes left. | A3 · A3-s11 (A3-C1) choice |
+| ✓ recorded | `mm_txt_A3-C1-fbNoGenes_en_building.mp3` | [gently] Every cell keeps all its genes. | A3 · A3-s11 (A3-C1) choice feedback |
+| ✓ recorded | `mm_txt_A3-C2-prompt_en_building.mp3` | [warm] Make this cell into a skin cell. | A3 · A3-s12 (A3-C2) |
+| ✓ recorded | `mm_txt_A3-C2-fb-correct_en_building.mp3` | [pleased] Skin gene on, the others off. | A3 · A3-s12 (A3-C2) feedback |
+| ✓ recorded | `mm_txt_A3-C3-prompt_en_building.mp3` | [curious] Why is a muscle cell not a skin cell? | A3 · A3-s13 (A3-C3) |
+| ✓ recorded | `mm_txt_A3-C3-optSwitched_en_building.mp3` | It has the muscle gene switched on and the skin gene switched off. | A3 · A3-s13 (A3-C3) choice |
+| ✓ recorded | `mm_txt_A3-C3-fbSwitched_en_building.mp3` | [pleased] Same genes, different ones switched on. | A3 · A3-s13 (A3-C3) choice feedback |
+| ✓ recorded | `mm_txt_A3-C3-optMutation_en_building.mp3` | A mutation turned its skin gene into a muscle gene. | A3 · A3-s13 (A3-C3) choice |
+| ✓ recorded | `mm_txt_A3-C3-fbMutation_en_building.mp3` | [gently] No mutation is needed: [pause] both genes are in every cell. | A3 · A3-s13 (A3-C3) choice feedback |
+| ✓ recorded | `mm_txt_A3-C3-optFewer_en_building.mp3` | It has fewer chromosomes than a skin cell. | A3 · A3-s13 (A3-C3) choice |
+| ✓ recorded | `mm_txt_A3-C3-fbFewer_en_building.mp3` | [gently] Mitosis gives every cell the same chromosomes. | A3 · A3-s13 (A3-C3) choice feedback |
+| ✓ recorded | `mm_txt_A3-C3-optParent_en_building.mp3` | It came from a different parent cell with different DNA. | A3 · A3-s13 (A3-C3) choice |
+| ✓ recorded | `mm_txt_A3-C3-fbParent_en_building.mp3` | [gently] All the cells came from the same lump, with the same DNA. | A3 · A3-s13 (A3-C3) choice feedback |
+| ✓ recorded | `mm_txt_A3-end-body1_en_building.mp3` | [warm] Every cell has the same DNA, copied by mitosis. [pause] Cells become bone, muscle or skin by switching on different genes. | A3 · A3-s14 |
+| ✓ recorded | `mm_txt_A3-end-body2_en_building.mp3` | [warm] That is how Fig rebuilt her tail. [pause] Next: where this model is wrong. | A3 · A3-s14 |
+| ✓ recorded | `mm_txt_A4-R1-prompt_en_building.mp3` | [curious] An X-shaped chromosome: [pause] how many chromosomes, and how many DNA molecules? | A4 · A4-s01 (A4-R1) |
+| ✓ recorded | `mm_txt_A4-R2-prompt_en_building.mp3` | [curious] What does mitosis make? | A4 · A4-s01 (A4-R2) |
+| ✓ recorded | `mm_txt_A4-R3-prompt_en_building.mp3` | [curious] Why do most cells on a slide look like they are in interphase? | A4 · A4-s01 (A4-R3) |
+| ✓ recorded | `mm_txt_A4-R4-prompt_en_building.mp3` | [curious] How can a bone cell and a skin cell have the same DNA but be different? | A4 · A4-s01 (A4-R4) |
+| ✓ recorded | `mm_txt_A4-limits-body1_en_building.mp3` | [warm] Every model leaves things out. [pause] The card shows what ours simplifies, and what is really true. | A4 · A4-s02 |
+| ✓ recorded | `mm_txt_A4-limits-body2_en_building.mp3` | [warm] Leaving things out is what makes a model useful: it shows the main idea clearly. [pause] The trick is knowing what was left out. | A4 · A4-s02 |
+| ✓ recorded | `mm_txt_A4-L1-prompt_en_building.mp3` | [curious] Which is a real way our model newt is different from a real newt? | A4 · A4-s03 (A4-L1) |
+| ✓ recorded | `mm_txt_A4-L1-hint_en_building.mp3` | [helpful] Look at the first row of the card. | A4 · A4-s03 (A4-L1) hint |
+| ✓ recorded | `mm_txt_A4-L1-optMore_en_building.mp3` | Real newts have many more chromosomes. | A4 · A4-s03 (A4-L1) choice |
+| ✓ recorded | `mm_txt_A4-L1-fbMore_en_building.mp3` | [pleased] Our newt has four to keep the counting simple; real newts have many more. | A4 · A4-s03 (A4-L1) choice feedback |
+| ✓ recorded | `mm_txt_A4-L1-optNoCopy_en_building.mp3` | Real cells divide without copying. | A4 · A4-s03 (A4-L1) choice |
+| ✓ recorded | `mm_txt_A4-L1-fbNoCopy_en_building.mp3` | [gently] Real cells copy their chromosomes before mitosis too; the model got that part right. | A4 · A4-s03 (A4-L1) choice feedback |
+| ✓ recorded | `mm_txt_A4-L1-optLabels_en_building.mp3` | Real chromosomes are labelled M and P. | A4 · A4-s03 (A4-L1) choice |
+| ✓ recorded | `mm_txt_A4-L1-fbLabels_en_building.mp3` | [gently] The labels are a model trick. [pause] Real chromosomes are not coloured or labelled. | A4 · A4-s03 (A4-L1) choice feedback |
+| ✓ recorded | `mm_txt_mis-labelsAreReal_en_building.mp3` | Real chromosomes come labelled and coloured. | A4 · A4-s03 (A4-L1) mix-up |
+| ✓ recorded | `mm_txt_A4-L1-optHalf_en_building.mp3` | Real mitosis halves the chromosomes. | A4 · A4-s03 (A4-L1) choice |
+| ✓ recorded | `mm_txt_A4-L1-fbHalf_en_building.mp3` | [gently] Real mitosis keeps the full set, just like the model. | A4 · A4-s03 (A4-L1) choice feedback |
+| ✓ recorded | `mm_txt_A4-L2-prompt_en_building.mp3` | [curious] "Share of cells equals share of time" only works if which is true? | A4 · A4-s04 (A4-L2) |
+| ✓ recorded | `mm_txt_A4-L2-hint_en_building.mp3` | [helpful] Look at the timing row of the card. | A4 · A4-s04 (A4-L2) hint |
+| ✓ recorded | `mm_txt_A4-L2-optSame_en_building.mp3` | Every phase takes the same time. | A4 · A4-s04 (A4-L2) choice |
+| ✓ recorded | `mm_txt_A4-L2-fbSame_en_building.mp3` | [gently] If phases took the same time, the counts would be equal; the method is for when they differ. | A4 · A4-s04 (A4-L2) choice feedback |
+| ✓ recorded | `mm_txt_A4-L2-optRandom_en_building.mp3` | Cells divide at random, independent times. | A4 · A4-s04 (A4-L2) choice |
+| ✓ recorded | `mm_txt_A4-L2-fbRandom_en_building.mp3` | [pleased] If cells were in step with each other, a slide would catch them all in one phase. | A4 · A4-s04 (A4-L2) choice feedback |
+| ✓ recorded | `mm_txt_A4-L2-optFast_en_building.mp3` | Phases with more cells are faster. | A4 · A4-s04 (A4-L2) choice |
+| ✓ recorded | `mm_txt_A4-L2-fbFast_en_building.mp3` | [gently] More cells means a longer phase, not a faster one. | A4 · A4-s04 (A4-L2) choice feedback |
+| ✓ recorded | `mm_txt_A4-L2-optRest_en_building.mp3` | Cells rest during interphase. | A4 · A4-s04 (A4-L2) choice |
+| ✓ recorded | `mm_txt_A4-L2-fbRest_en_building.mp3` | [gently] Interphase cells are busy, and that is not what makes the method work. | A4 · A4-s04 (A4-L2) choice feedback |
+| ✓ recorded | `mm_txt_A4-check-body1_en_building.mp3` | [encouraging] Five questions about new situations. [pause] Show what you know on your own: hints, worked steps and sentence starters are off. | A4 · A4-s05 |
+| ✓ recorded | `mm_txt_A4-check-body2_en_building.mp3` | [encouraging] Your first answer counts. [pause] The last question asks you to explain in your own words; your teacher will read it. | A4 · A4-s05 |
+| ✓ recorded | `mm_txt_A4-C1-prompt_en_building.mp3` | [warm] This cell comes from a sea star's arm, which is regrowing. [pause] Divide it so both new cells match the parent. | A4 · A4-s06 (A4-C1) |
+| ✓ recorded | `mm_txt_A4-C1-fb-correct_en_building.mp3` | [pleased] Both new cells match the parent. | A4 · A4-s06 (A4-C1) feedback |
+| ✓ recorded | `mm_txt_A4-C2-prompt_en_building.mp3` | [curious] You cut your finger. New skin cells fill the cut. [pause] How does their DNA compare with the skin cells next to the cut? | A4 · A4-s07 (A4-C2) |
+| ✓ recorded | `mm_txt_A4-C2-optHalf_en_building.mp3` | They have half as much DNA. | A4 · A4-s07 (A4-C2) choice |
+| ✓ recorded | `mm_txt_A4-C2-fbHalf_en_building.mp3` | [gently] Mitosis gives each new cell a full set. | A4 · A4-s07 (A4-C2) choice feedback |
+| ✓ recorded | `mm_txt_A4-C2-optNeighbour_en_building.mp3` | The same DNA as the cells next to them. | A4 · A4-s07 (A4-C2) choice |
+| ✓ recorded | `mm_txt_A4-C2-fbNeighbour_en_building.mp3` | [pleased] The new cells were made by mitosis, so they have the same DNA. | A4 · A4-s07 (A4-C2) choice feedback |
+| ✓ recorded | `mm_txt_A4-C2-optNew_en_building.mp3` | New genes for healing were added. | A4 · A4-s07 (A4-C2) choice |
+| ✓ recorded | `mm_txt_A4-C2-fbNew_en_building.mp3` | [gently] No genes are added; healing uses the genes every cell already has. | A4 · A4-s07 (A4-C2) choice feedback |
+| ✓ recorded | `mm_txt_A4-C2-optBlood_en_building.mp3` | They copy DNA from the blood. | A4 · A4-s07 (A4-C2) choice |
+| ✓ recorded | `mm_txt_A4-C2-fbBlood_en_building.mp3` | [gently] Each new cell gets its DNA by mitosis from the cell that divided. | A4 · A4-s07 (A4-C2) choice feedback |
+| ✓ recorded | `mm_txt_A4-C3-prompt_en_building.mp3` | [curious] A plant's root cells and leaf cells look very different. [pause] Which is the best explanation? | A4 · A4-s08 (A4-C3) |
+| ✓ recorded | `mm_txt_A4-C3-optLost_en_building.mp3` | Root cells lost their leaf genes. | A4 · A4-s08 (A4-C3) choice |
+| ✓ recorded | `mm_txt_A4-C3-fbLost_en_building.mp3` | [gently] Root cells keep every gene; the leaf genes are switched off. | A4 · A4-s08 (A4-C3) choice feedback |
+| ✓ recorded | `mm_txt_A4-C3-optDiff_en_building.mp3` | Roots and leaves have different DNA. | A4 · A4-s08 (A4-C3) choice |
+| ✓ recorded | `mm_txt_A4-C3-fbDiff_en_building.mp3` | [gently] A plant's cells all have the same DNA, made by mitosis. | A4 · A4-s08 (A4-C3) choice feedback |
+| ✓ recorded | `mm_txt_A4-C3-optSwitched_en_building.mp3` | They have the same genes, but different genes are switched on. | A4 · A4-s08 (A4-C3) choice |
+| ✓ recorded | `mm_txt_A4-C3-fbSwitched_en_building.mp3` | [pleased] Same genes everywhere; root and leaf cells switch on different ones. | A4 · A4-s08 (A4-C3) choice feedback |
+| ✓ recorded | `mm_txt_A4-C3-optSun_en_building.mp3` | Sunlight adds new genes to the leaves. | A4 · A4-s08 (A4-C3) choice |
+| ✓ recorded | `mm_txt_A4-C3-fbSun_en_building.mp3` | [gently] Light does not add genes; leaf cells use genes they already have. | A4 · A4-s08 (A4-C3) choice feedback |
+| ✓ recorded | `mm_txt_A4-C4-prompt_en_building.mp3` | [curious] Two skin slides: slide X, from a healing wound, has fourteen of thirty-six cells dividing; slide Y, from healthy skin, has two of thirty-six. [pause] Which came from the part that is growing faster? | A4 · A4-s09 (A4-C4) |
+| ✓ recorded | `mm_txt_A4-C4-optX_en_building.mp3` | Slide X. | A4 · A4-s09 (A4-C4) choice |
+| ✓ recorded | `mm_txt_A4-C4-fbX_en_building.mp3` | [pleased] More dividing cells means more mitosis, so faster growth: [pause] healing tissue. | A4 · A4-s09 (A4-C4) choice feedback |
+| ✓ recorded | `mm_txt_A4-C4-optY_en_building.mp3` | Slide Y. | A4 · A4-s09 (A4-C4) choice |
+| ✓ recorded | `mm_txt_A4-C4-fbY_en_building.mp3` | [gently] Fewer dividing cells means slower growth. | A4 · A4-s09 (A4-C4) choice feedback |
+| ✓ recorded | `mm_txt_A4-C4-optSame_en_building.mp3` | Both are growing at the same rate. | A4 · A4-s09 (A4-C4) choice |
+| ✓ recorded | `mm_txt_A4-C4-fbSame_en_building.mp3` | [gently] The counts are very different, so the growth is too. | A4 · A4-s09 (A4-C4) choice feedback |
+| ✓ recorded | `mm_txt_A4-C4-optNeither_en_building.mp3` | Neither; skin cells only rest. | A4 · A4-s09 (A4-C4) choice |
+| ✓ recorded | `mm_txt_A4-C4-fbNeither_en_building.mp3` | [gently] Skin cells divide all the time to replace old ones, faster in a wound. | A4 · A4-s09 (A4-C4) choice feedback |
+| ✓ recorded | `mm_txt_A4-C5-prompt_en_building.mp3` | [warm] In your own words: how can a body rebuild a lost part, like Fig's tail? [pause] Use the words mitosis, DNA and genes. | A4 · A4-s10 (A4-C5) |
+| ✓ recorded | `mm_txt_A4-end-body1_en_building.mp3` | [warm] You used a model of chromosomes, mitosis and gene switches to explain how a body grows and repairs itself. | A4 · A4-s11 |
+| ✓ recorded | `mm_txt_A4-end-body2_en_building.mp3` | [warm] Models leave things out; knowing what they leave out is part of using them well. | A4 · A4-s11 |
+| ✓ recorded | `mm_txt_A-end-body1_en_building.mp3` | [warm] Mitosis builds and repairs Fig, and every cell it makes has the same DNA. [pause] The life cycle shows where that happens. | A-end · Aend-s01 |
+| ✓ recorded | `mm_txt_A-end-body2_en_building.mp3` | [warm] The grey half (making eggs and sperm, and fertilisation) is Part B. [pause] Something about it is going to surprise everyone. | A-end · Aend-s01 |
+| ✓ recorded | `mm_txt_A-end-done-body1_en_building.mp3` | [warm] Every cell in Fig's body has the same DNA: [pause] mitosis copies it faithfully, and genes switched on or off make bone, muscle and skin. | A-end · Aend-s02 |
+| ✓ recorded | `mm_txt_A-end-done-body2_en_building.mp3` | [warm] Hold that thought. [pause] In Part B, a DNA test says Fig is not the mother of her own hatchlings. | A-end · Aend-s02 |
+| ✓ recorded | `mm_txt_B0-title-body_en_building.mp3` | [warm] Breeding season at Mossbank. [pause] Six hatchlings, one routine DNA test, and a result nobody expected. | B0 · B0-s01 |
+| ✓ recorded | `mm_txt_B0-story1-body_en_building.mp3` | [warm] Barty and Fig are the only adults in the breeding tank. | B0 · B0-s02 |
+| ✓ recorded | `mm_txt_B0-story2-body_en_building.mp3` | [warm] A DNA profile shows bands. [pause] A parent and a young newt share one band in every marker, because the young newt got half its DNA from each parent. | B0 · B0-s03 |
+| ✓ recorded | `mm_txt_B0-T1-prompt_en_building.mp3` | [warm] Mark every band in Hatchling two's lane that matches a band in Barty's lane. | B0 · B0-s04 (B0-T1) |
+| ✓ recorded | `mm_txt_B0-T1-step1_en_building.mp3` | [teacherly] Find Hatchling two's lane and Barty's lane. [pause] Each lane has two bands in every marker. | B0 · B0-s04 (B0-T1) worked step |
+| ✓ recorded | `mm_txt_B0-T1-step2_en_building.mp3` | [teacherly] Look at marker one. [pause] Hatchling two's lower band sits at the same height as one of Barty's bands: that band matches. | B0 · B0-s04 (B0-T1) worked step |
+| ✓ recorded | `mm_txt_B0-T1-step3_en_building.mp3` | [teacherly] Do the same for every marker. [pause] A father matches once in each marker. | B0 · B0-s04 (B0-T1) worked step |
+| ✓ recorded | `mm_txt_B0-T1-hint1_en_building.mp3` | [helpful] Go one marker at a time. [pause] Is either of Hatchling two's bands at the same height as a Barty band? | B0 · B0-s04 (B0-T1) hint |
+| ✓ recorded | `mm_txt_B0-T1-hint2_en_building.mp3` | [helpful] There is exactly one match in every marker: [pause] six in all. | B0 · B0-s04 (B0-T1) hint |
+| ✓ recorded | `mm_txt_B0-T1-fb-correct_en_building.mp3` | [pleased] One band from Barty in every marker. [pause] Half of Hatchling two's DNA came from him: Barty is the father. | B0 · B0-s04 (B0-T1) feedback |
+| ✓ recorded | `mm_txt_gel-fb-missed_en_building.mp3` | [gently] Some matching bands aren't marked yet. [pause] Check each marker again. | B0 · B0-s04 (B0-T1) feedback |
+| ✓ recorded | `mm_txt_gel-fb-extra_en_building.mp3` | [gently] A marked band doesn't match. [pause] A band only matches if it sits at exactly the same height, in the same marker. | B0 · B0-s04 (B0-T1) feedback |
+| ✓ recorded | `mm_txt_mis-b-band-near-match_en_building.mp3` | Bands that are close in height count as a match. | B0 · B0-s04 (B0-T1) mix-up |
+| ✓ recorded | `mm_txt_B0-T2-prompt_en_building.mp3` | [warm] Now mark every band in Hatchling two's lane that matches Fig's tail clip. | B0 · B0-s05 (B0-T2) |
+| ✓ recorded | `mm_txt_B0-T2-hint1_en_building.mp3` | [helpful] Compare Hatchling two with Fig's tail clip, one marker at a time. | B0 · B0-s05 (B0-T2) hint |
+| ✓ recorded | `mm_txt_B0-T2-fb-correct_en_building.mp3` | [pleased] Only one band matches, in marker three. [pause] A mother should match once in every marker, so this test says Fig is not the mother. | B0 · B0-s05 (B0-T2) feedback |
+| ✓ recorded | `mm_txt_B0-T3-prompt_en_building.mp3` | [curious] Five of Hatchling two's bands match neither Barty nor Fig's tail clip. [pause] Where must those bands have come from? | B0 · B0-s06 (B0-T3) |
+| ✓ recorded | `mm_txt_B0-T3-opt-mother_en_building.mp3` | From the hatchling's mother, whoever she is. | B0 · B0-s06 (B0-T3) choice |
+| ✓ recorded | `mm_txt_B0-T3-fb-mother_en_building.mp3` | [pleased] Every hatchling gets half its DNA from its mother. [pause] Those bands are the mother's half. | B0 · B0-s06 (B0-T3) choice feedback |
+| ✓ recorded | `mm_txt_B0-T3-opt-itself_en_building.mp3` | The hatchling made new DNA for itself. | B0 · B0-s06 (B0-T3) choice |
+| ✓ recorded | `mm_txt_B0-T3-fb-itself_en_building.mp3` | [gently] Young animals don't make new DNA; they get it all from their parents. | B0 · B0-s06 (B0-T3) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-dna-from-nowhere_en_building.mp3` | Young animals make new DNA for themselves. | B0 · B0-s06 (B0-T3) mix-up |
+| ✓ recorded | `mm_txt_B0-T3-opt-barty_en_building.mp3` | From Barty, but they changed on the way. | B0 · B0-s06 (B0-T3) choice |
+| ✓ recorded | `mm_txt_B0-T3-fb-barty_en_building.mp3` | [gently] Barty's half already matched, one band per marker. [pause] These are the other half. | B0 · B0-s06 (B0-T3) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-all-from-father_en_building.mp3` | All of a hatchling's DNA can come from one parent. | B0 · B0-s06 (B0-T3) mix-up |
+| ✓ recorded | `mm_txt_B0-T3-opt-broken_en_building.mp3` | Nowhere: the test must be broken. | B0 · B0-s06 (B0-T3) choice |
+| ✓ recorded | `mm_txt_B0-T3-fb-broken_en_building.mp3` | [gently] Barty's matches came from the same test, and they worked perfectly. | B0 · B0-s06 (B0-T3) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-test-error_en_building.mp3` | A surprising result means the test is wrong. | B0 · B0-s06 (B0-T3) mix-up |
+| ✓ recorded | `mm_txt_B0-P1-prompt_en_building.mp3` | [warm] Tomás thinks someone swapped the eggs. What do you think could explain the test? [pause] Write your best idea. | B0 · B0-s07 (B0-P1) |
+| ✓ recorded | `mm_txt_B0-P1-frame_en_building.mp3` | [encouraging] I think the test says Fig is not the mother because blank. | B0 · B0-s07 (B0-P1) sentence starter |
+| ✓ recorded | `mm_txt_B1-body_en_building.mp3` | [warm] The evidence board is empty. [pause] Start with what you already know from Part A. | B1 · B1-s01 |
+| ✓ recorded | `mm_txt_B1-R1-prompt_en_building.mp3` | [curious] What does mitosis make? | B1 · B1-s02 (B1-R1) |
+| ✓ recorded | `mm_txt_B1-R2-prompt_en_building.mp3` | [curious] Fig's cells have two pairs of chromosomes. [pause] Where did the two chromosomes of a pair come from? | B1 · B1-s02 (B1-R2) |
+| ✓ recorded | `mm_txt_B1-R3-prompt_en_building.mp3` | [curious] An X-shaped chromosome: [pause] how many DNA molecules does it hold? | B1 · B1-s02 (B1-R3) |
+| ✓ recorded | `mm_txt_B1-R4-prompt_en_building.mp3` | [curious] A tail cell and a skin cell from Fig: same DNA or different? [pause] Why? | B1 · B1-s02 (B1-R4) |
+| ✓ recorded | `mm_txt_B1-end-body1_en_building.mp3` | [encouraging] Every body cell has the same DNA, because mitosis copies it exactly. [pause] A hatchling gets half its DNA from each parent. | B1 · B1-s03 |
+| ✓ recorded | `mm_txt_B1-end-body2_en_building.mp3` | [encouraging] So if Fig is the mother, Hatchling two should match her in every marker. It doesn't. [pause] Something in that reasoning has to give. | B1 · B1-s03 |
+| ✓ recorded | `mm_txt_B2-R1-prompt_en_building.mp3` | [curious] How much of Hatchling two's DNA came from Barty? | B2 · B2-s01 (B2-R1) |
+| ✓ recorded | `mm_txt_B2-R2-prompt_en_building.mp3` | [curious] What does mitosis do to the number of chromosomes? | B2 · B2-s01 (B2-R2) |
+| ✓ recorded | `mm_txt_B2-R3-prompt_en_building.mp3` | [curious] What is a homologous pair? | B2 · B2-s01 (B2-R3) |
+| ✓ recorded | `mm_txt_B2-meiosis-body1_en_building.mp3` | [warm] Watch one of Fig's egg-making cells. [pause] It copies its chromosomes, then divides twice, so each new cell gets one chromosome from every pair. | B2 · B2-s02 |
+| ✓ recorded | `mm_txt_B2-meiosis-body2_en_building.mp3` | [warm] Keep an eye on the counts: [pause] four chromosomes in the starting cell, two in each new cell. | B2 · B2-s02 |
+| ✓ recorded | `mm_txt_B2-G1-prompt_en_building.mp3` | [warm] Make one egg from Fig's egg-making cell. | B2 · B2-s03 (B2-G1) |
+| ✓ recorded | `mm_txt_B2-G1-step1_en_building.mp3` | [teacherly] Pair one has two versions: the one from Fig's mother (A, E) and the one from her father (a, e). An egg gets one of them. [pause] Pick either. | B2 · B2-s03 (B2-G1) worked step |
+| ✓ recorded | `mm_txt_B2-G1-step2_en_building.mp3` | [teacherly] Do the same for pair two: [pause] one of B or b. | B2 · B2-s03 (B2-G1) worked step |
+| ✓ recorded | `mm_txt_B2-G1-step3_en_building.mp3` | [teacherly] Check: one chromosome from each pair, two in all. [pause] That is half of Fig's four. | B2 · B2-s03 (B2-G1) worked step |
+| ✓ recorded | `mm_txt_B2-G1-hint1_en_building.mp3` | [helpful] An egg gets one chromosome from every pair: [pause] not both, and not none. | B2 · B2-s03 (B2-G1) hint |
+| ✓ recorded | `mm_txt_B2-G1-hint2_en_building.mp3` | [helpful] Fig has two pairs, so an egg has two chromosomes. | B2 · B2-s03 (B2-G1) hint |
+| ✓ recorded | `mm_txt_B2-G1-fb-correct_en_building.mp3` | [pleased] One from each pair: two chromosomes. [pause] When this egg meets a sperm with two more, the hatchling has four. | B2 · B2-s03 (B2-G1) feedback |
+| ✓ recorded | `mm_txt_gamete-fb-full-set_en_building.mp3` | [gently] That is all of them: a full set. [pause] If eggs and sperm had full sets, the young would end up with twice as many chromosomes as their parents. | B2 · B2-s03 (B2-G1) feedback |
+| ✓ recorded | `mm_txt_mis-b-gamete-full-set_en_building.mp3` | Eggs and sperm get a full set of chromosomes, like body cells. | B2 · B2-s03 (B2-G1) mix-up |
+| ✓ recorded | `mm_txt_gamete-fb-both-of-pair_en_building.mp3` | [gently] This one has both chromosomes of a pair and is missing another pair. [pause] Every pair must send exactly one. | B2 · B2-s03 (B2-G1) feedback |
+| ✓ recorded | `mm_txt_mis-b-gamete-both-of-pair_en_building.mp3` | An egg or sperm can get both chromosomes of a pair. | B2 · B2-s03 (B2-G1) mix-up |
+| ✓ recorded | `mm_txt_gamete-fb-missing-pair_en_building.mp3` | [gently] One pair has no chromosome here. [pause] Every pair must send one, or the young would be missing those genes. | B2 · B2-s03 (B2-G1) feedback |
+| ✓ recorded | `mm_txt_mis-b-gamete-missing-pair_en_building.mp3` | An egg or sperm can leave out a whole pair. | B2 · B2-s03 (B2-G1) mix-up |
+| ✓ recorded | `mm_txt_B2-I1-prompt_en_building.mp3` | [warm] Make one sperm from Barty's sperm-making cell. | B2 · B2-s04 (B2-I1) |
+| ✓ recorded | `mm_txt_B2-I1-hint1_en_building.mp3` | [helpful] Same rule as for eggs: [pause] one chromosome from every pair. | B2 · B2-s04 (B2-I1) hint |
 | **needed** | `mm_txt_B2-I1-fb-correct_en_building.mp3` | [pleased] A sperm with one chromosome from each pair: [pause] half of Barty's set. | B2 · B2-s04 (B2-I1) feedback |
-| **needed** | `mm_txt_B2-shuffle-body1_en_building.mp3` | [warm] Which chromosome from each pair goes into an egg is down to chance. [pause] Here, the mother's pair one went with the father's pair two. | B2 · B2-s05 |
-| **needed** | `mm_txt_B2-shuffle-body2_en_building.mp3` | [warm] Before they separate, partners swap matching sections. [pause] Look at pair one: each swapped tip has the other parent's paper and gene letter. | B2 · B2-s05 |
-| **needed** | `mm_txt_B2-I2-prompt_en_building.mp3` | [warm] Leaving crossing over aside, how many different eggs can Fig's cell make? [pause] Make every different one. | B2 · B2-s06 (B2-I2) |
-| **needed** | `mm_txt_B2-I2-hint1_en_building.mp3` | [helpful] Change one choice at a time: [pause] keep pair one the same and switch pair two. | B2 · B2-s06 (B2-I2) hint |
-| **needed** | `mm_txt_B2-I2-hint2_en_building.mp3` | [helpful] Pair one has two choices, and so does pair two. | B2 · B2-s06 (B2-I2) hint |
-| **needed** | `mm_txt_B2-I2-fb-correct_en_building.mp3` | [pleased] Four different eggs: two choices for pair one times two choices for pair two. [pause] Every extra pair doubles the number. | B2 · B2-s06 (B2-I2) feedback |
-| **needed** | `mm_txt_gamete-fb-duplicate-egg_en_building.mp3` | [gently] You already made that egg. [pause] Try a different mix. | B2 · B2-s06 (B2-I2) feedback |
-| **needed** | `mm_txt_B2-I3-prompt_en_building.mp3` | [warm] After crossing over in pair one, how many different versions of chromosome one can end up in Fig's eggs? ( [pause] (Before: A with E, and a with e. | B2 · B2-s07 (B2-I3) |
-| **needed** | `mm_txt_B2-I3-opt-two_en_building.mp3` | Two. | B2 · B2-s07 (B2-I3) choice |
-| **needed** | `mm_txt_B2-I3-fb-two_en_building.mp3` | [gently] Crossing over adds two new versions: [pause] A with e, and a with E. | B2 · B2-s07 (B2-I3) choice feedback |
-| **needed** | `mm_txt_mis-b-crossing-over-new-genes_en_building.mp3` | Crossing over makes brand-new genes (or makes nothing new). | B2 · B2-s07 (B2-I3) mix-up |
-| **needed** | `mm_txt_B2-I3-opt-four_en_building.mp3` | Four. | B2 · B2-s07 (B2-I3) choice |
+| ✓ recorded | `mm_txt_B2-shuffle-body1_en_building.mp3` | [warm] Which chromosome from each pair goes into an egg is down to chance. [pause] Here, the mother's pair one went with the father's pair two. | B2 · B2-s05 |
+| ✓ recorded | `mm_txt_B2-shuffle-body2_en_building.mp3` | [warm] Before they separate, partners swap matching sections. [pause] Look at pair one: each swapped tip has the other parent's paper and gene letter. | B2 · B2-s05 |
+| ✓ recorded | `mm_txt_B2-I2-prompt_en_building.mp3` | [warm] Leaving crossing over aside, how many different eggs can Fig's cell make? [pause] Make every different one. | B2 · B2-s06 (B2-I2) |
+| ✓ recorded | `mm_txt_B2-I2-hint1_en_building.mp3` | [helpful] Change one choice at a time: [pause] keep pair one the same and switch pair two. | B2 · B2-s06 (B2-I2) hint |
+| ✓ recorded | `mm_txt_B2-I2-hint2_en_building.mp3` | [helpful] Pair one has two choices, and so does pair two. | B2 · B2-s06 (B2-I2) hint |
+| ✓ recorded | `mm_txt_B2-I2-fb-correct_en_building.mp3` | [pleased] Four different eggs: two choices for pair one times two choices for pair two. [pause] Every extra pair doubles the number. | B2 · B2-s06 (B2-I2) feedback |
+| ✓ recorded | `mm_txt_gamete-fb-duplicate-egg_en_building.mp3` | [gently] You already made that egg. [pause] Try a different mix. | B2 · B2-s06 (B2-I2) feedback |
+| ✓ recorded | `mm_txt_B2-I3-prompt_en_building.mp3` | [warm] After crossing over in pair one, how many different versions of chromosome one can end up in Fig's eggs? ( [pause] (Before: A with E, and a with e. | B2 · B2-s07 (B2-I3) |
+| ✓ recorded | `mm_txt_B2-I3-opt-two_en_building.mp3` | Two. | B2 · B2-s07 (B2-I3) choice |
+| ✓ recorded | `mm_txt_B2-I3-fb-two_en_building.mp3` | [gently] Crossing over adds two new versions: [pause] A with e, and a with E. | B2 · B2-s07 (B2-I3) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-crossing-over-new-genes_en_building.mp3` | Crossing over makes brand-new genes (or makes nothing new). | B2 · B2-s07 (B2-I3) mix-up |
+| ✓ recorded | `mm_txt_B2-I3-opt-four_en_building.mp3` | Four. | B2 · B2-s07 (B2-I3) choice |
 | **needed** | `mm_txt_B2-I3-fb-four_en_building.mp3` | [pleased] A with E, a with e, and the two swapped versions: [pause] A with e, and a with E. | B2 · B2-s07 (B2-I3) choice feedback |
 | **needed** | `mm_txt_B2-I3-opt-one_en_building.mp3` | One. | B2 · B2-s07 (B2-I3) choice |
-| **needed** | `mm_txt_B2-I3-fb-one_en_building.mp3` | [gently] Meiosis doesn't copy one version into every egg; each egg gets one of several. | B2 · B2-s07 (B2-I3) choice feedback |
-| **needed** | `mm_txt_mis-b-meiosis-is-copy_en_building.mp3` | Meiosis makes identical copies, like mitosis. | B2 · B2-s07 (B2-I3) mix-up |
-| **needed** | `mm_txt_B2-I3-opt-new_en_building.mp3` | Too many to count: it makes brand-new genes. | B2 · B2-s07 (B2-I3) choice |
-| **needed** | `mm_txt_B2-I3-fb-new_en_building.mp3` | [gently] Crossing over swaps sections between partners. [pause] It mixes genes that are already there. | B2 · B2-s07 (B2-I3) choice feedback |
-| **needed** | `mm_txt_B2-I3gf-prompt_en_building.mp3` | [warm] Real newts have about twelve pairs of chromosomes. Leaving crossing over aside, how many different eggs could one newt make? (two times two [pause] (two times two times two ... | B2 · B2-s07 (B2-I3gf, Go further) |
-| **needed** | `mm_txt_B2-I3gf-opt-24_en_building.mp3` | Twenty-four. | B2 · B2-s07 (B2-I3gf, Go further) choice |
-| **needed** | `mm_txt_B2-I3gf-fb-24_en_building.mp3` | [gently] Each pair doubles the number; it doesn't add two. [pause] Two multiplied by itself twelve times is four thousand ninety-six. | B2 · B2-s07 (B2-I3gf, Go further) choice feedback |
-| **needed** | `mm_txt_mis-b-combos-add_en_building.mp3` | Each new pair adds two combinations, instead of doubling them. | B2 · B2-s07 (B2-I3gf, Go further) mix-up |
-| **needed** | `mm_txt_B2-I3gf-opt-4096_en_building.mp3` | Four thousand ninety-six. | B2 · B2-s07 (B2-I3gf, Go further) choice |
-| **needed** | `mm_txt_B2-I3gf-fb-4096_en_building.mp3` | [pleased] Two choices for each of twelve pairs: [pause] four thousand ninety-six different eggs, before crossing over adds even more. | B2 · B2-s07 (B2-I3gf, Go further) choice feedback |
-| **needed** | `mm_txt_B2-I3gf-opt-12_en_building.mp3` | Twelve. | B2 · B2-s07 (B2-I3gf, Go further) choice |
-| **needed** | `mm_txt_B2-I3gf-fb-12_en_building.mp3` | [gently] Each pair doesn't make its own kind of egg; every egg has one chromosome from every pair. | B2 · B2-s07 (B2-I3gf, Go further) choice feedback |
-| **needed** | `mm_txt_mis-b-one-egg-per-pair_en_building.mp3` | Each pair of chromosomes makes its own kind of egg. | B2 · B2-s07 (B2-I3gf, Go further) mix-up |
-| **needed** | `mm_txt_B2-fert-body1_en_building.mp3` | [warm] An egg (two chromosomes) and a sperm (two) join into one cell with four: a full set again. [pause] In the hatchling, every chromosome from the egg counts as a mother's chromosome. | B2 · B2-s08 |
-| **needed** | `mm_txt_B2-fert-body2_en_building.mp3` | [warm] Three siblings, three different eggs and sperm: [pause] same parents, different shuffle. | B2 · B2-s08 |
-| **needed** | `mm_txt_B2-C1-prompt_en_building.mp3` | [warm] A moth's egg-making cell has three pairs of chromosomes. [pause] Make one egg. | B2 · B2-s09 (B2-C1) |
-| **needed** | `mm_txt_B2-C1-fb-correct_en_building.mp3` | [pleased] One from each of the three pairs: [pause] three chromosomes, half of the moth's six. | B2 · B2-s09 (B2-C1) feedback |
-| **needed** | `mm_txt_B2-C2-prompt_en_building.mp3` | [curious] Two kittens have the same mother and father but look different. [pause] Which is the best explanation? | B2 · B2-s10 (B2-C2) |
-| **needed** | `mm_txt_B2-C2-opt-blend_en_building.mp3` | Each kitten blends its parents in a different amount, like mixing paint. | B2 · B2-s10 (B2-C2) choice |
-| **needed** | `mm_txt_B2-C2-fb-blend_en_building.mp3` | [gently] Kittens don't get a blend; each gets a full set of chromosomes, one from each pair, from each parent. | B2 · B2-s10 (B2-C2) choice feedback |
-| **needed** | `mm_txt_mis-b-blending_en_building.mp3` | Children are a blend of their parents, like mixed paint. | B2 · B2-s10 (B2-C2) mix-up |
-| **needed** | `mm_txt_B2-C2-opt-shuffle_en_building.mp3` | Each kitten came from a different egg and sperm, shuffled differently in meiosis. | B2 · B2-s10 (B2-C2) choice |
-| **needed** | `mm_txt_B2-C2-fb-shuffle_en_building.mp3` | [pleased] Meiosis shuffles chromosomes and swaps sections, so every egg and sperm is different. | B2 · B2-s10 (B2-C2) choice feedback |
-| **needed** | `mm_txt_B2-C2-opt-same_en_building.mp3` | They got the same chromosomes; food made them look different. | B2 · B2-s10 (B2-C2) choice |
-| **needed** | `mm_txt_B2-C2-fb-same_en_building.mp3` | [gently] Siblings don't get the same chromosomes; each egg and sperm carries a different mix. | B2 · B2-s10 (B2-C2) choice feedback |
-| **needed** | `mm_txt_mis-b-siblings-identical_en_building.mp3` | Children of the same parents get the same chromosomes. | B2 · B2-s10 (B2-C2) mix-up |
-| **needed** | `mm_txt_B2-C2-opt-copy_en_building.mp3` | Meiosis copies the parents exactly, so one kitten must have different parents. | B2 · B2-s10 (B2-C2) choice |
-| **needed** | `mm_txt_B2-C2-fb-copy_en_building.mp3` | [gently] Meiosis halves and shuffles; it doesn't copy. [pause] Different-looking siblings are normal. | B2 · B2-s10 (B2-C2) choice feedback |
-| **needed** | `mm_txt_B2-end-body1_en_building.mp3` | [warm] Meiosis halves the chromosomes and shuffles them, so every egg and sperm is one of a kind. | B2 · B2-s11 |
-| **needed** | `mm_txt_B2-end-body2_en_building.mp3` | [warm] That shuffle is the first source of new variation: [pause] new combinations of the parents' genes. | B2 · B2-s11 |
-| **needed** | `mm_txt_B3-R1-prompt_en_building.mp3` | [curious] How many chromosomes does one of Fig's eggs have? | B3 · B3-s01 (B3-R1) |
-| **needed** | `mm_txt_B3-R2-prompt_en_building.mp3` | [curious] Give one reason why no two eggs are the same. | B3 · B3-s01 (B3-R2) |
-| **needed** | `mm_txt_B3-R3-prompt_en_building.mp3` | [curious] What does a cell do to its chromosomes before it divides? | B3 · B3-s01 (B3-R3) |
-| **needed** | `mm_txt_B3-P1-prompt_en_building.mp3` | [warm] Mitosis and meiosis start with the same cell. [pause] Predict two ways the new cells will be different. | B3 · B3-s02 (B3-P1) |
-| **needed** | `mm_txt_B3-P1-frame_en_building.mp3` | [encouraging] Mitosis makes blank. [pause] Meiosis makes blank. | B3 · B3-s02 (B3-P1) sentence starter |
-| **needed** | `mm_txt_B3-side-body1_en_building.mp3` | [warm] Step through both at once and read the counts under each side. | B3 · B3-s03 |
-| **needed** | `mm_txt_B3-side-body2_en_building.mp3` | [warm] Mitosis copies, then divides once. [pause] Meiosis copies, then divides twice, shuffling and swapping along the way. | B3 · B3-s03 |
-| **needed** | `mm_txt_B3-G1-prompt_en_building.mp3` | [curious] Sort each statement: [pause] is it true of mitosis, meiosis, or both? | B3 · B3-s04 (B3-G1) |
-| **needed** | `mm_txt_B3-G1-hint1_en_building.mp3` | [helpful] Step through the animation again and read the counts under each side. | B3 · B3-s04 (B3-G1) hint |
-| **needed** | `mm_txt_B3-G1-hint2_en_building.mp3` | [helpful] Only one of them swaps sections and halves the chromosomes. [pause] Both copy first. | B3 · B3-s04 (B3-G1) hint |
-| **needed** | `mm_txt_B3-G1-item-two_en_building.mp3` | Makes two new cells. | B3 · B3-s04 (B3-G1) card |
-| **needed** | `mm_txt_B3-G1-item-four_en_building.mp3` | Makes four new cells. | B3 · B3-s04 (B3-G1) card |
-| **needed** | `mm_txt_B3-G1-item-same_en_building.mp3` | The new cells are identical to the parent cell. | B3 · B3-s04 (B3-G1) card |
-| **needed** | `mm_txt_B3-G1-item-half_en_building.mp3` | Each new cell gets one chromosome from every pair. | B3 · B3-s04 (B3-G1) card |
-| **needed** | `mm_txt_B3-G1-item-copy_en_building.mp3` | The chromosomes are copied first. | B3 · B3-s04 (B3-G1) card |
-| **needed** | `mm_txt_mis-b-meiosis-no-copy_en_building.mp3` | Meiosis skips copying the chromosomes. | B3 · B3-s04 (B3-G1) mix-up |
-| **needed** | `mm_txt_B3-G1-item-swap_en_building.mp3` | Partners swap sections of DNA. | B3 · B3-s04 (B3-G1) card |
-| **needed** | `mm_txt_mis-b-swap-in-mitosis_en_building.mp3` | Mitosis also swaps sections between partners. | B3 · B3-s04 (B3-G1) mix-up |
-| **needed** | `mm_txt_B3-G1-item-body_en_building.mp3` | Builds and repairs the body, like Fig's tail. | B3 · B3-s04 (B3-G1) card |
-| **needed** | `mm_txt_B3-G1-item-eggs_en_building.mp3` | Makes eggs and sperm. | B3 · B3-s04 (B3-G1) card |
-| **needed** | `mm_txt_B3-G1-fb-correct_en_building.mp3` | [pleased] All sorted. [pause] Mitosis copies; meiosis halves and shuffles; both start by copying. | B3 · B3-s04 (B3-G1) feedback |
-| **needed** | `mm_txt_B3-I1-prompt_en_building.mp3` | [curious] A cell with six chromosomes (three pairs) goes through meiosis. [pause] How many chromosomes are in each new cell? | B3 · B3-s05 (B3-I1) |
-| **needed** | `mm_txt_B3-I1-opt-six_en_building.mp3` | Six. | B3 · B3-s05 (B3-I1) choice |
-| **needed** | `mm_txt_B3-I1-fb-six_en_building.mp3` | [gently] That would be mitosis. [pause] Meiosis gives each new cell one chromosome from every pair. | B3 · B3-s05 (B3-I1) choice feedback |
-| **needed** | `mm_txt_B3-I1-opt-three_en_building.mp3` | Three. | B3 · B3-s05 (B3-I1) choice |
-| **needed** | `mm_txt_B3-I1-fb-three_en_building.mp3` | [pleased] One from each of the three pairs: [pause] half the chromosomes. | B3 · B3-s05 (B3-I1) choice feedback |
-| **needed** | `mm_txt_B3-I1-opt-twelve_en_building.mp3` | Twelve. | B3 · B3-s05 (B3-I1) choice |
-| **needed** | `mm_txt_B3-I1-fb-twelve_en_building.mp3` | [gently] Copying makes each chromosome an X, but it is still one chromosome. [pause] Then meiosis halves the number. | B3 · B3-s05 (B3-I1) choice feedback |
-| **needed** | `mm_txt_B3-I1-opt-two_en_building.mp3` | Two. | B3 · B3-s05 (B3-I1) choice |
-| **needed** | `mm_txt_B3-I1-fb-two_en_building.mp3` | [gently] Each new cell needs one chromosome from every pair, and there are three pairs. | B3 · B3-s05 (B3-I1) choice feedback |
-| **needed** | `mm_txt_B3-C1-prompt_en_building.mp3` | [curious] A skin cell divides to heal a scrape. A cell in an ovary divides to make eggs. [pause] Which statement is true? | B3 · B3-s06 (B3-C1) |
-| **needed** | `mm_txt_B3-C1-opt-both-same_en_building.mp3` | Both make cells identical to the parent. | B3 · B3-s06 (B3-C1) choice |
-| **needed** | `mm_txt_B3-C1-fb-both-same_en_building.mp3` | [gently] Eggs are made by meiosis, which halves and shuffles. | B3 · B3-s06 (B3-C1) choice feedback |
-| **needed** | `mm_txt_B3-C1-opt-both-half_en_building.mp3` | Both halve the number of chromosomes. | B3 · B3-s06 (B3-C1) choice |
-| **needed** | `mm_txt_B3-C1-fb-both-half_en_building.mp3` | [gently] Healing uses mitosis, which keeps the full set. | B3 · B3-s06 (B3-C1) choice feedback |
-| **needed** | `mm_txt_B3-C1-opt-right_en_building.mp3` | The new skin cells are identical to the parent; the eggs all differ from each other. | B3 · B3-s06 (B3-C1) choice |
-| **needed** | `mm_txt_B3-C1-fb-right_en_building.mp3` | [pleased] Mitosis copies (skin); meiosis halves and shuffles (eggs). | B3 · B3-s06 (B3-C1) choice feedback |
-| **needed** | `mm_txt_B3-C1-opt-swapped_en_building.mp3` | The new skin cells all differ; the eggs are identical. | B3 · B3-s06 (B3-C1) choice |
-| **needed** | `mm_txt_B3-C1-fb-swapped_en_building.mp3` | [gently] That is the wrong way round: [pause] mitosis makes identical cells, meiosis makes different ones. | B3 · B3-s06 (B3-C1) choice feedback |
-| **needed** | `mm_txt_mis-b-mitosis-shuffles_en_building.mp3` | Mitosis makes cells that are all different. | B3 · B3-s06 (B3-C1) mix-up |
-| **needed** | `mm_txt_B3-C2-prompt_en_building.mp3` | [warm] Look back at your prediction. In your own words: how is meiosis different from mitosis? [pause] Give two differences. | B3 · B3-s07 (B3-C2) |
-| **needed** | `mm_txt_B3-end-body1_en_building.mp3` | [warm] Mitosis makes two cells identical to the parent: it builds and repairs the body. [pause] Meiosis makes four cells with half the chromosomes, all different: eggs or sperm. | B3 · B3-s08 |
-| **needed** | `mm_txt_B3-end-body2_en_building.mp3` | [warm] Both start by copying the chromosomes. [pause] What happens next is the difference. | B3 · B3-s08 |
-| **needed** | `mm_txt_B4-R1-prompt_en_building.mp3` | [curious] What does meiosis make? | B4 · B4-s01 (B4-R1) |
-| **needed** | `mm_txt_B4-R2-prompt_en_building.mp3` | [curious] In the DNA test, which adult matched Hatchling two? | B4 · B4-s01 (B4-R2) |
-| **needed** | `mm_txt_B4-R3-prompt_en_building.mp3` | [curious] Why do a bone cell and a skin cell from the same newt have the same DNA? | B4 · B4-s01 (B4-R3) |
-| **needed** | `mm_txt_B4-intro-body_en_building.mp3` | [warm] Each tank shows one way new variation can appear. [pause] Watch where the change happens: in a body cell, or in a cell that makes eggs. | B4 · B4-s02 |
-| **needed** | `mm_txt_B4-L1-prompt_en_building.mp3` | [warm] Run all three tanks. [pause] For each one, find where the change happens and whether it reaches the hatchlings. | B4 · B4-s03 (B4-L1) |
-| **needed** | `mm_txt_B4-L1-hint1_en_building.mp3` | [helpful] After each run, find the star: that is where the change happened. [pause] Then follow the arrows to the hatchlings. | B4 · B4-s03 (B4-L1) hint |
-| **needed** | `mm_txt_B4-card-shuffle_en_building.mp3` | [warm] Tank one: meiosis shuffles chromosomes, so every egg is different. [pause] New mixes are passed on. | B4 · B4-s03 (B4-L1) evidence card |
-| **needed** | `mm_txt_B4-card-copy_en_building.mp3` | [warm] Tank two: a copying error in an egg-making cell gave Hatchling five a white tail tip. [pause] Passed on. | B4 · B4-s03 (B4-L1) evidence card |
-| **needed** | `mm_txt_B4-card-uv_en_building.mp3` | [warm] Tank three: UV light changed a patch of skin. Her young had normal skin. [pause] Not passed on. | B4 · B4-s03 (B4-L1) evidence card |
-| **needed** | `mm_txt_B4-lab-fb-done_en_building.mp3` | [pleased] All three tanks are in the evidence locker. [pause] Two kinds of change reached the young; one didn't. | B4 · B4-s03 (B4-L1) feedback |
-| **needed** | `mm_txt_B4-rule-body1_en_building.mp3` | [warm] A change in a body cell, like skin, stays in that newt. [pause] It never reaches the eggs. | B4 · B4-s04 |
-| **needed** | `mm_txt_B4-rule-body2_en_building.mp3` | [warm] A change in an egg-making or sperm-making cell can end up in the young. [pause] So can the new mixes that meiosis makes. | B4 · B4-s04 |
+| ✓ recorded | `mm_txt_B2-I3-fb-one_en_building.mp3` | [gently] Meiosis doesn't copy one version into every egg; each egg gets one of several. | B2 · B2-s07 (B2-I3) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-meiosis-is-copy_en_building.mp3` | Meiosis makes identical copies, like mitosis. | B2 · B2-s07 (B2-I3) mix-up |
+| ✓ recorded | `mm_txt_B2-I3-opt-new_en_building.mp3` | Too many to count: it makes brand-new genes. | B2 · B2-s07 (B2-I3) choice |
+| ✓ recorded | `mm_txt_B2-I3-fb-new_en_building.mp3` | [gently] Crossing over swaps sections between partners. [pause] It mixes genes that are already there. | B2 · B2-s07 (B2-I3) choice feedback |
+| ✓ recorded | `mm_txt_B2-I3gf-prompt_en_building.mp3` | [warm] Real newts have about twelve pairs of chromosomes. Leaving crossing over aside, how many different eggs could one newt make? (two times two [pause] (two times two times two ... | B2 · B2-s07 (B2-I3gf, Go further) |
+| ✓ recorded | `mm_txt_B2-I3gf-opt-24_en_building.mp3` | Twenty-four. | B2 · B2-s07 (B2-I3gf, Go further) choice |
+| ✓ recorded | `mm_txt_B2-I3gf-fb-24_en_building.mp3` | [gently] Each pair doubles the number; it doesn't add two. [pause] Two multiplied by itself twelve times is four thousand ninety-six. | B2 · B2-s07 (B2-I3gf, Go further) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-combos-add_en_building.mp3` | Each new pair adds two combinations, instead of doubling them. | B2 · B2-s07 (B2-I3gf, Go further) mix-up |
+| ✓ recorded | `mm_txt_B2-I3gf-opt-4096_en_building.mp3` | Four thousand ninety-six. | B2 · B2-s07 (B2-I3gf, Go further) choice |
+| ✓ recorded | `mm_txt_B2-I3gf-fb-4096_en_building.mp3` | [pleased] Two choices for each of twelve pairs: [pause] four thousand ninety-six different eggs, before crossing over adds even more. | B2 · B2-s07 (B2-I3gf, Go further) choice feedback |
+| ✓ recorded | `mm_txt_B2-I3gf-opt-12_en_building.mp3` | Twelve. | B2 · B2-s07 (B2-I3gf, Go further) choice |
+| ✓ recorded | `mm_txt_B2-I3gf-fb-12_en_building.mp3` | [gently] Each pair doesn't make its own kind of egg; every egg has one chromosome from every pair. | B2 · B2-s07 (B2-I3gf, Go further) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-one-egg-per-pair_en_building.mp3` | Each pair of chromosomes makes its own kind of egg. | B2 · B2-s07 (B2-I3gf, Go further) mix-up |
+| ✓ recorded | `mm_txt_B2-fert-body1_en_building.mp3` | [warm] An egg (two chromosomes) and a sperm (two) join into one cell with four: a full set again. [pause] In the hatchling, every chromosome from the egg counts as a mother's chromosome. | B2 · B2-s08 |
+| ✓ recorded | `mm_txt_B2-fert-body2_en_building.mp3` | [warm] Three siblings, three different eggs and sperm: [pause] same parents, different shuffle. | B2 · B2-s08 |
+| ✓ recorded | `mm_txt_B2-C1-prompt_en_building.mp3` | [warm] A moth's egg-making cell has three pairs of chromosomes. [pause] Make one egg. | B2 · B2-s09 (B2-C1) |
+| ✓ recorded | `mm_txt_B2-C1-fb-correct_en_building.mp3` | [pleased] One from each of the three pairs: [pause] three chromosomes, half of the moth's six. | B2 · B2-s09 (B2-C1) feedback |
+| ✓ recorded | `mm_txt_B2-C2-prompt_en_building.mp3` | [curious] Two kittens have the same mother and father but look different. [pause] Which is the best explanation? | B2 · B2-s10 (B2-C2) |
+| ✓ recorded | `mm_txt_B2-C2-opt-blend_en_building.mp3` | Each kitten blends its parents in a different amount, like mixing paint. | B2 · B2-s10 (B2-C2) choice |
+| ✓ recorded | `mm_txt_B2-C2-fb-blend_en_building.mp3` | [gently] Kittens don't get a blend; each gets a full set of chromosomes, one from each pair, from each parent. | B2 · B2-s10 (B2-C2) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-blending_en_building.mp3` | Children are a blend of their parents, like mixed paint. | B2 · B2-s10 (B2-C2) mix-up |
+| ✓ recorded | `mm_txt_B2-C2-opt-shuffle_en_building.mp3` | Each kitten came from a different egg and sperm, shuffled differently in meiosis. | B2 · B2-s10 (B2-C2) choice |
+| ✓ recorded | `mm_txt_B2-C2-fb-shuffle_en_building.mp3` | [pleased] Meiosis shuffles chromosomes and swaps sections, so every egg and sperm is different. | B2 · B2-s10 (B2-C2) choice feedback |
+| ✓ recorded | `mm_txt_B2-C2-opt-same_en_building.mp3` | They got the same chromosomes; food made them look different. | B2 · B2-s10 (B2-C2) choice |
+| ✓ recorded | `mm_txt_B2-C2-fb-same_en_building.mp3` | [gently] Siblings don't get the same chromosomes; each egg and sperm carries a different mix. | B2 · B2-s10 (B2-C2) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-siblings-identical_en_building.mp3` | Children of the same parents get the same chromosomes. | B2 · B2-s10 (B2-C2) mix-up |
+| ✓ recorded | `mm_txt_B2-C2-opt-copy_en_building.mp3` | Meiosis copies the parents exactly, so one kitten must have different parents. | B2 · B2-s10 (B2-C2) choice |
+| ✓ recorded | `mm_txt_B2-C2-fb-copy_en_building.mp3` | [gently] Meiosis halves and shuffles; it doesn't copy. [pause] Different-looking siblings are normal. | B2 · B2-s10 (B2-C2) choice feedback |
+| ✓ recorded | `mm_txt_B2-end-body1_en_building.mp3` | [warm] Meiosis halves the chromosomes and shuffles them, so every egg and sperm is one of a kind. | B2 · B2-s11 |
+| ✓ recorded | `mm_txt_B2-end-body2_en_building.mp3` | [warm] That shuffle is the first source of new variation: [pause] new combinations of the parents' genes. | B2 · B2-s11 |
+| ✓ recorded | `mm_txt_B3-R1-prompt_en_building.mp3` | [curious] How many chromosomes does one of Fig's eggs have? | B3 · B3-s01 (B3-R1) |
+| ✓ recorded | `mm_txt_B3-R2-prompt_en_building.mp3` | [curious] Give one reason why no two eggs are the same. | B3 · B3-s01 (B3-R2) |
+| ✓ recorded | `mm_txt_B3-R3-prompt_en_building.mp3` | [curious] What does a cell do to its chromosomes before it divides? | B3 · B3-s01 (B3-R3) |
+| ✓ recorded | `mm_txt_B3-P1-prompt_en_building.mp3` | [warm] Mitosis and meiosis start with the same cell. [pause] Predict two ways the new cells will be different. | B3 · B3-s02 (B3-P1) |
+| ✓ recorded | `mm_txt_B3-P1-frame_en_building.mp3` | [encouraging] Mitosis makes blank. [pause] Meiosis makes blank. | B3 · B3-s02 (B3-P1) sentence starter |
+| ✓ recorded | `mm_txt_B3-side-body1_en_building.mp3` | [warm] Step through both at once and read the counts under each side. | B3 · B3-s03 |
+| ✓ recorded | `mm_txt_B3-side-body2_en_building.mp3` | [warm] Mitosis copies, then divides once. [pause] Meiosis copies, then divides twice, shuffling and swapping along the way. | B3 · B3-s03 |
+| ✓ recorded | `mm_txt_B3-G1-prompt_en_building.mp3` | [curious] Sort each statement: [pause] is it true of mitosis, meiosis, or both? | B3 · B3-s04 (B3-G1) |
+| ✓ recorded | `mm_txt_B3-G1-hint1_en_building.mp3` | [helpful] Step through the animation again and read the counts under each side. | B3 · B3-s04 (B3-G1) hint |
+| ✓ recorded | `mm_txt_B3-G1-hint2_en_building.mp3` | [helpful] Only one of them swaps sections and halves the chromosomes. [pause] Both copy first. | B3 · B3-s04 (B3-G1) hint |
+| ✓ recorded | `mm_txt_B3-G1-item-two_en_building.mp3` | Makes two new cells. | B3 · B3-s04 (B3-G1) card |
+| ✓ recorded | `mm_txt_B3-G1-item-four_en_building.mp3` | Makes four new cells. | B3 · B3-s04 (B3-G1) card |
+| ✓ recorded | `mm_txt_B3-G1-item-same_en_building.mp3` | The new cells are identical to the parent cell. | B3 · B3-s04 (B3-G1) card |
+| ✓ recorded | `mm_txt_B3-G1-item-half_en_building.mp3` | Each new cell gets one chromosome from every pair. | B3 · B3-s04 (B3-G1) card |
+| ✓ recorded | `mm_txt_B3-G1-item-copy_en_building.mp3` | The chromosomes are copied first. | B3 · B3-s04 (B3-G1) card |
+| ✓ recorded | `mm_txt_mis-b-meiosis-no-copy_en_building.mp3` | Meiosis skips copying the chromosomes. | B3 · B3-s04 (B3-G1) mix-up |
+| ✓ recorded | `mm_txt_B3-G1-item-swap_en_building.mp3` | Partners swap sections of DNA. | B3 · B3-s04 (B3-G1) card |
+| ✓ recorded | `mm_txt_mis-b-swap-in-mitosis_en_building.mp3` | Mitosis also swaps sections between partners. | B3 · B3-s04 (B3-G1) mix-up |
+| ✓ recorded | `mm_txt_B3-G1-item-body_en_building.mp3` | Builds and repairs the body, like Fig's tail. | B3 · B3-s04 (B3-G1) card |
+| ✓ recorded | `mm_txt_B3-G1-item-eggs_en_building.mp3` | Makes eggs and sperm. | B3 · B3-s04 (B3-G1) card |
+| ✓ recorded | `mm_txt_B3-G1-fb-correct_en_building.mp3` | [pleased] All sorted. [pause] Mitosis copies; meiosis halves and shuffles; both start by copying. | B3 · B3-s04 (B3-G1) feedback |
+| ✓ recorded | `mm_txt_B3-I1-prompt_en_building.mp3` | [curious] A cell with six chromosomes (three pairs) goes through meiosis. [pause] How many chromosomes are in each new cell? | B3 · B3-s05 (B3-I1) |
+| ✓ recorded | `mm_txt_B3-I1-opt-six_en_building.mp3` | Six. | B3 · B3-s05 (B3-I1) choice |
+| ✓ recorded | `mm_txt_B3-I1-fb-six_en_building.mp3` | [gently] That would be mitosis. [pause] Meiosis gives each new cell one chromosome from every pair. | B3 · B3-s05 (B3-I1) choice feedback |
+| ✓ recorded | `mm_txt_B3-I1-opt-three_en_building.mp3` | Three. | B3 · B3-s05 (B3-I1) choice |
+| ✓ recorded | `mm_txt_B3-I1-fb-three_en_building.mp3` | [pleased] One from each of the three pairs: [pause] half the chromosomes. | B3 · B3-s05 (B3-I1) choice feedback |
+| ✓ recorded | `mm_txt_B3-I1-opt-twelve_en_building.mp3` | Twelve. | B3 · B3-s05 (B3-I1) choice |
+| ✓ recorded | `mm_txt_B3-I1-fb-twelve_en_building.mp3` | [gently] Copying makes each chromosome an X, but it is still one chromosome. [pause] Then meiosis halves the number. | B3 · B3-s05 (B3-I1) choice feedback |
+| ✓ recorded | `mm_txt_B3-I1-opt-two_en_building.mp3` | Two. | B3 · B3-s05 (B3-I1) choice |
+| ✓ recorded | `mm_txt_B3-I1-fb-two_en_building.mp3` | [gently] Each new cell needs one chromosome from every pair, and there are three pairs. | B3 · B3-s05 (B3-I1) choice feedback |
+| ✓ recorded | `mm_txt_B3-C1-prompt_en_building.mp3` | [curious] A skin cell divides to heal a scrape. A cell in an ovary divides to make eggs. [pause] Which statement is true? | B3 · B3-s06 (B3-C1) |
+| ✓ recorded | `mm_txt_B3-C1-opt-both-same_en_building.mp3` | Both make cells identical to the parent. | B3 · B3-s06 (B3-C1) choice |
+| ✓ recorded | `mm_txt_B3-C1-fb-both-same_en_building.mp3` | [gently] Eggs are made by meiosis, which halves and shuffles. | B3 · B3-s06 (B3-C1) choice feedback |
+| ✓ recorded | `mm_txt_B3-C1-opt-both-half_en_building.mp3` | Both halve the number of chromosomes. | B3 · B3-s06 (B3-C1) choice |
+| ✓ recorded | `mm_txt_B3-C1-fb-both-half_en_building.mp3` | [gently] Healing uses mitosis, which keeps the full set. | B3 · B3-s06 (B3-C1) choice feedback |
+| ✓ recorded | `mm_txt_B3-C1-opt-right_en_building.mp3` | The new skin cells are identical to the parent; the eggs all differ from each other. | B3 · B3-s06 (B3-C1) choice |
+| ✓ recorded | `mm_txt_B3-C1-fb-right_en_building.mp3` | [pleased] Mitosis copies (skin); meiosis halves and shuffles (eggs). | B3 · B3-s06 (B3-C1) choice feedback |
+| ✓ recorded | `mm_txt_B3-C1-opt-swapped_en_building.mp3` | The new skin cells all differ; the eggs are identical. | B3 · B3-s06 (B3-C1) choice |
+| ✓ recorded | `mm_txt_B3-C1-fb-swapped_en_building.mp3` | [gently] That is the wrong way round: [pause] mitosis makes identical cells, meiosis makes different ones. | B3 · B3-s06 (B3-C1) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-mitosis-shuffles_en_building.mp3` | Mitosis makes cells that are all different. | B3 · B3-s06 (B3-C1) mix-up |
+| ✓ recorded | `mm_txt_B3-C2-prompt_en_building.mp3` | [warm] Look back at your prediction. In your own words: how is meiosis different from mitosis? [pause] Give two differences. | B3 · B3-s07 (B3-C2) |
+| ✓ recorded | `mm_txt_B3-end-body1_en_building.mp3` | [warm] Mitosis makes two cells identical to the parent: it builds and repairs the body. [pause] Meiosis makes four cells with half the chromosomes, all different: eggs or sperm. | B3 · B3-s08 |
+| ✓ recorded | `mm_txt_B3-end-body2_en_building.mp3` | [warm] Both start by copying the chromosomes. [pause] What happens next is the difference. | B3 · B3-s08 |
+| ✓ recorded | `mm_txt_B4-R1-prompt_en_building.mp3` | [curious] What does meiosis make? | B4 · B4-s01 (B4-R1) |
+| ✓ recorded | `mm_txt_B4-R2-prompt_en_building.mp3` | [curious] In the DNA test, which adult matched Hatchling two? | B4 · B4-s01 (B4-R2) |
+| ✓ recorded | `mm_txt_B4-R3-prompt_en_building.mp3` | [curious] Why do a bone cell and a skin cell from the same newt have the same DNA? | B4 · B4-s01 (B4-R3) |
+| ✓ recorded | `mm_txt_B4-intro-body_en_building.mp3` | [warm] Each tank shows one way new variation can appear. [pause] Watch where the change happens: in a body cell, or in a cell that makes eggs. | B4 · B4-s02 |
+| ✓ recorded | `mm_txt_B4-L1-prompt_en_building.mp3` | [warm] Run all three tanks. [pause] For each one, find where the change happens and whether it reaches the hatchlings. | B4 · B4-s03 (B4-L1) |
+| ✓ recorded | `mm_txt_B4-L1-hint1_en_building.mp3` | [helpful] After each run, find the star: that is where the change happened. [pause] Then follow the arrows to the hatchlings. | B4 · B4-s03 (B4-L1) hint |
+| ✓ recorded | `mm_txt_B4-card-shuffle_en_building.mp3` | [warm] Tank one: meiosis shuffles chromosomes, so every egg is different. [pause] New mixes are passed on. | B4 · B4-s03 (B4-L1) evidence card |
+| ✓ recorded | `mm_txt_B4-card-copy_en_building.mp3` | [warm] Tank two: a copying error in an egg-making cell gave Hatchling five a white tail tip. [pause] Passed on. | B4 · B4-s03 (B4-L1) evidence card |
+| ✓ recorded | `mm_txt_B4-card-uv_en_building.mp3` | [warm] Tank three: UV light changed a patch of skin. Her young had normal skin. [pause] Not passed on. | B4 · B4-s03 (B4-L1) evidence card |
+| ✓ recorded | `mm_txt_B4-lab-fb-done_en_building.mp3` | [pleased] All three tanks are in the evidence locker. [pause] Two kinds of change reached the young; one didn't. | B4 · B4-s03 (B4-L1) feedback |
+| ✓ recorded | `mm_txt_B4-rule-body1_en_building.mp3` | [warm] A change in a body cell, like skin, stays in that newt. [pause] It never reaches the eggs. | B4 · B4-s04 |
+| ✓ recorded | `mm_txt_B4-rule-body2_en_building.mp3` | [warm] A change in an egg-making or sperm-making cell can end up in the young. [pause] So can the new mixes that meiosis makes. | B4 · B4-s04 |
 | **needed** | `mm_txt_B4-G1-prompt_en_building.mp3` | [curious] Sort each change: [pause] can it be passed on to the young, or not? | B4 · B4-s05 (B4-G1) |
 | **needed** | `mm_txt_B4-G1-hint1_en_building.mp3` | [helpful] Ask: [pause] is the change in a cell that makes eggs or sperm? | B4 · B4-s05 (B4-G1) hint |
 | **needed** | `mm_txt_B4-G1-hint2_en_building.mp3` | [helpful] What caused the change doesn't matter. [pause] Where it happened does. | B4 · B4-s05 (B4-G1) hint |
@@ -653,106 +653,106 @@ Building lines are written for ElevenLabs v3 with direction tags (from scripts/r
 | **needed** | `mm_txt_B5-I2-opt-lines_en_building.mp3` | Her tail was built by a different cell line than her eggs. | B5 · B5-s07 (B5-I2) choice |
 | **needed** | `mm_txt_B5-I2-fb-lines_en_building.mp3` | [pleased] The tail comes from line one; her eggs come from line two. | B5 · B5-s07 (B5-I2) choice feedback |
 | **needed** | `mm_txt_B5-I2-opt-swap_en_building.mp3` | Someone swapped the eggs. | B5 · B5-s07 (B5-I2) choice |
-| **needed** | `mm_txt_B5-I2-fb-swap_en_building.mp3` | [gently] Fig's own egg cells match the hatchlings, and the camera saw her lay them. | B5 · B5-s07 (B5-I2) choice feedback |
-| **needed** | `mm_txt_B5-C1-prompt_en_building.mp3` | [curious] A chimera cat's fur is made by one cell line and its eggs by another. [pause] To find out what its kittens could inherit, which sample should you test? | B5 · B5-s08 (B5-C1) |
-| **needed** | `mm_txt_B5-C1-opt-fur_en_building.mp3` | Its fur. | B5 · B5-s08 (B5-C1) choice |
-| **needed** | `mm_txt_B5-C1-fb-fur_en_building.mp3` | [gently] Fur comes from the other line, which the kittens don't inherit. | B5 · B5-s08 (B5-C1) choice feedback |
-| **needed** | `mm_txt_B5-C1-opt-blood_en_building.mp3` | Its blood. | B5 · B5-s08 (B5-C1) choice |
-| **needed** | `mm_txt_B5-C1-fb-blood_en_building.mp3` | [gently] Blood could come from either line; only the egg-making line is inherited. | B5 · B5-s08 (B5-C1) choice feedback |
-| **needed** | `mm_txt_B5-C1-opt-eggs_en_building.mp3` | Cells from its egg-making tissue. | B5 · B5-s08 (B5-C1) choice |
-| **needed** | `mm_txt_B5-C1-fb-eggs_en_building.mp3` | [pleased] Only the egg-making line passes DNA to the kittens. | B5 · B5-s08 (B5-C1) choice feedback |
-| **needed** | `mm_txt_B5-C1-opt-any_en_building.mp3` | Any sample: all its cells have the same DNA. | B5 · B5-s08 (B5-C1) choice |
-| **needed** | `mm_txt_B5-C1-fb-any_en_building.mp3` | [gently] In a chimera, the two cell lines have different DNA. | B5 · B5-s08 (B5-C1) choice feedback |
-| **needed** | `mm_txt_B5-end-body1_en_building.mp3` | [warm] Fig is a chimera: one body, two cell lines with different DNA. [pause] Mitosis copied each line faithfully. | B5 · B5-s09 |
-| **needed** | `mm_txt_B5-end-body2_en_building.mp3` | [warm] Only the line that makes her eggs is inherited. [pause] The tail clip just sampled the wrong Fig. | B5 · B5-s09 |
-| **needed** | `mm_txt_B6-R1-prompt_en_building.mp3` | [curious] What is a chimera? | B6 · B6-s01 (B6-R1) |
-| **needed** | `mm_txt_B6-R2-prompt_en_building.mp3` | [curious] Which of Fig's samples matched the hatchlings? | B6 · B6-s01 (B6-R2) |
-| **needed** | `mm_txt_B6-R3-prompt_en_building.mp3` | [curious] What does mitosis do to the DNA in each new cell? | B6 · B6-s01 (B6-R3) |
-| **needed** | `mm_txt_B6-board-body1_en_building.mp3` | [warm] Here is your evidence locker: [pause] the cards you filed in the lab and the tissue tests. | B6 · B6-s02 |
-| **needed** | `mm_txt_B6-board-body2_en_building.mp3` | [warm] A strong argument has a claim, the evidence for it, and the reasoning that links them. [pause] Then it answers the other side. | B6 · B6-s02 |
-| **needed** | `mm_txt_B6-G1-prompt_en_building.mp3` | [warm] Write your claim: is Fig the hatchlings' mother? [pause] Add two pieces of evidence from the locker. | B6 · B6-s03 (B6-G1) |
-| **needed** | `mm_txt_B6-G1-frame_en_building.mp3` | [encouraging] I claim that blank. One piece of evidence is blank. Another is blank. [pause] This shows blank because blank. | B6 · B6-s03 (B6-G1) sentence starter |
-| **needed** | `mm_txt_B6-I1-prompt_en_building.mp3` | [curious] Tomás still says someone swapped the eggs. [pause] Which evidence answers him best? | B6 · B6-s04 (B6-I1) |
-| **needed** | `mm_txt_B6-I1-opt-tank_en_building.mp3` | The hatchlings live in Fig's tank. | B6 · B6-s04 (B6-I1) choice |
-| **needed** | `mm_txt_B6-I1-fb-tank_en_building.mp3` | [gently] Being in Fig's tank doesn't show where the eggs came from. | B6 · B6-s04 (B6-I1) choice feedback |
-| **needed** | `mm_txt_mis-b-correlation-is-cause_en_building.mp3` | Two things that happen together must cause each other. | B6 · B6-s04 (B6-I1) mix-up |
-| **needed** | `mm_txt_B6-I1-opt-barty_en_building.mp3` | Barty is the father. | B6 · B6-s04 (B6-I1) choice |
-| **needed** | `mm_txt_B6-I1-fb-barty_en_building.mp3` | [gently] Barty matching says nothing about who the mother is. | B6 · B6-s04 (B6-I1) choice feedback |
-| **needed** | `mm_txt_mis-b-one-parent-proves-both_en_building.mp3` | If one parent matches, the other must too. | B6 · B6-s04 (B6-I1) mix-up |
-| **needed** | `mm_txt_B6-I1-opt-camera_en_building.mp3` | Camera footage shows Fig laying these eggs, and her egg cells match them. | B6 · B6-s04 (B6-I1) choice |
-| **needed** | `mm_txt_B6-I1-fb-camera_en_building.mp3` | [pleased] Direct evidence: [pause] she was seen laying them, and her egg-cell DNA matches. | B6 · B6-s04 (B6-I1) choice feedback |
-| **needed** | `mm_txt_B6-I1-opt-calm_en_building.mp3` | Fig doesn't seem upset. | B6 · B6-s04 (B6-I1) choice |
-| **needed** | `mm_txt_B6-I1-fb-calm_en_building.mp3` | [gently] How a newt acts isn't evidence about DNA. | B6 · B6-s04 (B6-I1) choice feedback |
-| **needed** | `mm_txt_mis-b-opinion-as-evidence_en_building.mp3` | How someone acts or seems counts as evidence. | B6 · B6-s04 (B6-I1) mix-up |
-| **needed** | `mm_txt_B6-I2-prompt_en_building.mp3` | [curious] Noor wonders if the DNA machine made a mistake. [pause] Which evidence answers her best? | B6 · B6-s05 (B6-I2) |
-| **needed** | `mm_txt_B6-I2-opt-repeat_en_building.mp3` | Ada ran the tests again and got the same bands each time. | B6 · B6-s05 (B6-I2) choice |
-| **needed** | `mm_txt_B6-I2-fb-repeat_en_building.mp3` | [pleased] Repeat runs that agree make a machine error very unlikely. | B6 · B6-s05 (B6-I2) choice feedback |
-| **needed** | `mm_txt_B6-I2-opt-surprise_en_building.mp3` | Surprising results are usually mistakes. | B6 · B6-s05 (B6-I2) choice |
-| **needed** | `mm_txt_B6-I2-fb-surprise_en_building.mp3` | [gently] A surprising result is a reason to repeat the test, not to throw it out. | B6 · B6-s05 (B6-I2) choice feedback |
-| **needed** | `mm_txt_B6-I2-opt-barty_en_building.mp3` | Barty's result was right, so Fig's must be too. | B6 · B6-s05 (B6-I2) choice |
-| **needed** | `mm_txt_B6-I2-fb-barty_en_building.mp3` | [gently] One result being right doesn't prove another one. | B6 · B6-s05 (B6-I2) choice feedback |
-| **needed** | `mm_txt_B6-I2-opt-careful_en_building.mp3` | Ada is very careful. | B6 · B6-s05 (B6-I2) choice |
-| **needed** | `mm_txt_B6-I2-fb-careful_en_building.mp3` | [gently] Trusting a person isn't the same as evidence; repeat runs are. | B6 · B6-s05 (B6-I2) choice feedback |
-| **needed** | `mm_txt_B6-I3-prompt_en_building.mp3` | [curious] Someone suggests that one mutation in Fig's eggs changed their DNA. [pause] Which evidence answers this best? | B6 · B6-s06 (B6-I3) |
-| **needed** | `mm_txt_B6-I3-opt-anything_en_building.mp3` | Mutations can change anything. | B6 · B6-s06 (B6-I3) choice |
-| **needed** | `mm_txt_B6-I3-fb-anything_en_building.mp3` | [gently] One copying error changes one place in the DNA, not a whole profile. | B6 · B6-s06 (B6-I3) choice feedback |
-| **needed** | `mm_txt_B6-I3-opt-regrew_en_building.mp3` | Fig's tail regrew, so her DNA must have changed. | B6 · B6-s06 (B6-I3) choice |
-| **needed** | `mm_txt_B6-I3-fb-regrew_en_building.mp3` | [gently] Regrowth is mitosis, which copies DNA exactly. | B6 · B6-s06 (B6-I3) choice feedback |
-| **needed** | `mm_txt_B6-I3-opt-five_en_building.mp3` | Hatchling two differs from Fig's tail in five of six markers: far too many for one copying error. | B6 · B6-s06 (B6-I3) choice |
-| **needed** | `mm_txt_B6-I3-fb-five_en_building.mp3` | [pleased] Five markers differ. [pause] One mutation can't explain that; a second cell line can. | B6 · B6-s06 (B6-I3) choice feedback |
-| **needed** | `mm_txt_B6-I3-opt-broken_en_building.mp3` | The test is broken. | B6 · B6-s06 (B6-I3) choice |
-| **needed** | `mm_txt_B6-I3-fb-broken_en_building.mp3` | [gently] Repeat runs gave the same bands. | B6 · B6-s06 (B6-I3) choice feedback |
-| **needed** | `mm_txt_B6-I4-prompt_en_building.mp3` | [curious] The hatchlings hatched in the same week the old UV lamp was repaired. [pause] Does that show the lamp changed their DNA? | B6 · B6-s07 (B6-I4) |
-| **needed** | `mm_txt_B6-I4-opt-yes_en_building.mp3` | Yes: they happened at the same time, so the lamp caused it. | B6 · B6-s07 (B6-I4) choice |
-| **needed** | `mm_txt_B6-I4-fb-yes_en_building.mp3` | [gently] Two things happening together doesn't show that one caused the other. | B6 · B6-s07 (B6-I4) choice feedback |
-| **needed** | `mm_txt_B6-I4-opt-no_en_building.mp3` | No: two things happening at the same time doesn't show that one caused the other. | B6 · B6-s07 (B6-I4) choice |
-| **needed** | `mm_txt_B6-I4-fb-no_en_building.mp3` | [pleased] You would need evidence of how the lamp could have changed them. [pause] The DNA tests already explain the result. | B6 · B6-s07 (B6-I4) choice feedback |
-| **needed** | `mm_txt_B6-I4-opt-never_en_building.mp3` | No: UV light can never change DNA. | B6 · B6-s07 (B6-I4) choice |
-| **needed** | `mm_txt_B6-I4-fb-never_en_building.mp3` | [gently] UV can change DNA (Tank three). [pause] The point is that timing alone isn't evidence. | B6 · B6-s07 (B6-I4) choice feedback |
+| ✓ recorded | `mm_txt_B5-I2-fb-swap_en_building.mp3` | [gently] Fig's own egg cells match the hatchlings, and the camera saw her lay them. | B5 · B5-s07 (B5-I2) choice feedback |
+| ✓ recorded | `mm_txt_B5-C1-prompt_en_building.mp3` | [curious] A chimera cat's fur is made by one cell line and its eggs by another. [pause] To find out what its kittens could inherit, which sample should you test? | B5 · B5-s08 (B5-C1) |
+| ✓ recorded | `mm_txt_B5-C1-opt-fur_en_building.mp3` | Its fur. | B5 · B5-s08 (B5-C1) choice |
+| ✓ recorded | `mm_txt_B5-C1-fb-fur_en_building.mp3` | [gently] Fur comes from the other line, which the kittens don't inherit. | B5 · B5-s08 (B5-C1) choice feedback |
+| ✓ recorded | `mm_txt_B5-C1-opt-blood_en_building.mp3` | Its blood. | B5 · B5-s08 (B5-C1) choice |
+| ✓ recorded | `mm_txt_B5-C1-fb-blood_en_building.mp3` | [gently] Blood could come from either line; only the egg-making line is inherited. | B5 · B5-s08 (B5-C1) choice feedback |
+| ✓ recorded | `mm_txt_B5-C1-opt-eggs_en_building.mp3` | Cells from its egg-making tissue. | B5 · B5-s08 (B5-C1) choice |
+| ✓ recorded | `mm_txt_B5-C1-fb-eggs_en_building.mp3` | [pleased] Only the egg-making line passes DNA to the kittens. | B5 · B5-s08 (B5-C1) choice feedback |
+| ✓ recorded | `mm_txt_B5-C1-opt-any_en_building.mp3` | Any sample: all its cells have the same DNA. | B5 · B5-s08 (B5-C1) choice |
+| ✓ recorded | `mm_txt_B5-C1-fb-any_en_building.mp3` | [gently] In a chimera, the two cell lines have different DNA. | B5 · B5-s08 (B5-C1) choice feedback |
+| ✓ recorded | `mm_txt_B5-end-body1_en_building.mp3` | [warm] Fig is a chimera: one body, two cell lines with different DNA. [pause] Mitosis copied each line faithfully. | B5 · B5-s09 |
+| ✓ recorded | `mm_txt_B5-end-body2_en_building.mp3` | [warm] Only the line that makes her eggs is inherited. [pause] The tail clip just sampled the wrong Fig. | B5 · B5-s09 |
+| ✓ recorded | `mm_txt_B6-R1-prompt_en_building.mp3` | [curious] What is a chimera? | B6 · B6-s01 (B6-R1) |
+| ✓ recorded | `mm_txt_B6-R2-prompt_en_building.mp3` | [curious] Which of Fig's samples matched the hatchlings? | B6 · B6-s01 (B6-R2) |
+| ✓ recorded | `mm_txt_B6-R3-prompt_en_building.mp3` | [curious] What does mitosis do to the DNA in each new cell? | B6 · B6-s01 (B6-R3) |
+| ✓ recorded | `mm_txt_B6-board-body1_en_building.mp3` | [warm] Here is your evidence locker: [pause] the cards you filed in the lab and the tissue tests. | B6 · B6-s02 |
+| ✓ recorded | `mm_txt_B6-board-body2_en_building.mp3` | [warm] A strong argument has a claim, the evidence for it, and the reasoning that links them. [pause] Then it answers the other side. | B6 · B6-s02 |
+| ✓ recorded | `mm_txt_B6-G1-prompt_en_building.mp3` | [warm] Write your claim: is Fig the hatchlings' mother? [pause] Add two pieces of evidence from the locker. | B6 · B6-s03 (B6-G1) |
+| ✓ recorded | `mm_txt_B6-G1-frame_en_building.mp3` | [encouraging] I claim that blank. One piece of evidence is blank. Another is blank. [pause] This shows blank because blank. | B6 · B6-s03 (B6-G1) sentence starter |
+| ✓ recorded | `mm_txt_B6-I1-prompt_en_building.mp3` | [curious] Tomás still says someone swapped the eggs. [pause] Which evidence answers him best? | B6 · B6-s04 (B6-I1) |
+| ✓ recorded | `mm_txt_B6-I1-opt-tank_en_building.mp3` | The hatchlings live in Fig's tank. | B6 · B6-s04 (B6-I1) choice |
+| ✓ recorded | `mm_txt_B6-I1-fb-tank_en_building.mp3` | [gently] Being in Fig's tank doesn't show where the eggs came from. | B6 · B6-s04 (B6-I1) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-correlation-is-cause_en_building.mp3` | Two things that happen together must cause each other. | B6 · B6-s04 (B6-I1) mix-up |
+| ✓ recorded | `mm_txt_B6-I1-opt-barty_en_building.mp3` | Barty is the father. | B6 · B6-s04 (B6-I1) choice |
+| ✓ recorded | `mm_txt_B6-I1-fb-barty_en_building.mp3` | [gently] Barty matching says nothing about who the mother is. | B6 · B6-s04 (B6-I1) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-one-parent-proves-both_en_building.mp3` | If one parent matches, the other must too. | B6 · B6-s04 (B6-I1) mix-up |
+| ✓ recorded | `mm_txt_B6-I1-opt-camera_en_building.mp3` | Camera footage shows Fig laying these eggs, and her egg cells match them. | B6 · B6-s04 (B6-I1) choice |
+| ✓ recorded | `mm_txt_B6-I1-fb-camera_en_building.mp3` | [pleased] Direct evidence: [pause] she was seen laying them, and her egg-cell DNA matches. | B6 · B6-s04 (B6-I1) choice feedback |
+| ✓ recorded | `mm_txt_B6-I1-opt-calm_en_building.mp3` | Fig doesn't seem upset. | B6 · B6-s04 (B6-I1) choice |
+| ✓ recorded | `mm_txt_B6-I1-fb-calm_en_building.mp3` | [gently] How a newt acts isn't evidence about DNA. | B6 · B6-s04 (B6-I1) choice feedback |
+| ✓ recorded | `mm_txt_mis-b-opinion-as-evidence_en_building.mp3` | How someone acts or seems counts as evidence. | B6 · B6-s04 (B6-I1) mix-up |
+| ✓ recorded | `mm_txt_B6-I2-prompt_en_building.mp3` | [curious] Noor wonders if the DNA machine made a mistake. [pause] Which evidence answers her best? | B6 · B6-s05 (B6-I2) |
+| ✓ recorded | `mm_txt_B6-I2-opt-repeat_en_building.mp3` | Ada ran the tests again and got the same bands each time. | B6 · B6-s05 (B6-I2) choice |
+| ✓ recorded | `mm_txt_B6-I2-fb-repeat_en_building.mp3` | [pleased] Repeat runs that agree make a machine error very unlikely. | B6 · B6-s05 (B6-I2) choice feedback |
+| ✓ recorded | `mm_txt_B6-I2-opt-surprise_en_building.mp3` | Surprising results are usually mistakes. | B6 · B6-s05 (B6-I2) choice |
+| ✓ recorded | `mm_txt_B6-I2-fb-surprise_en_building.mp3` | [gently] A surprising result is a reason to repeat the test, not to throw it out. | B6 · B6-s05 (B6-I2) choice feedback |
+| ✓ recorded | `mm_txt_B6-I2-opt-barty_en_building.mp3` | Barty's result was right, so Fig's must be too. | B6 · B6-s05 (B6-I2) choice |
+| ✓ recorded | `mm_txt_B6-I2-fb-barty_en_building.mp3` | [gently] One result being right doesn't prove another one. | B6 · B6-s05 (B6-I2) choice feedback |
+| ✓ recorded | `mm_txt_B6-I2-opt-careful_en_building.mp3` | Ada is very careful. | B6 · B6-s05 (B6-I2) choice |
+| ✓ recorded | `mm_txt_B6-I2-fb-careful_en_building.mp3` | [gently] Trusting a person isn't the same as evidence; repeat runs are. | B6 · B6-s05 (B6-I2) choice feedback |
+| ✓ recorded | `mm_txt_B6-I3-prompt_en_building.mp3` | [curious] Someone suggests that one mutation in Fig's eggs changed their DNA. [pause] Which evidence answers this best? | B6 · B6-s06 (B6-I3) |
+| ✓ recorded | `mm_txt_B6-I3-opt-anything_en_building.mp3` | Mutations can change anything. | B6 · B6-s06 (B6-I3) choice |
+| ✓ recorded | `mm_txt_B6-I3-fb-anything_en_building.mp3` | [gently] One copying error changes one place in the DNA, not a whole profile. | B6 · B6-s06 (B6-I3) choice feedback |
+| ✓ recorded | `mm_txt_B6-I3-opt-regrew_en_building.mp3` | Fig's tail regrew, so her DNA must have changed. | B6 · B6-s06 (B6-I3) choice |
+| ✓ recorded | `mm_txt_B6-I3-fb-regrew_en_building.mp3` | [gently] Regrowth is mitosis, which copies DNA exactly. | B6 · B6-s06 (B6-I3) choice feedback |
+| ✓ recorded | `mm_txt_B6-I3-opt-five_en_building.mp3` | Hatchling two differs from Fig's tail in five of six markers: far too many for one copying error. | B6 · B6-s06 (B6-I3) choice |
+| ✓ recorded | `mm_txt_B6-I3-fb-five_en_building.mp3` | [pleased] Five markers differ. [pause] One mutation can't explain that; a second cell line can. | B6 · B6-s06 (B6-I3) choice feedback |
+| ✓ recorded | `mm_txt_B6-I3-opt-broken_en_building.mp3` | The test is broken. | B6 · B6-s06 (B6-I3) choice |
+| ✓ recorded | `mm_txt_B6-I3-fb-broken_en_building.mp3` | [gently] Repeat runs gave the same bands. | B6 · B6-s06 (B6-I3) choice feedback |
+| ✓ recorded | `mm_txt_B6-I4-prompt_en_building.mp3` | [curious] The hatchlings hatched in the same week the old UV lamp was repaired. [pause] Does that show the lamp changed their DNA? | B6 · B6-s07 (B6-I4) |
+| ✓ recorded | `mm_txt_B6-I4-opt-yes_en_building.mp3` | Yes: they happened at the same time, so the lamp caused it. | B6 · B6-s07 (B6-I4) choice |
+| ✓ recorded | `mm_txt_B6-I4-fb-yes_en_building.mp3` | [gently] Two things happening together doesn't show that one caused the other. | B6 · B6-s07 (B6-I4) choice feedback |
+| ✓ recorded | `mm_txt_B6-I4-opt-no_en_building.mp3` | No: two things happening at the same time doesn't show that one caused the other. | B6 · B6-s07 (B6-I4) choice |
+| ✓ recorded | `mm_txt_B6-I4-fb-no_en_building.mp3` | [pleased] You would need evidence of how the lamp could have changed them. [pause] The DNA tests already explain the result. | B6 · B6-s07 (B6-I4) choice feedback |
+| ✓ recorded | `mm_txt_B6-I4-opt-never_en_building.mp3` | No: UV light can never change DNA. | B6 · B6-s07 (B6-I4) choice |
+| ✓ recorded | `mm_txt_B6-I4-fb-never_en_building.mp3` | [gently] UV can change DNA (Tank three). [pause] The point is that timing alone isn't evidence. | B6 · B6-s07 (B6-I4) choice feedback |
 | **needed** | `mm_txt_B6-I4-opt-sat_en_building.mp3` | Yes: if the mother sat under the lamp, the young inherit it. | B6 · B6-s07 (B6-I4) choice |
-| **needed** | `mm_txt_B6-I4-fb-sat_en_building.mp3` | [gently] UV on her skin wouldn't reach the young, and timing alone shows nothing. | B6 · B6-s07 (B6-I4) choice feedback |
-| **needed** | `mm_txt_B6-C1-prompt_en_building.mp3` | [warm] Write your full argument for Tomás. [pause] Make a claim, give evidence, explain your reasoning, and answer at least one counterclaim. | B6 · B6-s08 (B6-C1) |
-| **needed** | `mm_txt_B6-end-body1_en_building.mp3` | [warm] Fig is the mother. [pause] Her egg-making cells carry a second cell line, and that is the DNA the hatchlings inherited. | B6 · B6-s09 |
-| **needed** | `mm_txt_B6-end-body2_en_building.mp3` | [warm] Good evidence answers each counterclaim directly: [pause] the camera, the repeat runs, and the number of differences. | B6 · B6-s09 |
-| **needed** | `mm_txt_B7-body1_en_building.mp3` | [warm] Fig's eggs come from the cell line of her fused twin. [pause] The hatchlings are, genetically, her twin's young: her nieces and nephews. | B7 · B7-s01 |
-| **needed** | `mm_txt_B7-cycle-body1_en_building.mp3` | [warm] Both halves are filled in now: [pause] meiosis makes eggs and sperm, fertilisation joins them, and mitosis builds the body. | B7 · B7-s02 |
-| **needed** | `mm_txt_B7-cycle-body2_en_building.mp3` | [warm] Chimeras happen in other animals too, including people. [pause] Usually nobody knows, unless a DNA test gives a surprising answer, just like Fig's. | B7 · B7-s02 |
-| **needed** | `mm_txt_B7-done-body1_en_building.mp3` | [encouraging] You solved the mystery with evidence: [pause] DNA profiles, the variation lab, and how meiosis and mitosis work. | B7 · B7-s03 |
-| **needed** | `mm_txt_B7-done-body2_en_building.mp3` | [encouraging] One last step: [pause] the checkpoint. | B7 · B7-s03 |
-| **needed** | `mm_txt_Bc-R1-prompt_en_building.mp3` | [curious] Why does a regrown tail have the same DNA as the rest of the newt? | B-check · Bc-s01 (Bc-R1) |
-| **needed** | `mm_txt_Bc-R2-prompt_en_building.mp3` | [curious] How many chromosomes does an egg get, compared with a body cell? | B-check · Bc-s01 (Bc-R2) |
-| **needed** | `mm_txt_Bc-R3-prompt_en_building.mp3` | [curious] Name three sources of new variation that can be passed on. | B-check · Bc-s01 (Bc-R3) |
-| **needed** | `mm_txt_Bcheck-intro-body1_en_building.mp3` | [encouraging] Five questions about new situations. [pause] Work on your own: hints, worked steps and sentence starters are off. | B-check · Bc-s02 |
-| **needed** | `mm_txt_Bcheck-intro-body2_en_building.mp3` | [encouraging] Your first answer counts. [pause] The last question asks you to make a claim; your teacher will read it. | B-check · Bc-s02 |
-| **needed** | `mm_txt_Bc-C1-prompt_en_building.mp3` | [warm] A frog's sperm-making cell has three pairs of chromosomes. [pause] Make one sperm. | B-check · Bc-s03 (Bc-C1) |
-| **needed** | `mm_txt_Bc-C1-fb-correct_en_building.mp3` | [pleased] One chromosome from each of the three pairs: [pause] half of the frog's six. | B-check · Bc-s03 (Bc-C1) feedback |
-| **needed** | `mm_txt_Bc-C2-prompt_en_building.mp3` | [curious] Two sisters (not twins) have the same parents, but their DNA is different. [pause] Why? | B-check · Bc-s04 (Bc-C2) |
-| **needed** | `mm_txt_Bc-C2-opt-shuffle_en_building.mp3` | Each came from a different egg and sperm, each with its own shuffle. | B-check · Bc-s04 (Bc-C2) choice |
-| **needed** | `mm_txt_Bc-C2-fb-shuffle_en_building.mp3` | [pleased] Meiosis makes every egg and sperm different. | B-check · Bc-s04 (Bc-C2) choice feedback |
-| **needed** | `mm_txt_Bc-C2-opt-older_en_building.mp3` | The older sister's DNA changed as she grew up. | B-check · Bc-s04 (Bc-C2) choice |
-| **needed** | `mm_txt_Bc-C2-fb-older_en_building.mp3` | [gently] Growing up uses mitosis, which copies DNA exactly. | B-check · Bc-s04 (Bc-C2) choice feedback |
-| **needed** | `mm_txt_Bc-C2-opt-same_en_building.mp3` | Their DNA is really the same; tests can't tell them apart. | B-check · Bc-s04 (Bc-C2) choice |
-| **needed** | `mm_txt_Bc-C2-fb-same_en_building.mp3` | [gently] Siblings get different mixes; tests can tell them apart. | B-check · Bc-s04 (Bc-C2) choice feedback |
-| **needed** | `mm_txt_Bc-C2-opt-blend_en_building.mp3` | Each got a different blend of their parents, like paint. | B-check · Bc-s04 (Bc-C2) choice |
-| **needed** | `mm_txt_Bc-C2-fb-blend_en_building.mp3` | [gently] Children get whole chromosomes, one from each pair, not a blend. | B-check · Bc-s04 (Bc-C2) choice feedback |
-| **needed** | `mm_txt_Bc-C3-prompt_en_building.mp3` | [curious] Which of these changes could a lizard pass on to its young? | B-check · Bc-s05 (Bc-C3) |
-| **needed** | `mm_txt_Bc-C3-item-tail_en_building.mp3` | A tail broken off by a cat. | B-check · Bc-s05 (Bc-C3) card |
-| **needed** | `mm_txt_Bc-C3-item-egg_en_building.mp3` | A copying error in a cell that makes eggs. | B-check · Bc-s05 (Bc-C3) card |
-| **needed** | `mm_txt_Bc-C3-item-sun_en_building.mp3` | A sunburned patch of skin. | B-check · Bc-s05 (Bc-C3) card |
-| **needed** | `mm_txt_Bc-C3-item-mix_en_building.mp3` | A new mix of chromosomes made in meiosis. | B-check · Bc-s05 (Bc-C3) card |
-| **needed** | `mm_txt_Bc-C3-fb-correct_en_building.mp3` | [pleased] All sorted: [pause] only changes in egg- or sperm-making cells, and new mixes, reach the young. | B-check · Bc-s05 (Bc-C3) feedback |
-| **needed** | `mm_txt_Bc-C4-prompt_en_building.mp3` | [curious] A chemical in a pond damages the DNA in a newt's sperm-making cells. [pause] Could the change appear in its young? | B-check · Bc-s06 (Bc-C4) |
-| **needed** | `mm_txt_Bc-C4-opt-yes_en_building.mp3` | Yes: sperm-making cells make the sperm that become the young. | B-check · Bc-s06 (Bc-C4) choice |
-| **needed** | `mm_txt_Bc-C4-fb-yes_en_building.mp3` | [pleased] A change in sperm-making cells can be carried into a sperm and then the young. | B-check · Bc-s06 (Bc-C4) choice feedback |
-| **needed** | `mm_txt_Bc-C4-opt-never_en_building.mp3` | No: changes caused by the environment are never inherited. | B-check · Bc-s06 (Bc-C4) choice |
-| **needed** | `mm_txt_Bc-C4-fb-never_en_building.mp3` | [gently] The cause doesn't matter; where the change happens does. | B-check · Bc-s06 (Bc-C4) choice feedback |
-| **needed** | `mm_txt_Bc-C4-opt-long_en_building.mp3` | Only if the newt lives in the pond for a long time. | B-check · Bc-s06 (Bc-C4) choice |
-| **needed** | `mm_txt_Bc-C4-fb-long_en_building.mp3` | [gently] Time in the pond doesn't decide it; whether the sperm carry the change does. | B-check · Bc-s06 (Bc-C4) choice feedback |
-| **needed** | `mm_txt_Bc-C4-opt-skin_en_building.mp3` | Yes, and so will every change in its skin. | B-check · Bc-s06 (Bc-C4) choice |
-| **needed** | `mm_txt_Bc-C4-fb-skin_en_building.mp3` | [gently] Skin changes stay in the newt. | B-check · Bc-s06 (Bc-C4) choice feedback |
-| **needed** | `mm_txt_Bc-C5-prompt_en_building.mp3` | [warm] Two brown rabbits have eight young. One is white, and no rabbit in the family has ever been white. [pause] Make a claim about where this new variation came from, and support it with evidence and reasoning. | B-check · Bc-s07 (Bc-C5) |
-| **needed** | `mm_txt_Bcheck-end-body1_en_building.mp3` | [warm] You explained where new, inheritable variation comes from: [pause] new mixes in meiosis, copying errors, and changes caused by the environment in egg- or sperm-making cells. | B-check · Bc-s08 |
-| **needed** | `mm_txt_Bcheck-end-body2_en_building.mp3` | [warm] And you know why a change has to be in those cells to be passed on. | B-check · Bc-s08 |
+| ✓ recorded | `mm_txt_B6-I4-fb-sat_en_building.mp3` | [gently] UV on her skin wouldn't reach the young, and timing alone shows nothing. | B6 · B6-s07 (B6-I4) choice feedback |
+| ✓ recorded | `mm_txt_B6-C1-prompt_en_building.mp3` | [warm] Write your full argument for Tomás. [pause] Make a claim, give evidence, explain your reasoning, and answer at least one counterclaim. | B6 · B6-s08 (B6-C1) |
+| ✓ recorded | `mm_txt_B6-end-body1_en_building.mp3` | [warm] Fig is the mother. [pause] Her egg-making cells carry a second cell line, and that is the DNA the hatchlings inherited. | B6 · B6-s09 |
+| ✓ recorded | `mm_txt_B6-end-body2_en_building.mp3` | [warm] Good evidence answers each counterclaim directly: [pause] the camera, the repeat runs, and the number of differences. | B6 · B6-s09 |
+| ✓ recorded | `mm_txt_B7-body1_en_building.mp3` | [warm] Fig's eggs come from the cell line of her fused twin. [pause] The hatchlings are, genetically, her twin's young: her nieces and nephews. | B7 · B7-s01 |
+| ✓ recorded | `mm_txt_B7-cycle-body1_en_building.mp3` | [warm] Both halves are filled in now: [pause] meiosis makes eggs and sperm, fertilisation joins them, and mitosis builds the body. | B7 · B7-s02 |
+| ✓ recorded | `mm_txt_B7-cycle-body2_en_building.mp3` | [warm] Chimeras happen in other animals too, including people. [pause] Usually nobody knows, unless a DNA test gives a surprising answer, just like Fig's. | B7 · B7-s02 |
+| ✓ recorded | `mm_txt_B7-done-body1_en_building.mp3` | [encouraging] You solved the mystery with evidence: [pause] DNA profiles, the variation lab, and how meiosis and mitosis work. | B7 · B7-s03 |
+| ✓ recorded | `mm_txt_B7-done-body2_en_building.mp3` | [encouraging] One last step: [pause] the checkpoint. | B7 · B7-s03 |
+| ✓ recorded | `mm_txt_Bc-R1-prompt_en_building.mp3` | [curious] Why does a regrown tail have the same DNA as the rest of the newt? | B-check · Bc-s01 (Bc-R1) |
+| ✓ recorded | `mm_txt_Bc-R2-prompt_en_building.mp3` | [curious] How many chromosomes does an egg get, compared with a body cell? | B-check · Bc-s01 (Bc-R2) |
+| ✓ recorded | `mm_txt_Bc-R3-prompt_en_building.mp3` | [curious] Name three sources of new variation that can be passed on. | B-check · Bc-s01 (Bc-R3) |
+| ✓ recorded | `mm_txt_Bcheck-intro-body1_en_building.mp3` | [encouraging] Five questions about new situations. [pause] Work on your own: hints, worked steps and sentence starters are off. | B-check · Bc-s02 |
+| ✓ recorded | `mm_txt_Bcheck-intro-body2_en_building.mp3` | [encouraging] Your first answer counts. [pause] The last question asks you to make a claim; your teacher will read it. | B-check · Bc-s02 |
+| ✓ recorded | `mm_txt_Bc-C1-prompt_en_building.mp3` | [warm] A frog's sperm-making cell has three pairs of chromosomes. [pause] Make one sperm. | B-check · Bc-s03 (Bc-C1) |
+| ✓ recorded | `mm_txt_Bc-C1-fb-correct_en_building.mp3` | [pleased] One chromosome from each of the three pairs: [pause] half of the frog's six. | B-check · Bc-s03 (Bc-C1) feedback |
+| ✓ recorded | `mm_txt_Bc-C2-prompt_en_building.mp3` | [curious] Two sisters (not twins) have the same parents, but their DNA is different. [pause] Why? | B-check · Bc-s04 (Bc-C2) |
+| ✓ recorded | `mm_txt_Bc-C2-opt-shuffle_en_building.mp3` | Each came from a different egg and sperm, each with its own shuffle. | B-check · Bc-s04 (Bc-C2) choice |
+| ✓ recorded | `mm_txt_Bc-C2-fb-shuffle_en_building.mp3` | [pleased] Meiosis makes every egg and sperm different. | B-check · Bc-s04 (Bc-C2) choice feedback |
+| ✓ recorded | `mm_txt_Bc-C2-opt-older_en_building.mp3` | The older sister's DNA changed as she grew up. | B-check · Bc-s04 (Bc-C2) choice |
+| ✓ recorded | `mm_txt_Bc-C2-fb-older_en_building.mp3` | [gently] Growing up uses mitosis, which copies DNA exactly. | B-check · Bc-s04 (Bc-C2) choice feedback |
+| ✓ recorded | `mm_txt_Bc-C2-opt-same_en_building.mp3` | Their DNA is really the same; tests can't tell them apart. | B-check · Bc-s04 (Bc-C2) choice |
+| ✓ recorded | `mm_txt_Bc-C2-fb-same_en_building.mp3` | [gently] Siblings get different mixes; tests can tell them apart. | B-check · Bc-s04 (Bc-C2) choice feedback |
+| ✓ recorded | `mm_txt_Bc-C2-opt-blend_en_building.mp3` | Each got a different blend of their parents, like paint. | B-check · Bc-s04 (Bc-C2) choice |
+| ✓ recorded | `mm_txt_Bc-C2-fb-blend_en_building.mp3` | [gently] Children get whole chromosomes, one from each pair, not a blend. | B-check · Bc-s04 (Bc-C2) choice feedback |
+| ✓ recorded | `mm_txt_Bc-C3-prompt_en_building.mp3` | [curious] Which of these changes could a lizard pass on to its young? | B-check · Bc-s05 (Bc-C3) |
+| ✓ recorded | `mm_txt_Bc-C3-item-tail_en_building.mp3` | A tail broken off by a cat. | B-check · Bc-s05 (Bc-C3) card |
+| ✓ recorded | `mm_txt_Bc-C3-item-egg_en_building.mp3` | A copying error in a cell that makes eggs. | B-check · Bc-s05 (Bc-C3) card |
+| ✓ recorded | `mm_txt_Bc-C3-item-sun_en_building.mp3` | A sunburned patch of skin. | B-check · Bc-s05 (Bc-C3) card |
+| ✓ recorded | `mm_txt_Bc-C3-item-mix_en_building.mp3` | A new mix of chromosomes made in meiosis. | B-check · Bc-s05 (Bc-C3) card |
+| ✓ recorded | `mm_txt_Bc-C3-fb-correct_en_building.mp3` | [pleased] All sorted: [pause] only changes in egg- or sperm-making cells, and new mixes, reach the young. | B-check · Bc-s05 (Bc-C3) feedback |
+| ✓ recorded | `mm_txt_Bc-C4-prompt_en_building.mp3` | [curious] A chemical in a pond damages the DNA in a newt's sperm-making cells. [pause] Could the change appear in its young? | B-check · Bc-s06 (Bc-C4) |
+| ✓ recorded | `mm_txt_Bc-C4-opt-yes_en_building.mp3` | Yes: sperm-making cells make the sperm that become the young. | B-check · Bc-s06 (Bc-C4) choice |
+| ✓ recorded | `mm_txt_Bc-C4-fb-yes_en_building.mp3` | [pleased] A change in sperm-making cells can be carried into a sperm and then the young. | B-check · Bc-s06 (Bc-C4) choice feedback |
+| ✓ recorded | `mm_txt_Bc-C4-opt-never_en_building.mp3` | No: changes caused by the environment are never inherited. | B-check · Bc-s06 (Bc-C4) choice |
+| ✓ recorded | `mm_txt_Bc-C4-fb-never_en_building.mp3` | [gently] The cause doesn't matter; where the change happens does. | B-check · Bc-s06 (Bc-C4) choice feedback |
+| ✓ recorded | `mm_txt_Bc-C4-opt-long_en_building.mp3` | Only if the newt lives in the pond for a long time. | B-check · Bc-s06 (Bc-C4) choice |
+| ✓ recorded | `mm_txt_Bc-C4-fb-long_en_building.mp3` | [gently] Time in the pond doesn't decide it; whether the sperm carry the change does. | B-check · Bc-s06 (Bc-C4) choice feedback |
+| ✓ recorded | `mm_txt_Bc-C4-opt-skin_en_building.mp3` | Yes, and so will every change in its skin. | B-check · Bc-s06 (Bc-C4) choice |
+| ✓ recorded | `mm_txt_Bc-C4-fb-skin_en_building.mp3` | [gently] Skin changes stay in the newt. | B-check · Bc-s06 (Bc-C4) choice feedback |
+| ✓ recorded | `mm_txt_Bc-C5-prompt_en_building.mp3` | [warm] Two brown rabbits have eight young. One is white, and no rabbit in the family has ever been white. [pause] Make a claim about where this new variation came from, and support it with evidence and reasoning. | B-check · Bc-s07 (Bc-C5) |
+| ✓ recorded | `mm_txt_Bcheck-end-body1_en_building.mp3` | [warm] You explained where new, inheritable variation comes from: [pause] new mixes in meiosis, copying errors, and changes caused by the environment in egg- or sperm-making cells. | B-check · Bc-s08 |
+| ✓ recorded | `mm_txt_Bcheck-end-body2_en_building.mp3` | [warm] And you know why a change has to be in those cells to be passed on. | B-check · Bc-s08 |
 
 ## Panel text: Beginning
 

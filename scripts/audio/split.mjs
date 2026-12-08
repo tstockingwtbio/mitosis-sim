@@ -49,6 +49,8 @@ export function tokens(text) {
     .replace(/(\d+)\.(\d+)/g, (_, a, b) => `${words(Number(a))} point ${b.split('').map((d) => ONES[Number(d)]).join(' ')}`)
     .replace(/\d+/g, (n) => ` ${words(Number(n))} `)
     .replace(/%/g, ' percent ')
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
     .replace(/[’']/g, '')
     .replace(/[^a-z]+/g, ' ')
     .trim()
@@ -155,13 +157,20 @@ export function placeLines(lines, heardWords, silences = []) {
       time.push(w);
     }
   const match = align(script, heard);
+  const used = new Set(match.filter((x) => x >= 0));
   const placed = lines.map((l, li) => {
     const idx = script.map((_, k) => k).filter((k) => owner[k] === li);
     const hit = idx.map((k) => match[k]).filter((x) => x >= 0);
     const ratio = idx.length ? hit.length / idx.length : 0;
     if (!hit.length) return { ...l, ok: false, ratio, why: 'not found in the take' };
-    const first = Math.min(...hit);
-    const last = Math.max(...hit);
+    let first = Math.min(...hit);
+    let last = Math.max(...hit);
+    // First or last words not matched (misheard, or skipped by Whisper): take in
+    // the unmatched heard words right next to the line, up to that many.
+    const lead = idx.findIndex((k) => match[k] >= 0);
+    const trail = idx.length - 1 - idx.findLastIndex((k) => match[k] >= 0);
+    for (let n = 0; n < lead && first > 0 && !used.has(first - 1); n++) first--;
+    for (let n = 0; n < trail && last < heard.length - 1 && !used.has(last + 1); n++) last++;
     return {
       ...l,
       ratio,
@@ -169,8 +178,24 @@ export function placeLines(lines, heardWords, silences = []) {
       end: time[last].end,
       heard: heardWords.length ? heard.slice(first, last + 1).join(' ') : '',
       ok: ratio >= MIN_MATCH,
+      // The line's first or last word wasn't heard: listen again more closely.
+      edgeMiss: lead > 0 || trail > 0,
       why: ratio >= MIN_MATCH ? '' : `only ${Math.round(ratio * 100)}% of the words heard`,
     };
+  });
+  // A short line Whisper didn't hear at all ("One.") between two lines it did:
+  // if exactly one burst of speech sits between them, that is the line.
+  const speech = [];
+  const sorted = [...silences].sort((a, b) => a.start - b.start);
+  for (let k = 0; k + 1 < sorted.length; k++) speech.push({ start: sorted[k].end, end: sorted[k + 1].start });
+  placed.forEach((p, k) => {
+    if (p.start !== undefined || tokens(p.text).length > 4) return;
+    const prev = placed[k - 1];
+    const next = placed[k + 1];
+    if (prev?.end === undefined || next?.start === undefined) return;
+    const bursts = speech.filter((s) => s.start > prev.end + 0.1 && s.end < next.start - 0.1 && s.end - s.start > 0.15);
+    if (bursts.length !== 1) return;
+    Object.assign(p, { start: bursts[0].start, end: bursts[0].end, ok: true, guessed: true, ratio: 0, why: '' });
   });
   // Lines must come in order and must not overlap.
   for (let k = 1; k < placed.length; k++) {
@@ -201,8 +226,9 @@ export function placeLines(lines, heardWords, silences = []) {
     p.cutStart = Math.max(0, before ?? (prev ? (prev.end + p.start) / 2 : p.start - 0.15));
     p.cutEnd = after ?? (next ? (p.end + next.start) / 2 : p.end + 0.4);
     // Keep a lead-in and tail of silence, at most this long.
-    p.cutStart = Math.max(p.cutStart, p.start - 0.4);
-    p.cutEnd = Math.min(p.cutEnd, p.end + 0.6);
+    // (Whisper can give a number like "4096" one short word time, so allow a long tail.)
+    p.cutStart = Math.max(p.cutStart, p.start - 0.6);
+    p.cutEnd = Math.min(p.cutEnd, p.end + 1.2);
     // A clip shorter than its own words means the cuts went wrong: fall back to Whisper's times.
     if (p.cutEnd - p.cutStart < Math.max(0.25, (p.end - p.start) * 0.8)) {
       p.cutStart = Math.min(p.cutStart, Math.max(0, p.start - 0.15));
@@ -270,12 +296,13 @@ function cut(take, p) {
 function retryGaps(take, placed, silences) {
   let k = 0;
   while (k < placed.length) {
-    if (placed[k].ok) {
+    const needs = (p) => !p.ok || p.edgeMiss;
+    if (!needs(placed[k])) {
       k++;
       continue;
     }
     let end = k;
-    while (end < placed.length && !placed[end].ok) end++;
+    while (end < placed.length && needs(placed[end])) end++;
     const before = placed[k - 1];
     const after = placed[end];
     if (before?.ok && after?.ok && after.cutStart - before.cutEnd < 90) {
@@ -287,13 +314,99 @@ function retryGaps(take, placed, silences) {
       fs.rmSync(seg, { force: true });
       const again = placeLines(placed.slice(k, end), words, silences);
       again.forEach((p, i) => {
-        if (!p.ok) return;
+        const was = placed[k + i];
+        // Keep the new placement only if it is better.
+        if (!p.ok || (was.ok && p.edgeMiss && p.ratio <= was.ratio)) return;
         p.cutStart = Math.max(p.cutStart, from);
         p.cutEnd = Math.min(p.cutEnd, to);
         placed[k + i] = p;
       });
     }
     k = end;
+  }
+}
+
+// ---------- Self-check: listen to every cut clip ----------
+// Words Whisper is known to mishear in this script (so a right clip isn't flagged).
+const ALIAS = { interface: 'interphase', interfaith: 'interphase', myosis: 'meiosis', bardi: 'barty', bardis: 'bartys', fakes: 'figs', fix: 'figs', jean: 'gene', jeans: 'genes', telephase: 'telophase', iv: 'four', having: 'halving', nute: 'newt', nude: 'newt' };
+const norm = (w) => ALIAS[w] ?? w;
+const near = (a, b) => {
+  if (!a || !b) return false;
+  a = norm(a);
+  b = norm(b);
+  if (a === b || a.startsWith(b) || b.startsWith(a)) return true;
+  const d = lev(a, b);
+  return (Math.min(a.length, b.length) >= 3 && d <= 1) || (Math.min(a.length, b.length) >= 6 && d <= 2);
+};
+/** Does the clip start with the line's first word and end with its last? (Catches a neighbour's words bleeding in, or a clipped start or end.) */
+export function edgesMatch(text, heardText) {
+  const e = tokens(text);
+  const h = tokens(heardText);
+  if (e.length <= 2) return true; // Whisper often hears nothing in a one-word clip.
+  return near(e[0], h[0]) && near(e.at(-1), h.at(-1));
+}
+
+function listenToClips(paths) {
+  const cachePath = path.join(dir, 'takes', 'verify-cache.json');
+  const cache = fs.existsSync(cachePath) ? JSON.parse(fs.readFileSync(cachePath, 'utf8')) : {};
+  const key = (p) => `${p}|${fs.statSync(p).size}`;
+  const todo = paths.filter((p) => !(key(p) in cache));
+  if (todo.length) {
+    console.log(`  checking ${todo.length} clips...`);
+    const list = path.join(dir, 'takes', '.verify-list.txt');
+    const out = path.join(dir, 'takes', '.verify-out.json');
+    fs.writeFileSync(list, todo.join('\n'));
+    const py = process.env.PYTHON ?? (process.platform === 'win32' ? 'py' : 'python3');
+    const r = spawnSync(py, [...(py === 'py' ? ['-3'] : []), path.join('scripts', 'audio', 'verify.py'), list, out, model], { stdio: ['ignore', 'ignore', 'inherit'], env: { ...process.env, PYTHONIOENCODING: 'utf-8' } });
+    if (r.status !== 0) throw new Error('Whisper failed while checking clips');
+    const heard = JSON.parse(fs.readFileSync(out, 'utf8'));
+    for (const p of todo) cache[key(p)] = heard[p] ?? '';
+    fs.writeFileSync(cachePath, JSON.stringify(cache));
+    fs.rmSync(list, { force: true });
+    fs.rmSync(out, { force: true });
+  }
+  return (p) => cache[key(p)];
+}
+
+/**
+ * Listen to every clip. If one starts or ends on the wrong word, listen closely
+ * to that line and its neighbours alone, and cut again. If it is still wrong,
+ * the clip is removed and the line goes back into the script still to record.
+ */
+function selfCheck(take, placed, silences) {
+  const clip = (p) => path.join(outDir, p.file);
+  const check = () => {
+    const heard = listenToClips(placed.filter((p) => p.ok).map(clip));
+    return placed.map((p, k) => (p.ok && !edgesMatch(p.text, heard(clip(p))) ? k : -1)).filter((k) => k >= 0);
+  };
+  const bad = check();
+  if (!bad.length) return;
+  for (const k of bad) {
+    const p = placed[k];
+    const prev = placed[k - 1]?.ok ? placed[k - 1] : null;
+    const next = placed[k + 1]?.ok ? placed[k + 1] : null;
+    const from = Math.max(0, prev ? prev.cutStart : p.cutStart - 1.5);
+    const to = next ? next.cutEnd : p.cutEnd + 1.5;
+    const seg = path.join(path.dirname(take), `.near-${from.toFixed(2)}-${to.toFixed(2)}.wav`);
+    spawnSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-ss', from.toFixed(3), '-t', (to - from).toFixed(3), '-i', take, seg]);
+    const words = transcribe(seg).map((w) => ({ ...w, start: w.start + from, end: w.end + from }));
+    fs.rmSync(seg, { force: true });
+    const group = [prev, p, next].filter(Boolean);
+    const again = placeLines(group, words, silences.filter((s) => s.end > from && s.start < to));
+    const mid = again[group.indexOf(p)];
+    if (!mid.ok) continue;
+    p.cutStart = Math.max(from, mid.cutStart);
+    p.cutEnd = Math.min(to, mid.cutEnd);
+    // Neighbours give way so no two clips share audio.
+    if (prev && prev.cutEnd > p.cutStart) (prev.cutEnd = p.cutStart), cut(take, prev);
+    if (next && next.cutStart < p.cutEnd) (next.cutStart = p.cutEnd), cut(take, next);
+    cut(take, p);
+  }
+  for (const k of check()) {
+    const p = placed[k];
+    p.ok = false;
+    p.why = "the clip starts or ends on the wrong word (a neighbour's words, or a clipped word)";
+    fs.rmSync(clip(p), { force: true });
   }
 }
 
@@ -335,8 +448,9 @@ function main() {
       // Lines up to the last one found are this take's; the next take starts right after
       // (including a line this take cut off partway through).
       const mine = placed.slice(0, lastOk + 1);
+      for (const p of mine) if (p.ok && !dry) cut(take, p);
+      if (!dry) selfCheck(take, mine, silences);
       for (const p of mine) {
-        if (p.ok && !dry) cut(take, p);
         if (p.ok) written++;
         else flagged++;
       }
@@ -386,7 +500,7 @@ function main() {
     }
     for (const p of r.placed)
       rows.push(
-        `| ${r.batch} | \`${p.file}\` | ${p.ok ? 'ok' : p.notRecorded ? 'not recorded yet' : `**check:** ${p.why}`} | ${Math.round(p.ratio * 100)}% | ${p.start !== undefined ? `${p.cutStart.toFixed(2)}–${p.cutEnd.toFixed(2)} s` : ''} |`,
+        `| ${r.batch} | \`${p.file}\` | ${p.ok ? (p.guessed ? 'ok (found by the pauses around it: listen once)' : 'ok') : p.notRecorded ? 'not recorded yet' : `**check:** ${p.why}`} | ${Math.round(p.ratio * 100)}% | ${p.start !== undefined ? `${p.cutStart.toFixed(2)}–${p.cutEnd.toFixed(2)} s` : ''} |`,
       );
   }
   const flaggedList = report.flatMap((r) => (r.placed ?? []).filter((p) => !p.ok));
@@ -405,6 +519,12 @@ function main() {
     '',
     ...flaggedList.map((p) => `- \`${p.file}\`: ${p.why}\n  - Script: ${p.text}\n  - Heard: ${p.heard || '(nothing)'}`),
     '',
+    ...(() => {
+      const guessed = report.flatMap((r) => (r.placed ?? []).filter((p) => p.guessed));
+      return guessed.length
+        ? ['## Listen to these once', 'Whisper didn\'t hear these short lines; they were cut from the only burst of speech where they belong.', '', ...guessed.map((p) => `- \`${p.file}\`: "${p.text}"`), '']
+        : [];
+    })(),
     '## Every line',
     '',
     '| Batch | File | Result | Words heard | Cut |',
