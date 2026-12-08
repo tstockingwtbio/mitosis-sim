@@ -1,8 +1,8 @@
 # Recording report (building)
 
-Made by `npm run audio:split`. 130 lines would be saved to public\audio\txt; 0 need checking; 602 are not in the take yet.
+Made by `npm run audio:split`. 224 lines were saved to public\audio\txt; 0 need checking; 508 are not in the take yet.
 
-**Next:** record `part-02.txt`, `part-03.txt`, `part-04.txt`, `part-05.txt`, `part-06.txt`, `part-07.txt` and save each download as `takes/<same name>.mp3`. Lines a take misses or cuts off go into a new next-part.txt once those are done.
+**Next:** record `part-03.txt`, `part-04.txt`, `part-05.txt`, `part-06.txt`, `part-07.txt` and save each download as `takes/<same name>.mp3`. Lines a take misses or cuts off go into a new next-part.txt once those are done.
 
 
 
@@ -142,3 +142,97 @@ Made by `npm run audio:split`. 130 lines would be saved to public\audio\txt; 0 n
 | part-01 | `mm_txt_A2-G1-step3_en_building.mp3` | ok | 100% | 632.56–638.30 s |
 | part-01 | `mm_txt_A2-hint1_en_building.mp3` | ok | 100% | 638.30–644.06 s |
 | part-01 | `mm_txt_A2-hint2_en_building.mp3` | ok | 100% | 644.06–650.09 s |
+| part-02 | `mm_txt_A2-G1-fb-correct_en_building.mp3` | ok | 100% | 0.00–5.69 s |
+| part-02 | `mm_txt_A2-I1-prompt_en_building.mp3` | ok | 100% | 5.69–12.33 s |
+| part-02 | `mm_txt_A2-I1-fb-correct_en_building.mp3` | ok | 100% | 12.33–17.53 s |
+| part-02 | `mm_txt_A2-GF-prompt_en_building.mp3` | ok | 100% | 17.53–24.92 s |
+| part-02 | `mm_txt_A2-GF-hint_en_building.mp3` | ok | 100% | 24.92–28.94 s |
+| part-02 | `mm_txt_A2-GF-opt23_en_building.mp3` | ok | 100% | 28.94–30.99 s |
+| part-02 | `mm_txt_A2-GF-fb23_en_building.mp3` | ok | 100% | 30.99–37.69 s |
+| part-02 | `mm_txt_mis-mitosisHalves_en_building.mp3` | ok | 100% | 37.69–40.30 s |
+| part-02 | `mm_txt_A2-GF-opt92_en_building.mp3` | ok | 100% | 40.35–42.44 s |
+| part-02 | `mm_txt_A2-GF-fb92_en_building.mp3` | ok | 100% | 42.44–46.67 s |
+| part-02 | `mm_txt_A2-GF-opt46_en_building.mp3` | ok | 100% | 46.67–50.08 s |
+| part-02 | `mm_txt_A2-GF-fb46_en_building.mp3` | ok | 100% | 50.08–56.01 s |
+| part-02 | `mm_txt_A2-GF-opt46diff_en_building.mp3` | ok | 100% | 56.01–59.28 s |
+| part-02 | `mm_txt_A2-GF-fb46diff_en_building.mp3` | ok | 100% | 59.30–64.39 s |
+| part-02 | `mm_txt_mis-daughtersDiffer_en_building.mp3` | ok | 100% | 64.39–66.82 s |
+| part-02 | `mm_txt_A2-I2-prompt_en_building.mp3` | ok | 100% | 66.86–75.49 s |
+| part-02 | `mm_txt_A2-I2-hint_en_building.mp3` | ok | 100% | 75.49–81.74 s |
+| part-02 | `mm_txt_A2-I2-optNoCopy_en_building.mp3` | ok | 100% | 81.74–84.16 s |
+| part-02 | `mm_txt_A2-I2-fbNoCopy_en_building.mp3` | ok | 100% | 84.37–88.92 s |
+| part-02 | `mm_txt_A2-I2-optBoth_en_building.mp3` | ok | 100% | 88.92–92.15 s |
+| part-02 | `mm_txt_A2-I2-fbBoth_en_building.mp3` | ok | 100% | 92.15–98.26 s |
+| part-02 | `mm_txt_A2-I2-optExtraCopy_en_building.mp3` | ok | 100% | 98.26–100.98 s |
+| part-02 | `mm_txt_A2-I2-fbExtraCopy_en_building.mp3` | ok | 100% | 101.04–106.92 s |
+| part-02 | `mm_txt_A2-I2-optNormal_en_building.mp3` | ok | 100% | 106.92–109.92 s |
+| part-02 | `mm_txt_A2-I2-fbNormal_en_building.mp3` | ok | 100% | 109.92–115.91 s |
+| part-02 | `mm_txt_A2-check-body_en_building.mp3` | ok | 100% | 115.91–122.66 s |
+| part-02 | `mm_txt_A2-C1-prompt_en_building.mp3` | ok | 100% | 122.66–127.23 s |
+| part-02 | `mm_txt_A2-C1-fb-correct_en_building.mp3` | ok | 100% | 127.23–129.69 s |
+| part-02 | `mm_txt_A2-C2-prompt_en_building.mp3` | ok | 100% | 129.69–135.58 s |
+| part-02 | `mm_txt_A2-C2-optHalf_en_building.mp3` | ok | 100% | 135.58–138.70 s |
+| part-02 | `mm_txt_A2-C2-fbHalf_en_building.mp3` | ok | 100% | 138.71–142.70 s |
+| part-02 | `mm_txt_A2-C2-optDiffer_en_building.mp3` | ok | 100% | 142.70–145.14 s |
+| part-02 | `mm_txt_A2-C2-fbDiffer_en_building.mp3` | ok | 100% | 145.21–150.60 s |
+| part-02 | `mm_txt_A2-C2-optDouble_en_building.mp3` | ok | 100% | 150.60–153.50 s |
+| part-02 | `mm_txt_A2-C2-fbDouble_en_building.mp3` | ok | 100% | 153.72–158.79 s |
+| part-02 | `mm_txt_A2-C2-optSame_en_building.mp3` | ok | 100% | 158.79–162.23 s |
+| part-02 | `mm_txt_A2-C2-fbSame_en_building.mp3` | ok | 100% | 162.23–167.61 s |
+| part-02 | `mm_txt_A2-C3-prompt_en_building.mp3` | ok | 100% | 167.61–176.09 s |
+| part-02 | `mm_txt_A2-C3-opt6and6_en_building.mp3` | ok | 100% | 176.09–179.52 s |
+| part-02 | `mm_txt_A2-C3-fb6and6_en_building.mp3` | ok | 100% | 179.63–186.54 s |
+| part-02 | `mm_txt_A2-C3-opt3and6_en_building.mp3` | ok | 100% | 186.66–190.08 s |
+| part-02 | `mm_txt_A2-C3-fb3and6_en_building.mp3` | ok | 100% | 190.10–196.26 s |
+| part-02 | `mm_txt_A2-C3-opt6and12_en_building.mp3` | ok | 100% | 196.26–199.70 s |
+| part-02 | `mm_txt_A2-C3-fb6and12_en_building.mp3` | ok | 100% | 199.74–205.22 s |
+| part-02 | `mm_txt_mis-daughtersKeepX_en_building.mp3` | ok | 100% | 205.22–208.38 s |
+| part-02 | `mm_txt_A2-C3-opt12and12_en_building.mp3` | ok | 100% | 208.54–211.90 s |
+| part-02 | `mm_txt_A2-C3-fb12and12_en_building.mp3` | ok | 100% | 211.95–217.85 s |
+| part-02 | `mm_txt_A2-end-body1_en_building.mp3` | ok | 100% | 217.85–224.36 s |
+| part-02 | `mm_txt_A2-end-body2_en_building.mp3` | ok | 100% | 224.36–231.84 s |
+| part-02 | `mm_txt_A2b-R1-prompt_en_building.mp3` | ok | 100% | 231.84–235.30 s |
+| part-02 | `mm_txt_A2b-R2-prompt_en_building.mp3` | ok | 100% | 235.30–239.81 s |
+| part-02 | `mm_txt_A2b-R3-prompt_en_building.mp3` | ok | 100% | 239.81–241.18 s |
+| part-02 | `mm_txt_A2b-R4-prompt_en_building.mp3` | ok | 100% | 241.18–243.59 s |
+| part-02 | `mm_txt_A2b-cycle-body1_en_building.mp3` | ok | 100% | 243.59–252.04 s |
+| part-02 | `mm_txt_A2b-cycle-body2_en_building.mp3` | ok | 100% | 252.04–261.99 s |
+| part-02 | `mm_txt_A2b-slide-body_en_building.mp3` | ok | 100% | 261.99–270.78 s |
+| part-02 | `mm_txt_A2b-W1-prompt_en_building.mp3` | ok | 100% | 270.78–275.37 s |
+| part-02 | `mm_txt_A2b-W1-step1_en_building.mp3` | ok | 93% | 275.37–282.01 s |
+| part-02 | `mm_txt_A2b-W1-step2_en_building.mp3` | ok | 100% | 282.01–287.20 s |
+| part-02 | `mm_txt_A2b-W1-step3_en_building.mp3` | ok | 100% | 287.20–292.47 s |
+| part-02 | `mm_txt_A2b-G1-prompt_en_building.mp3` | ok | 100% | 292.47–298.48 s |
+| part-02 | `mm_txt_A2b-hint-sort1_en_building.mp3` | ok | 95% | 298.48–307.34 s |
+| part-02 | `mm_txt_A2b-hint-sort2_en_building.mp3` | ok | 100% | 307.34–317.50 s |
+| part-02 | `mm_txt_A2b-I1-prompt_en_building.mp3` | ok | 100% | 317.50–322.90 s |
+| part-02 | `mm_txt_A2b-T1-step1_en_building.mp3` | ok | 100% | 322.90–331.37 s |
+| part-02 | `mm_txt_A2b-T1-step2_en_building.mp3` | ok | 93% | 331.37–340.45 s |
+| part-02 | `mm_txt_A2b-T1-step3_en_building.mp3` | ok | 100% | 340.45–346.71 s |
+| part-02 | `mm_txt_A2b-hint-time1_en_building.mp3` | ok | 100% | 346.71–351.92 s |
+| part-02 | `mm_txt_A2b-hint-time2_en_building.mp3` | ok | 100% | 351.94–358.72 s |
+| part-02 | `mm_txt_A2b-T1-fb-correct_en_building.mp3` | ok | 100% | 358.82–365.54 s |
+| part-02 | `mm_txt_A2b-I2-prompt_en_building.mp3` | ok | 100% | 365.54–369.64 s |
+| part-02 | `mm_txt_A2b-I2-hint_en_building.mp3` | ok | 100% | 369.64–373.56 s |
+| part-02 | `mm_txt_A2b-I2-optFewest_en_building.mp3` | ok | 100% | 373.56–377.49 s |
+| part-02 | `mm_txt_A2b-I2-fbFewest_en_building.mp3` | ok | 100% | 377.49–381.96 s |
+| part-02 | `mm_txt_mis-moreCellsFaster_en_building.mp3` | ok | 100% | 381.96–384.91 s |
+| part-02 | `mm_txt_A2b-I2-optMost_en_building.mp3` | ok | 100% | 384.91–388.58 s |
+| part-02 | `mm_txt_A2b-I2-fbMost_en_building.mp3` | ok | 100% | 388.58–393.59 s |
+| part-02 | `mm_txt_A2b-I2-optSame_en_building.mp3` | ok | 100% | 393.59–397.05 s |
+| part-02 | `mm_txt_A2b-I2-fbSame_en_building.mp3` | ok | 100% | 397.05–402.17 s |
+| part-02 | `mm_txt_mis-phasesEqual_en_building.mp3` | ok | 100% | 402.17–404.72 s |
+| part-02 | `mm_txt_A2b-I2-optResting_en_building.mp3` | ok | 100% | 404.72–407.36 s |
+| part-02 | `mm_txt_A2b-I2-fbResting_en_building.mp3` | ok | 100% | 407.36–413.78 s |
+| part-02 | `mm_txt_mis-interphaseResting_en_building.mp3` | ok | 100% | 413.78–416.09 s |
+| part-02 | `mm_txt_A2b-GF-prompt_en_building.mp3` | ok | 100% | 416.09–422.81 s |
+| part-02 | `mm_txt_A2b-GF-hint_en_building.mp3` | ok | 100% | 422.81–426.16 s |
+| part-02 | `mm_txt_A2b-GF-optPile_en_building.mp3` | ok | 100% | 426.16–430.72 s |
+| part-02 | `mm_txt_A2b-GF-fbPile_en_building.mp3` | ok | 100% | 430.75–438.64 s |
+| part-02 | `mm_txt_A2b-GF-optNone_en_building.mp3` | ok | 100% | 438.64–441.65 s |
+| part-02 | `mm_txt_A2b-GF-fbNone_en_building.mp3` | ok | 100% | 441.65–446.05 s |
+| part-02 | `mm_txt_mis-phasesSeparate_en_building.mp3` | ok | 100% | 446.05–449.35 s |
+| part-02 | `mm_txt_A2b-GF-optSame_en_building.mp3` | ok | 100% | 449.35–451.49 s |
+| part-02 | `mm_txt_A2b-GF-fbSame_en_building.mp3` | ok | 100% | 451.49–456.58 s |
+| part-02 | `mm_txt_A2b-GF-optInter_en_building.mp3` | ok | 100% | 456.62–460.43 s |
+| part-02 | `mm_txt_A2b-GF-fbInter_en_building.mp3` | ok | 83% | 460.43–465.39 s |

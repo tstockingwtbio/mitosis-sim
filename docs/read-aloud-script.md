@@ -12,7 +12,7 @@ Anything without a recording is read by the browser's built-in voice, so nothing
 ## Summary
 
 - Story narration: 39 of 39 recorded.
-- Panel text, Building (English): 130 of 732 recorded; **602 needed**.
+- Panel text, Building (English): 224 of 732 recorded; **508 needed**.
 - Panel text, Beginning (English): 0 of 516 recorded; **516 needed**. Only used when a student picks the Beginning support level in English.
 
 Building lines are written for ElevenLabs v3 with direction tags (from scripts/recording-tags.json), following the bible's tag rules: paste them in as they are. A few words are spelled out where a voice would misread a symbol (blank, divided by, capital A and small a); the captions on screen do not change. Beginning lines have no tags: record them slowly, as written.
@@ -151,100 +151,100 @@ Building lines are written for ElevenLabs v3 with direction tags (from scripts/r
 | ✓ recorded | `mm_txt_A2-G1-step3_en_building.mp3` | [teacherly] Put that other half in new cell two. [pause] Do the same for every X, then divide. | A2 · A2-s05 (A2-G1) worked step |
 | ✓ recorded | `mm_txt_A2-hint1_en_building.mp3` | [helpful] Copy before you divide: [pause] each new cell needs its own copy of every chromosome. | A2 · A2-s05 (A2-G1) hint |
 | ✓ recorded | `mm_txt_A2-hint2_en_building.mp3` | [helpful] Each X gives one half to each new cell. [pause] Never send both halves to the same cell. | A2 · A2-s05 (A2-G1) hint |
-| **needed** | `mm_txt_A2-G1-fb-correct_en_building.mp3` | [pleased] Each new cell has one copy of every chromosome: [pause] the same information as the parent. | A2 · A2-s05 (A2-G1) feedback |
-| **needed** | `mm_txt_A2-I1-prompt_en_building.mp3` | [warm] This cell is from a different animal, with three pairs. [pause] Divide it so both new cells match the parent. | A2 · A2-s06 (A2-I1) |
-| **needed** | `mm_txt_A2-I1-fb-correct_en_building.mp3` | [pleased] Six chromosomes in each new cell, one copy of each, just like the parent. | A2 · A2-s06 (A2-I1) feedback |
-| **needed** | `mm_txt_A2-GF-prompt_en_building.mp3` | [curious] A human skin cell has forty-six chromosomes. It divides by mitosis. [pause] What do the two new cells have? | A2 · A2-s06 (A2-I1-GF, Go further) |
-| **needed** | `mm_txt_A2-GF-hint_en_building.mp3` | [helpful] Mitosis gives each new cell the same information as the parent. | A2 · A2-s06 (A2-I1-GF, Go further) hint |
-| **needed** | `mm_txt_A2-GF-opt23_en_building.mp3` | Twenty-three chromosomes each. | A2 · A2-s06 (A2-I1-GF, Go further) choice |
-| **needed** | `mm_txt_A2-GF-fb23_en_building.mp3` | [gently] Halving happens when eggs and sperm are made, not in mitosis. [pause] Mitosis keeps the full set. | A2 · A2-s06 (A2-I1-GF, Go further) choice feedback |
-| **needed** | `mm_txt_mis-mitosisHalves_en_building.mp3` | Mitosis halves the number of chromosomes. | A2 · A2-s06 (A2-I1-GF, Go further) mix-up |
-| **needed** | `mm_txt_A2-GF-opt92_en_building.mp3` | Ninety-two chromosomes each. | A2 · A2-s06 (A2-I1-GF, Go further) choice |
-| **needed** | `mm_txt_A2-GF-fb92_en_building.mp3` | [gently] The copy is shared between the two cells, so the number does not double. | A2 · A2-s06 (A2-I1-GF, Go further) choice feedback |
-| **needed** | `mm_txt_A2-GF-opt46_en_building.mp3` | Forty-six chromosomes each, the same as the parent. | A2 · A2-s06 (A2-I1-GF, Go further) choice |
-| **needed** | `mm_txt_A2-GF-fb46_en_building.mp3` | [pleased] Mitosis copies all forty-six, then shares them: [pause] each new cell gets the full set. | A2 · A2-s06 (A2-I1-GF, Go further) choice feedback |
-| **needed** | `mm_txt_A2-GF-opt46diff_en_building.mp3` | Forty-six chromosomes each, but different genes. | A2 · A2-s06 (A2-I1-GF, Go further) choice |
-| **needed** | `mm_txt_A2-GF-fb46diff_en_building.mp3` | [gently] Each half of an X is an exact copy, so both cells carry the same genes. | A2 · A2-s06 (A2-I1-GF, Go further) choice feedback |
-| **needed** | `mm_txt_mis-daughtersDiffer_en_building.mp3` | The two new cells get different genes. | A2 · A2-s06 (A2-I1-GF, Go further) mix-up |
-| **needed** | `mm_txt_A2-I2-prompt_en_building.mp3` | [curious] A cell divides. One new cell gets three chromosomes; the other gets five. The parent had four. [pause] What went wrong? | A2 · A2-s07 (A2-I2) |
-| **needed** | `mm_txt_A2-I2-hint_en_building.mp3` | [helpful] Three + five equals eight: the cell did copy. [pause] Where did the halves of the X's go? | A2 · A2-s07 (A2-I2) hint |
-| **needed** | `mm_txt_A2-I2-optNoCopy_en_building.mp3` | The cell forgot to copy its chromosomes. | A2 · A2-s07 (A2-I2) choice |
-| **needed** | `mm_txt_A2-I2-fbNoCopy_en_building.mp3` | [gently] Without copying there would be only four chromosomes to share, not eight. | A2 · A2-s07 (A2-I2) choice feedback |
-| **needed** | `mm_txt_A2-I2-optBoth_en_building.mp3` | Both halves of one X went into the same cell. | A2 · A2-s07 (A2-I2) choice |
-| **needed** | `mm_txt_A2-I2-fbBoth_en_building.mp3` | [pleased] One X sent both halves to one cell: [pause] that cell got an extra, and the other is missing one. | A2 · A2-s07 (A2-I2) choice feedback |
-| **needed** | `mm_txt_A2-I2-optExtraCopy_en_building.mp3` | The cell copied one chromosome twice. | A2 · A2-s07 (A2-I2) choice |
-| **needed** | `mm_txt_A2-I2-fbExtraCopy_en_building.mp3` | [gently] Then there would be nine halves, not eight. [pause] The count is right; the sharing went wrong. | A2 · A2-s07 (A2-I2) choice feedback |
-| **needed** | `mm_txt_A2-I2-optNormal_en_building.mp3` | Nothing; new cells are often different. | A2 · A2-s07 (A2-I2) choice |
-| **needed** | `mm_txt_A2-I2-fbNormal_en_building.mp3` | [gently] Mitosis makes two cells that match the parent. [pause] A cell missing a chromosome has a problem. | A2 · A2-s07 (A2-I2) choice feedback |
-| **needed** | `mm_txt_A2-check-body_en_building.mp3` | [encouraging] Three questions about cells dividing. [pause] Show what you know on your own: hints and worked steps are off. | A2 · A2-s08 |
-| **needed** | `mm_txt_A2-C1-prompt_en_building.mp3` | [warm] Divide this cell from a different animal so both new cells match the parent. | A2 · A2-s09 (A2-C1) |
-| **needed** | `mm_txt_A2-C1-fb-correct_en_building.mp3` | [pleased] Both new cells match the parent. | A2 · A2-s09 (A2-C1) feedback |
-| **needed** | `mm_txt_A2-C2-prompt_en_building.mp3` | [curious] After mitosis, how does the DNA in each new cell compare with the parent cell's DNA? | A2 · A2-s10 (A2-C2) |
-| **needed** | `mm_txt_A2-C2-optHalf_en_building.mp3` | Each new cell has half of the parent's DNA. | A2 · A2-s10 (A2-C2) choice |
-| **needed** | `mm_txt_A2-C2-fbHalf_en_building.mp3` | [gently] Mitosis copies first, so each cell gets a full set. | A2 · A2-s10 (A2-C2) choice feedback |
-| **needed** | `mm_txt_A2-C2-optDiffer_en_building.mp3` | The two new cells have different genes. | A2 · A2-s10 (A2-C2) choice |
-| **needed** | `mm_txt_A2-C2-fbDiffer_en_building.mp3` | [gently] The two halves of each X are exact copies, so both cells get the same genes. | A2 · A2-s10 (A2-C2) choice feedback |
-| **needed** | `mm_txt_A2-C2-optDouble_en_building.mp3` | Each new cell has twice as many chromosomes. | A2 · A2-s10 (A2-C2) choice |
-| **needed** | `mm_txt_A2-C2-fbDouble_en_building.mp3` | [gently] The copies are shared out, one half to each cell, so the number stays the same. | A2 · A2-s10 (A2-C2) choice feedback |
-| **needed** | `mm_txt_A2-C2-optSame_en_building.mp3` | Each new cell has the same DNA as the parent. | A2 · A2-s10 (A2-C2) choice |
-| **needed** | `mm_txt_A2-C2-fbSame_en_building.mp3` | [pleased] Same DNA, same chromosomes: [pause] two identical copies of the parent cell. | A2 · A2-s10 (A2-C2) choice feedback |
-| **needed** | `mm_txt_A2-C3-prompt_en_building.mp3` | [curious] Before dividing, a cell has six chromosomes, and each one is an X. [pause] After mitosis, what does each new cell have? | A2 · A2-s11 (A2-C3) |
-| **needed** | `mm_txt_A2-C3-opt6and6_en_building.mp3` | Six chromosomes, six DNA molecules. | A2 · A2-s11 (A2-C3) choice |
-| **needed** | `mm_txt_A2-C3-fb6and6_en_building.mp3` | [pleased] Each new cell gets one half of each X: [pause] six single chromosomes, six DNA molecules. | A2 · A2-s11 (A2-C3) choice feedback |
-| **needed** | `mm_txt_A2-C3-opt3and6_en_building.mp3` | Three chromosomes, six DNA molecules. | A2 · A2-s11 (A2-C3) choice |
-| **needed** | `mm_txt_A2-C3-fb3and6_en_building.mp3` | [gently] Mitosis does not halve the chromosomes: [pause] every new cell gets one of each of the six. | A2 · A2-s11 (A2-C3) choice feedback |
-| **needed** | `mm_txt_A2-C3-opt6and12_en_building.mp3` | Six chromosomes, twelve DNA molecules. | A2 · A2-s11 (A2-C3) choice |
-| **needed** | `mm_txt_A2-C3-fb6and12_en_building.mp3` | [gently] The X's are pulled apart, so the new cells get single halves, not whole X's. | A2 · A2-s11 (A2-C3) choice feedback |
-| **needed** | `mm_txt_mis-daughtersKeepX_en_building.mp3` | The new cells keep whole X-shaped chromosomes. | A2 · A2-s11 (A2-C3) mix-up |
-| **needed** | `mm_txt_A2-C3-opt12and12_en_building.mp3` | Twelve chromosomes, twelve DNA molecules. | A2 · A2-s11 (A2-C3) choice |
-| **needed** | `mm_txt_A2-C3-fb12and12_en_building.mp3` | [gently] An X is one chromosome, copied. [pause] Its halves are shared between the two cells. | A2 · A2-s11 (A2-C3) choice feedback |
-| **needed** | `mm_txt_A2-end-body1_en_building.mp3` | [warm] Mitosis copies every chromosome, then pulls the copies apart so each new cell gets one of each. | A2 · A2-s12 |
-| **needed** | `mm_txt_A2-end-body2_en_building.mp3` | [warm] The two new cells have the same DNA as each other and as the parent. [pause] Next: how long does each part of this take? | A2 · A2-s12 |
-| **needed** | `mm_txt_A2b-R1-prompt_en_building.mp3` | [curious] What happens to every chromosome before a cell divides? | A2b · A2b-s01 (A2b-R1) |
-| **needed** | `mm_txt_A2b-R2-prompt_en_building.mp3` | [curious] After mitosis, how do the two new cells compare with the parent cell? | A2b · A2b-s01 (A2b-R2) |
-| **needed** | `mm_txt_A2b-R3-prompt_en_building.mp3` | [curious] What is a gene? | A2b · A2b-s01 (A2b-R3) |
-| **needed** | `mm_txt_A2b-R4-prompt_en_building.mp3` | [curious] What does the nucleus of a cell hold? | A2b · A2b-s01 (A2b-R4) |
-| **needed** | `mm_txt_A2b-cycle-body1_en_building.mp3` | [warm] A dividing cell goes round and round a cycle. [pause] The slices show how much of the cycle each part takes: interphase is most of it. | A2b · A2b-s02 |
-| **needed** | `mm_txt_A2b-cycle-body2_en_building.mp3` | [warm] The cycle is continuous: one part flows into the next. [pause] The five names are lines that scientists drew to talk about it; the cell does not stop between them. | A2b · A2b-s02 |
-| **needed** | `mm_txt_A2b-slide-body_en_building.mp3` | [warm] Each cell on the slide was caught at one moment of its cycle. [pause] If you count how many cells are in each part, you can work out how long each part takes. | A2b · A2b-s03 |
-| **needed** | `mm_txt_A2b-W1-prompt_en_building.mp3` | [warm] Watch the first three cells being sorted. [pause] The cards show what to look for. | A2b · A2b-s04 (A2b-W1) |
-| **needed** | `mm_txt_A2b-W1-step1_en_building.mp3` | [teacherly] Cell one: a round, dark nucleus and no chromosomes you can see. [pause] That is interphase. | A2b · A2b-s04 (A2b-W1) worked step |
-| **needed** | `mm_txt_A2b-W1-step2_en_building.mp3` | [teacherly] Cell two: chromosomes lined up across the middle. [pause] That is metaphase. | A2b · A2b-s04 (A2b-W1) worked step |
-| **needed** | `mm_txt_A2b-W1-step3_en_building.mp3` | [teacherly] Cell three: two sets of chromosomes pulling apart. [pause] That is anaphase. | A2b · A2b-s04 (A2b-W1) worked step |
-| **needed** | `mm_txt_A2b-G1-prompt_en_building.mp3` | [warm] Now you sort the six cells in rings. [pause] Choose a card, click the cells that match, then check. | A2b · A2b-s05 (A2b-G1) |
-| **needed** | `mm_txt_A2b-hint-sort1_en_building.mp3` | [helpful] Look for a nucleus first. A round, dark nucleus with no threads: interphase. [pause] A paler nucleus with threads: prophase. | A2b · A2b-s05 (A2b-G1) hint |
-| **needed** | `mm_txt_A2b-hint-sort2_en_building.mp3` | [helpful] No nucleus? [pause] Look at the chromosomes: one line in the middle is metaphase; two sets moving apart is anaphase; two new nuclei is telophase. | A2b · A2b-s05 (A2b-G1) hint |
-| **needed** | `mm_txt_A2b-I1-prompt_en_building.mp3` | [warm] Sort the rest of the slide on your own. [pause] Then check: your counts go into the next step. | A2b · A2b-s06 (A2b-I1) |
-| **needed** | `mm_txt_A2b-T1-step1_en_building.mp3` | [teacherly] Example: [pause] if three of thirty-six cells are in metaphase, the share is three divided by thirty-six equals about eight percent. | A2b · A2b-s07 (A2b-T1) worked step |
-| **needed** | `mm_txt_A2b-T1-step2_en_building.mp3` | [teacherly] The share of cells is the share of time. [pause] Eight percent of twenty-four hours is zero point zero eight times twenty-four equals about two hours. | A2b · A2b-s07 (A2b-T1) worked step |
-| **needed** | `mm_txt_A2b-T1-step3_en_building.mp3` | [teacherly] Do the same for every phase. [pause] Your counts may differ from a classmate's: each slide is different. | A2b · A2b-s07 (A2b-T1) worked step |
-| **needed** | `mm_txt_A2b-hint-time1_en_building.mp3` | [helpful] Share of cells equals cells in the phase divided by all cells, times one hundred. | A2b · A2b-s07 (A2b-T1) hint |
-| **needed** | `mm_txt_A2b-hint-time2_en_building.mp3` | [helpful] Hours equals share times twenty-four. [pause] Check: all the hours together should add up to about twenty-four. | A2b · A2b-s07 (A2b-T1) hint |
-| **needed** | `mm_txt_A2b-T1-fb-correct_en_building.mp3` | [pleased] Your table is right. [pause] Interphase takes most of the day; the parts of mitosis take an hour or two each. | A2b · A2b-s07 (A2b-T1) feedback |
-| **needed** | `mm_txt_A2b-I2-prompt_en_building.mp3` | [curious] In your slide, which phase takes the longest? [pause] How do you know? | A2b · A2b-s08 (A2b-I2) |
-| **needed** | `mm_txt_A2b-I2-hint_en_building.mp3` | [helpful] More cells caught in a phase means cells spend more time in it. | A2b · A2b-s08 (A2b-I2) hint |
-| **needed** | `mm_txt_A2b-I2-optFewest_en_building.mp3` | The phase with the fewest cells, because those cells finished fast. | A2b · A2b-s08 (A2b-I2) choice |
-| **needed** | `mm_txt_A2b-I2-fbFewest_en_building.mp3` | [gently] Few cells in a phase means cells pass through it quickly, so it is short. | A2b · A2b-s08 (A2b-I2) choice feedback |
-| **needed** | `mm_txt_mis-moreCellsFaster_en_building.mp3` | A phase with more cells is a faster phase. | A2b · A2b-s08 (A2b-I2) mix-up |
-| **needed** | `mm_txt_A2b-I2-optMost_en_building.mp3` | The phase with the most cells, because cells spend longest there. | A2b · A2b-s08 (A2b-I2) choice |
-| **needed** | `mm_txt_A2b-I2-fbMost_en_building.mp3` | [pleased] A phase with more cells lasts longer: [pause] a cell is more likely to be caught in it. | A2b · A2b-s08 (A2b-I2) choice feedback |
-| **needed** | `mm_txt_A2b-I2-optSame_en_building.mp3` | They all take the same time; the slide is random. | A2b · A2b-s08 (A2b-I2) choice |
-| **needed** | `mm_txt_A2b-I2-fbSame_en_building.mp3` | [gently] If every phase took the same time, the counts would be about equal. [pause] They are not. | A2b · A2b-s08 (A2b-I2) choice feedback |
-| **needed** | `mm_txt_mis-phasesEqual_en_building.mp3` | Every phase takes the same amount of time. | A2b · A2b-s08 (A2b-I2) mix-up |
-| **needed** | `mm_txt_A2b-I2-optResting_en_building.mp3` | Interphase, because the cell is resting. | A2b · A2b-s08 (A2b-I2) choice |
-| **needed** | `mm_txt_A2b-I2-fbResting_en_building.mp3` | [gently] Interphase is longest, but not because the cell rests: [pause] it grows and copies its DNA then. | A2b · A2b-s08 (A2b-I2) choice feedback |
-| **needed** | `mm_txt_mis-interphaseResting_en_building.mp3` | Interphase is a resting phase. | A2b · A2b-s08 (A2b-I2) mix-up |
-| **needed** | `mm_txt_A2b-GF-prompt_en_building.mp3` | [curious] A chemical stops cells from moving past metaphase. [pause] After a few hours, what happens to the counts on a slide? | A2b · A2b-s08 (A2b-I2-GF, Go further) |
-| **needed** | `mm_txt_A2b-GF-hint_en_building.mp3` | [helpful] Cells keep arriving at metaphase, but none leave. | A2b · A2b-s08 (A2b-I2-GF, Go further) hint |
-| **needed** | `mm_txt_A2b-GF-optPile_en_building.mp3` | Metaphase cells pile up, and anaphase and telophase cells disappear. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
-| **needed** | `mm_txt_A2b-GF-fbPile_en_building.mp3` | [pleased] Cells flow into metaphase and get stuck, so they pile up there. [pause] Controlling when cells move on is how bodies control growth. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
-| **needed** | `mm_txt_A2b-GF-optNone_en_building.mp3` | Nothing changes; each phase is separate. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
-| **needed** | `mm_txt_A2b-GF-fbNone_en_building.mp3` | [gently] The phases are connected: [pause] blocking one backs up the cells behind it. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
-| **needed** | `mm_txt_mis-phasesSeparate_en_building.mp3` | The phases are separate steps that don't affect each other. | A2b · A2b-s08 (A2b-I2-GF, Go further) mix-up |
-| **needed** | `mm_txt_A2b-GF-optSame_en_building.mp3` | All five counts stay the same. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
-| **needed** | `mm_txt_A2b-GF-fbSame_en_building.mp3` | [gently] Cells still flow in, but none flow out, so the metaphase count grows. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
-| **needed** | `mm_txt_A2b-GF-optInter_en_building.mp3` | Interphase disappears, because metaphase is now faster. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
-| **needed** | `mm_txt_A2b-GF-fbInter_en_building.mp3` | [gently] Cells still leave interphase as usual; they just cannot get past metaphase. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
+| ✓ recorded | `mm_txt_A2-G1-fb-correct_en_building.mp3` | [pleased] Each new cell has one copy of every chromosome: [pause] the same information as the parent. | A2 · A2-s05 (A2-G1) feedback |
+| ✓ recorded | `mm_txt_A2-I1-prompt_en_building.mp3` | [warm] This cell is from a different animal, with three pairs. [pause] Divide it so both new cells match the parent. | A2 · A2-s06 (A2-I1) |
+| ✓ recorded | `mm_txt_A2-I1-fb-correct_en_building.mp3` | [pleased] Six chromosomes in each new cell, one copy of each, just like the parent. | A2 · A2-s06 (A2-I1) feedback |
+| ✓ recorded | `mm_txt_A2-GF-prompt_en_building.mp3` | [curious] A human skin cell has forty-six chromosomes. It divides by mitosis. [pause] What do the two new cells have? | A2 · A2-s06 (A2-I1-GF, Go further) |
+| ✓ recorded | `mm_txt_A2-GF-hint_en_building.mp3` | [helpful] Mitosis gives each new cell the same information as the parent. | A2 · A2-s06 (A2-I1-GF, Go further) hint |
+| ✓ recorded | `mm_txt_A2-GF-opt23_en_building.mp3` | Twenty-three chromosomes each. | A2 · A2-s06 (A2-I1-GF, Go further) choice |
+| ✓ recorded | `mm_txt_A2-GF-fb23_en_building.mp3` | [gently] Halving happens when eggs and sperm are made, not in mitosis. [pause] Mitosis keeps the full set. | A2 · A2-s06 (A2-I1-GF, Go further) choice feedback |
+| ✓ recorded | `mm_txt_mis-mitosisHalves_en_building.mp3` | Mitosis halves the number of chromosomes. | A2 · A2-s06 (A2-I1-GF, Go further) mix-up |
+| ✓ recorded | `mm_txt_A2-GF-opt92_en_building.mp3` | Ninety-two chromosomes each. | A2 · A2-s06 (A2-I1-GF, Go further) choice |
+| ✓ recorded | `mm_txt_A2-GF-fb92_en_building.mp3` | [gently] The copy is shared between the two cells, so the number does not double. | A2 · A2-s06 (A2-I1-GF, Go further) choice feedback |
+| ✓ recorded | `mm_txt_A2-GF-opt46_en_building.mp3` | Forty-six chromosomes each, the same as the parent. | A2 · A2-s06 (A2-I1-GF, Go further) choice |
+| ✓ recorded | `mm_txt_A2-GF-fb46_en_building.mp3` | [pleased] Mitosis copies all forty-six, then shares them: [pause] each new cell gets the full set. | A2 · A2-s06 (A2-I1-GF, Go further) choice feedback |
+| ✓ recorded | `mm_txt_A2-GF-opt46diff_en_building.mp3` | Forty-six chromosomes each, but different genes. | A2 · A2-s06 (A2-I1-GF, Go further) choice |
+| ✓ recorded | `mm_txt_A2-GF-fb46diff_en_building.mp3` | [gently] Each half of an X is an exact copy, so both cells carry the same genes. | A2 · A2-s06 (A2-I1-GF, Go further) choice feedback |
+| ✓ recorded | `mm_txt_mis-daughtersDiffer_en_building.mp3` | The two new cells get different genes. | A2 · A2-s06 (A2-I1-GF, Go further) mix-up |
+| ✓ recorded | `mm_txt_A2-I2-prompt_en_building.mp3` | [curious] A cell divides. One new cell gets three chromosomes; the other gets five. The parent had four. [pause] What went wrong? | A2 · A2-s07 (A2-I2) |
+| ✓ recorded | `mm_txt_A2-I2-hint_en_building.mp3` | [helpful] Three + five equals eight: the cell did copy. [pause] Where did the halves of the X's go? | A2 · A2-s07 (A2-I2) hint |
+| ✓ recorded | `mm_txt_A2-I2-optNoCopy_en_building.mp3` | The cell forgot to copy its chromosomes. | A2 · A2-s07 (A2-I2) choice |
+| ✓ recorded | `mm_txt_A2-I2-fbNoCopy_en_building.mp3` | [gently] Without copying there would be only four chromosomes to share, not eight. | A2 · A2-s07 (A2-I2) choice feedback |
+| ✓ recorded | `mm_txt_A2-I2-optBoth_en_building.mp3` | Both halves of one X went into the same cell. | A2 · A2-s07 (A2-I2) choice |
+| ✓ recorded | `mm_txt_A2-I2-fbBoth_en_building.mp3` | [pleased] One X sent both halves to one cell: [pause] that cell got an extra, and the other is missing one. | A2 · A2-s07 (A2-I2) choice feedback |
+| ✓ recorded | `mm_txt_A2-I2-optExtraCopy_en_building.mp3` | The cell copied one chromosome twice. | A2 · A2-s07 (A2-I2) choice |
+| ✓ recorded | `mm_txt_A2-I2-fbExtraCopy_en_building.mp3` | [gently] Then there would be nine halves, not eight. [pause] The count is right; the sharing went wrong. | A2 · A2-s07 (A2-I2) choice feedback |
+| ✓ recorded | `mm_txt_A2-I2-optNormal_en_building.mp3` | Nothing; new cells are often different. | A2 · A2-s07 (A2-I2) choice |
+| ✓ recorded | `mm_txt_A2-I2-fbNormal_en_building.mp3` | [gently] Mitosis makes two cells that match the parent. [pause] A cell missing a chromosome has a problem. | A2 · A2-s07 (A2-I2) choice feedback |
+| ✓ recorded | `mm_txt_A2-check-body_en_building.mp3` | [encouraging] Three questions about cells dividing. [pause] Show what you know on your own: hints and worked steps are off. | A2 · A2-s08 |
+| ✓ recorded | `mm_txt_A2-C1-prompt_en_building.mp3` | [warm] Divide this cell from a different animal so both new cells match the parent. | A2 · A2-s09 (A2-C1) |
+| ✓ recorded | `mm_txt_A2-C1-fb-correct_en_building.mp3` | [pleased] Both new cells match the parent. | A2 · A2-s09 (A2-C1) feedback |
+| ✓ recorded | `mm_txt_A2-C2-prompt_en_building.mp3` | [curious] After mitosis, how does the DNA in each new cell compare with the parent cell's DNA? | A2 · A2-s10 (A2-C2) |
+| ✓ recorded | `mm_txt_A2-C2-optHalf_en_building.mp3` | Each new cell has half of the parent's DNA. | A2 · A2-s10 (A2-C2) choice |
+| ✓ recorded | `mm_txt_A2-C2-fbHalf_en_building.mp3` | [gently] Mitosis copies first, so each cell gets a full set. | A2 · A2-s10 (A2-C2) choice feedback |
+| ✓ recorded | `mm_txt_A2-C2-optDiffer_en_building.mp3` | The two new cells have different genes. | A2 · A2-s10 (A2-C2) choice |
+| ✓ recorded | `mm_txt_A2-C2-fbDiffer_en_building.mp3` | [gently] The two halves of each X are exact copies, so both cells get the same genes. | A2 · A2-s10 (A2-C2) choice feedback |
+| ✓ recorded | `mm_txt_A2-C2-optDouble_en_building.mp3` | Each new cell has twice as many chromosomes. | A2 · A2-s10 (A2-C2) choice |
+| ✓ recorded | `mm_txt_A2-C2-fbDouble_en_building.mp3` | [gently] The copies are shared out, one half to each cell, so the number stays the same. | A2 · A2-s10 (A2-C2) choice feedback |
+| ✓ recorded | `mm_txt_A2-C2-optSame_en_building.mp3` | Each new cell has the same DNA as the parent. | A2 · A2-s10 (A2-C2) choice |
+| ✓ recorded | `mm_txt_A2-C2-fbSame_en_building.mp3` | [pleased] Same DNA, same chromosomes: [pause] two identical copies of the parent cell. | A2 · A2-s10 (A2-C2) choice feedback |
+| ✓ recorded | `mm_txt_A2-C3-prompt_en_building.mp3` | [curious] Before dividing, a cell has six chromosomes, and each one is an X. [pause] After mitosis, what does each new cell have? | A2 · A2-s11 (A2-C3) |
+| ✓ recorded | `mm_txt_A2-C3-opt6and6_en_building.mp3` | Six chromosomes, six DNA molecules. | A2 · A2-s11 (A2-C3) choice |
+| ✓ recorded | `mm_txt_A2-C3-fb6and6_en_building.mp3` | [pleased] Each new cell gets one half of each X: [pause] six single chromosomes, six DNA molecules. | A2 · A2-s11 (A2-C3) choice feedback |
+| ✓ recorded | `mm_txt_A2-C3-opt3and6_en_building.mp3` | Three chromosomes, six DNA molecules. | A2 · A2-s11 (A2-C3) choice |
+| ✓ recorded | `mm_txt_A2-C3-fb3and6_en_building.mp3` | [gently] Mitosis does not halve the chromosomes: [pause] every new cell gets one of each of the six. | A2 · A2-s11 (A2-C3) choice feedback |
+| ✓ recorded | `mm_txt_A2-C3-opt6and12_en_building.mp3` | Six chromosomes, twelve DNA molecules. | A2 · A2-s11 (A2-C3) choice |
+| ✓ recorded | `mm_txt_A2-C3-fb6and12_en_building.mp3` | [gently] The X's are pulled apart, so the new cells get single halves, not whole X's. | A2 · A2-s11 (A2-C3) choice feedback |
+| ✓ recorded | `mm_txt_mis-daughtersKeepX_en_building.mp3` | The new cells keep whole X-shaped chromosomes. | A2 · A2-s11 (A2-C3) mix-up |
+| ✓ recorded | `mm_txt_A2-C3-opt12and12_en_building.mp3` | Twelve chromosomes, twelve DNA molecules. | A2 · A2-s11 (A2-C3) choice |
+| ✓ recorded | `mm_txt_A2-C3-fb12and12_en_building.mp3` | [gently] An X is one chromosome, copied. [pause] Its halves are shared between the two cells. | A2 · A2-s11 (A2-C3) choice feedback |
+| ✓ recorded | `mm_txt_A2-end-body1_en_building.mp3` | [warm] Mitosis copies every chromosome, then pulls the copies apart so each new cell gets one of each. | A2 · A2-s12 |
+| ✓ recorded | `mm_txt_A2-end-body2_en_building.mp3` | [warm] The two new cells have the same DNA as each other and as the parent. [pause] Next: how long does each part of this take? | A2 · A2-s12 |
+| ✓ recorded | `mm_txt_A2b-R1-prompt_en_building.mp3` | [curious] What happens to every chromosome before a cell divides? | A2b · A2b-s01 (A2b-R1) |
+| ✓ recorded | `mm_txt_A2b-R2-prompt_en_building.mp3` | [curious] After mitosis, how do the two new cells compare with the parent cell? | A2b · A2b-s01 (A2b-R2) |
+| ✓ recorded | `mm_txt_A2b-R3-prompt_en_building.mp3` | [curious] What is a gene? | A2b · A2b-s01 (A2b-R3) |
+| ✓ recorded | `mm_txt_A2b-R4-prompt_en_building.mp3` | [curious] What does the nucleus of a cell hold? | A2b · A2b-s01 (A2b-R4) |
+| ✓ recorded | `mm_txt_A2b-cycle-body1_en_building.mp3` | [warm] A dividing cell goes round and round a cycle. [pause] The slices show how much of the cycle each part takes: interphase is most of it. | A2b · A2b-s02 |
+| ✓ recorded | `mm_txt_A2b-cycle-body2_en_building.mp3` | [warm] The cycle is continuous: one part flows into the next. [pause] The five names are lines that scientists drew to talk about it; the cell does not stop between them. | A2b · A2b-s02 |
+| ✓ recorded | `mm_txt_A2b-slide-body_en_building.mp3` | [warm] Each cell on the slide was caught at one moment of its cycle. [pause] If you count how many cells are in each part, you can work out how long each part takes. | A2b · A2b-s03 |
+| ✓ recorded | `mm_txt_A2b-W1-prompt_en_building.mp3` | [warm] Watch the first three cells being sorted. [pause] The cards show what to look for. | A2b · A2b-s04 (A2b-W1) |
+| ✓ recorded | `mm_txt_A2b-W1-step1_en_building.mp3` | [teacherly] Cell one: a round, dark nucleus and no chromosomes you can see. [pause] That is interphase. | A2b · A2b-s04 (A2b-W1) worked step |
+| ✓ recorded | `mm_txt_A2b-W1-step2_en_building.mp3` | [teacherly] Cell two: chromosomes lined up across the middle. [pause] That is metaphase. | A2b · A2b-s04 (A2b-W1) worked step |
+| ✓ recorded | `mm_txt_A2b-W1-step3_en_building.mp3` | [teacherly] Cell three: two sets of chromosomes pulling apart. [pause] That is anaphase. | A2b · A2b-s04 (A2b-W1) worked step |
+| ✓ recorded | `mm_txt_A2b-G1-prompt_en_building.mp3` | [warm] Now you sort the six cells in rings. [pause] Choose a card, click the cells that match, then check. | A2b · A2b-s05 (A2b-G1) |
+| ✓ recorded | `mm_txt_A2b-hint-sort1_en_building.mp3` | [helpful] Look for a nucleus first. A round, dark nucleus with no threads: interphase. [pause] A paler nucleus with threads: prophase. | A2b · A2b-s05 (A2b-G1) hint |
+| ✓ recorded | `mm_txt_A2b-hint-sort2_en_building.mp3` | [helpful] No nucleus? [pause] Look at the chromosomes: one line in the middle is metaphase; two sets moving apart is anaphase; two new nuclei is telophase. | A2b · A2b-s05 (A2b-G1) hint |
+| ✓ recorded | `mm_txt_A2b-I1-prompt_en_building.mp3` | [warm] Sort the rest of the slide on your own. [pause] Then check: your counts go into the next step. | A2b · A2b-s06 (A2b-I1) |
+| ✓ recorded | `mm_txt_A2b-T1-step1_en_building.mp3` | [teacherly] Example: [pause] if three of thirty-six cells are in metaphase, the share is three divided by thirty-six equals about eight percent. | A2b · A2b-s07 (A2b-T1) worked step |
+| ✓ recorded | `mm_txt_A2b-T1-step2_en_building.mp3` | [teacherly] The share of cells is the share of time. [pause] Eight percent of twenty-four hours is zero point zero eight times twenty-four equals about two hours. | A2b · A2b-s07 (A2b-T1) worked step |
+| ✓ recorded | `mm_txt_A2b-T1-step3_en_building.mp3` | [teacherly] Do the same for every phase. [pause] Your counts may differ from a classmate's: each slide is different. | A2b · A2b-s07 (A2b-T1) worked step |
+| ✓ recorded | `mm_txt_A2b-hint-time1_en_building.mp3` | [helpful] Share of cells equals cells in the phase divided by all cells, times one hundred. | A2b · A2b-s07 (A2b-T1) hint |
+| ✓ recorded | `mm_txt_A2b-hint-time2_en_building.mp3` | [helpful] Hours equals share times twenty-four. [pause] Check: all the hours together should add up to about twenty-four. | A2b · A2b-s07 (A2b-T1) hint |
+| ✓ recorded | `mm_txt_A2b-T1-fb-correct_en_building.mp3` | [pleased] Your table is right. [pause] Interphase takes most of the day; the parts of mitosis take an hour or two each. | A2b · A2b-s07 (A2b-T1) feedback |
+| ✓ recorded | `mm_txt_A2b-I2-prompt_en_building.mp3` | [curious] In your slide, which phase takes the longest? [pause] How do you know? | A2b · A2b-s08 (A2b-I2) |
+| ✓ recorded | `mm_txt_A2b-I2-hint_en_building.mp3` | [helpful] More cells caught in a phase means cells spend more time in it. | A2b · A2b-s08 (A2b-I2) hint |
+| ✓ recorded | `mm_txt_A2b-I2-optFewest_en_building.mp3` | The phase with the fewest cells, because those cells finished fast. | A2b · A2b-s08 (A2b-I2) choice |
+| ✓ recorded | `mm_txt_A2b-I2-fbFewest_en_building.mp3` | [gently] Few cells in a phase means cells pass through it quickly, so it is short. | A2b · A2b-s08 (A2b-I2) choice feedback |
+| ✓ recorded | `mm_txt_mis-moreCellsFaster_en_building.mp3` | A phase with more cells is a faster phase. | A2b · A2b-s08 (A2b-I2) mix-up |
+| ✓ recorded | `mm_txt_A2b-I2-optMost_en_building.mp3` | The phase with the most cells, because cells spend longest there. | A2b · A2b-s08 (A2b-I2) choice |
+| ✓ recorded | `mm_txt_A2b-I2-fbMost_en_building.mp3` | [pleased] A phase with more cells lasts longer: [pause] a cell is more likely to be caught in it. | A2b · A2b-s08 (A2b-I2) choice feedback |
+| ✓ recorded | `mm_txt_A2b-I2-optSame_en_building.mp3` | They all take the same time; the slide is random. | A2b · A2b-s08 (A2b-I2) choice |
+| ✓ recorded | `mm_txt_A2b-I2-fbSame_en_building.mp3` | [gently] If every phase took the same time, the counts would be about equal. [pause] They are not. | A2b · A2b-s08 (A2b-I2) choice feedback |
+| ✓ recorded | `mm_txt_mis-phasesEqual_en_building.mp3` | Every phase takes the same amount of time. | A2b · A2b-s08 (A2b-I2) mix-up |
+| ✓ recorded | `mm_txt_A2b-I2-optResting_en_building.mp3` | Interphase, because the cell is resting. | A2b · A2b-s08 (A2b-I2) choice |
+| ✓ recorded | `mm_txt_A2b-I2-fbResting_en_building.mp3` | [gently] Interphase is longest, but not because the cell rests: [pause] it grows and copies its DNA then. | A2b · A2b-s08 (A2b-I2) choice feedback |
+| ✓ recorded | `mm_txt_mis-interphaseResting_en_building.mp3` | Interphase is a resting phase. | A2b · A2b-s08 (A2b-I2) mix-up |
+| ✓ recorded | `mm_txt_A2b-GF-prompt_en_building.mp3` | [curious] A chemical stops cells from moving past metaphase. [pause] After a few hours, what happens to the counts on a slide? | A2b · A2b-s08 (A2b-I2-GF, Go further) |
+| ✓ recorded | `mm_txt_A2b-GF-hint_en_building.mp3` | [helpful] Cells keep arriving at metaphase, but none leave. | A2b · A2b-s08 (A2b-I2-GF, Go further) hint |
+| ✓ recorded | `mm_txt_A2b-GF-optPile_en_building.mp3` | Metaphase cells pile up, and anaphase and telophase cells disappear. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
+| ✓ recorded | `mm_txt_A2b-GF-fbPile_en_building.mp3` | [pleased] Cells flow into metaphase and get stuck, so they pile up there. [pause] Controlling when cells move on is how bodies control growth. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
+| ✓ recorded | `mm_txt_A2b-GF-optNone_en_building.mp3` | Nothing changes; each phase is separate. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
+| ✓ recorded | `mm_txt_A2b-GF-fbNone_en_building.mp3` | [gently] The phases are connected: [pause] blocking one backs up the cells behind it. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
+| ✓ recorded | `mm_txt_mis-phasesSeparate_en_building.mp3` | The phases are separate steps that don't affect each other. | A2b · A2b-s08 (A2b-I2-GF, Go further) mix-up |
+| ✓ recorded | `mm_txt_A2b-GF-optSame_en_building.mp3` | All five counts stay the same. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
+| ✓ recorded | `mm_txt_A2b-GF-fbSame_en_building.mp3` | [gently] Cells still flow in, but none flow out, so the metaphase count grows. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
+| ✓ recorded | `mm_txt_A2b-GF-optInter_en_building.mp3` | Interphase disappears, because metaphase is now faster. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice |
+| ✓ recorded | `mm_txt_A2b-GF-fbInter_en_building.mp3` | [gently] Cells still leave interphase as usual; they just cannot get past metaphase. | A2b · A2b-s08 (A2b-I2-GF, Go further) choice feedback |
 | **needed** | `mm_txt_A2b-O1-prompt_en_building.mp3` | [warm] This slide comes from Fig's old tail. [pause] Sort every cell, then check. | A2b · A2b-s09 (A2b-O1) |
 | **needed** | `mm_txt_A2b-O2-prompt_en_building.mp3` | [curious] Almost every cell in the old tail is in interphase. [pause] Why? | A2b · A2b-s10 (A2b-O2) |
 | **needed** | `mm_txt_A2b-O2-hint_en_building.mp3` | [helpful] Compare with the new tail tip: [pause] which one is still growing? | A2b · A2b-s10 (A2b-O2) hint |
