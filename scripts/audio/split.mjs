@@ -313,13 +313,17 @@ function main() {
   // each carrying on from where the one before stopped.
   const parts = ['all', ...Array.from({ length: 99 }, (_, i) => `part-${String(i + 1).padStart(2, '0')}`)].filter((n) => takeFor(n));
   let notRecorded = [];
+  // plan.json (npm run audio:parts) lists the lines of each planned part.
+  const planPath = path.join(dir, 'plan.json');
+  const plan = fs.existsSync(planPath) ? JSON.parse(fs.readFileSync(planPath, 'utf8')) : {};
   if (parts.length && !only) {
     let cursor = 0;
     for (const name of parts) {
-      if (cursor >= allLines.length) break;
       const take = takeFor(name);
-      const lines = allLines.slice(cursor);
-      console.log(`${name}: carries on from line ${cursor + 1} of ${allLines.length}`);
+      const planned = plan[name] ? allLines.filter((l) => plan[name].includes(l.file)) : null;
+      if (!planned && cursor >= allLines.length) break;
+      const lines = planned ?? allLines.slice(cursor);
+      console.log(planned ? `${name}: ${lines.length} planned lines` : `${name}: carries on from line ${cursor + 1} of ${allLines.length}`);
       const silences = findSilences(take);
       const placed = placeLines(lines, transcribe(take), silences);
       retryGaps(take, placed, silences);
@@ -337,14 +341,22 @@ function main() {
         else flagged++;
       }
       report.push({ batch: name, placed: mine });
-      cursor += lastOk + 1;
+      if (!planned) cursor += lastOk + 1;
     }
-    notRecorded = allLines.slice(cursor);
-    // The script for the next take: exactly the lines no take has reached yet.
-    const nextName = `part-${String(parts.length + 1).padStart(2, '0')}`;
-    if (notRecorded.length) fs.writeFileSync(path.join(dir, 'next-part.txt'), notRecorded.map((l) => l.text).join('\n\n') + '\n');
-    else fs.rmSync(path.join(dir, 'next-part.txt'), { force: true });
-    notRecorded.nextName = nextName;
+    // Still to record: every line with no clip yet (cut off, flagged, or never reached).
+    const done = new Set(report.flatMap((r) => r.placed.filter((p) => p.ok).map((p) => p.file)));
+    notRecorded = allLines.filter((l) => !done.has(l.file) && !fs.existsSync(path.join(outDir, l.file)));
+    // Planned parts with no take yet come first; otherwise one script with everything left.
+    const waiting = Object.keys(plan).filter((k) => !takeFor(k));
+    if (waiting.length) {
+      notRecorded.nextName = waiting[0];
+      notRecorded.waiting = waiting;
+      fs.rmSync(path.join(dir, 'next-part.txt'), { force: true });
+    } else {
+      notRecorded.nextName = `part-${String(Math.max(0, ...parts.map((p) => Number(p.slice(5)) || 1)) + 1).padStart(2, '0')}`;
+      if (notRecorded.length) fs.writeFileSync(path.join(dir, 'next-part.txt'), notRecorded.map((l) => l.text).join('\n\n') + '\n');
+      else fs.rmSync(path.join(dir, 'next-part.txt'), { force: true });
+    }
   } else {
     for (const batch of manifest.batches) {
       if (only && batch.name !== `batch-${String(only).padStart(2, '0')}`) continue;
@@ -382,7 +394,9 @@ function main() {
     `# Recording report (${level})`,
     '',
     `Made by \`npm run audio:split\`. ${written} lines ${dry ? 'would be' : 'were'} saved to ${outDir}; ${flagged} need checking; ${notRecorded.length} are not in the take yet.`,
-    notRecorded.length
+    notRecorded.waiting
+      ? `\n**Next:** record ${notRecorded.waiting.map((k) => `\`${k}.txt\``).join(', ')} and save each download as \`takes/<same name>.mp3\`. Lines a take misses or cuts off go into a new next-part.txt once those are done.`
+      : notRecorded.length
       ? `\n**Next:** paste \`${dir.replace(/\\/g, '/')}/next-part.txt\` (${notRecorded.length} lines) into ElevenLabs and save the download as \`takes/${notRecorded.nextName}.mp3\`. It starts: "${notRecorded[0].text.slice(0, 90)}"`
       : '',
     '',

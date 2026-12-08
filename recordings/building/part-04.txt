@@ -1,0 +1,203 @@
+[pleased] Skin gene on, the others off.
+
+[curious] Why is a muscle cell not a skin cell?
+
+It has the muscle gene switched on and the skin gene switched off.
+
+[pleased] Same genes, different ones switched on.
+
+A mutation turned its skin gene into a muscle gene.
+
+[gently] No mutation is needed: [pause] both genes are in every cell.
+
+It has fewer chromosomes than a skin cell.
+
+[gently] Mitosis gives every cell the same chromosomes.
+
+It came from a different parent cell with different DNA.
+
+[gently] All the cells came from the same lump, with the same DNA.
+
+[warm] Every cell has the same DNA, copied by mitosis. [pause] Cells become bone, muscle or skin by switching on different genes.
+
+[warm] That is how Fig rebuilt her tail. [pause] Next: where this model is wrong.
+
+[curious] An X-shaped chromosome: [pause] how many chromosomes, and how many DNA molecules?
+
+[curious] What does mitosis make?
+
+[curious] Why do most cells on a slide look like they are in interphase?
+
+[curious] How can a bone cell and a skin cell have the same DNA but be different?
+
+[warm] Every model leaves things out. [pause] The card shows what ours simplifies, and what is really true.
+
+[warm] Leaving things out is what makes a model useful: it shows the main idea clearly. [pause] The trick is knowing what was left out.
+
+[curious] Which is a real way our model newt is different from a real newt?
+
+[helpful] Look at the first row of the card.
+
+Real newts have many more chromosomes.
+
+[pleased] Our newt has four to keep the counting simple; real newts have many more.
+
+Real cells divide without copying.
+
+[gently] Real cells copy their chromosomes before mitosis too; the model got that part right.
+
+Real chromosomes are labelled M and P.
+
+[gently] The labels are a model trick. [pause] Real chromosomes are not coloured or labelled.
+
+Real chromosomes come labelled and coloured.
+
+Real mitosis halves the chromosomes.
+
+[gently] Real mitosis keeps the full set, just like the model.
+
+[curious] "Share of cells equals share of time" only works if which is true?
+
+[helpful] Look at the timing row of the card.
+
+Every phase takes the same time.
+
+[gently] If phases took the same time, the counts would be equal; the method is for when they differ.
+
+Cells divide at random, independent times.
+
+[pleased] If cells were in step with each other, a slide would catch them all in one phase.
+
+Phases with more cells are faster.
+
+[gently] More cells means a longer phase, not a faster one.
+
+Cells rest during interphase.
+
+[gently] Interphase cells are busy, and that is not what makes the method work.
+
+[encouraging] Five questions about new situations. [pause] Show what you know on your own: hints, worked steps and sentence starters are off.
+
+[encouraging] Your first answer counts. [pause] The last question asks you to explain in your own words; your teacher will read it.
+
+[warm] This cell comes from a sea star's arm, which is regrowing. [pause] Divide it so both new cells match the parent.
+
+[pleased] Both new cells match the parent.
+
+[curious] You cut your finger. New skin cells fill the cut. [pause] How does their DNA compare with the skin cells next to the cut?
+
+They have half as much DNA.
+
+[gently] Mitosis gives each new cell a full set.
+
+The same DNA as the cells next to them.
+
+[pleased] The new cells were made by mitosis, so they have the same DNA.
+
+New genes for healing were added.
+
+[gently] No genes are added; healing uses the genes every cell already has.
+
+They copy DNA from the blood.
+
+[gently] Each new cell gets its DNA by mitosis from the cell that divided.
+
+[curious] A plant's root cells and leaf cells look very different. [pause] Which is the best explanation?
+
+Root cells lost their leaf genes.
+
+[gently] Root cells keep every gene; the leaf genes are switched off.
+
+Roots and leaves have different DNA.
+
+[gently] A plant's cells all have the same DNA, made by mitosis.
+
+They have the same genes, but different genes are switched on.
+
+[pleased] Same genes everywhere; root and leaf cells switch on different ones.
+
+Sunlight adds new genes to the leaves.
+
+[gently] Light does not add genes; leaf cells use genes they already have.
+
+[curious] Two skin slides: slide X, from a healing wound, has fourteen of thirty-six cells dividing; slide Y, from healthy skin, has two of thirty-six. [pause] Which came from the part that is growing faster?
+
+Slide X.
+
+[pleased] More dividing cells means more mitosis, so faster growth: [pause] healing tissue.
+
+Slide Y.
+
+[gently] Fewer dividing cells means slower growth.
+
+Both are growing at the same rate.
+
+[gently] The counts are very different, so the growth is too.
+
+Neither; skin cells only rest.
+
+[gently] Skin cells divide all the time to replace old ones, faster in a wound.
+
+[warm] In your own words: how can a body rebuild a lost part, like Fig's tail? [pause] Use the words mitosis, DNA and genes.
+
+[warm] You used a model of chromosomes, mitosis and gene switches to explain how a body grows and repairs itself.
+
+[warm] Models leave things out; knowing what they leave out is part of using them well.
+
+[warm] Mitosis builds and repairs Fig, and every cell it makes has the same DNA. [pause] The life cycle shows where that happens.
+
+[warm] The grey half (making eggs and sperm, and fertilisation) is Part B. [pause] Something about it is going to surprise everyone.
+
+[warm] Every cell in Fig's body has the same DNA: [pause] mitosis copies it faithfully, and genes switched on or off make bone, muscle and skin.
+
+[warm] Hold that thought. [pause] In Part B, a DNA test says Fig is not the mother of her own hatchlings.
+
+[warm] Breeding season at Mossbank. [pause] Six hatchlings, one routine DNA test, and a result nobody expected.
+
+[warm] Barty and Fig are the only adults in the breeding tank.
+
+[warm] A DNA profile shows bands. [pause] A parent and a young newt share one band in every marker, because the young newt got half its DNA from each parent.
+
+[warm] Mark every band in Hatchling two's lane that matches a band in Barty's lane.
+
+[teacherly] Find Hatchling two's lane and Barty's lane. [pause] Each lane has two bands in every marker.
+
+[teacherly] Look at marker one. [pause] Hatchling two's lower band sits at the same height as one of Barty's bands: that band matches.
+
+[teacherly] Do the same for every marker. [pause] A father matches once in each marker.
+
+[helpful] Go one marker at a time. [pause] Is either of Hatchling two's bands at the same height as a Barty band?
+
+[helpful] There is exactly one match in every marker: [pause] six in all.
+
+[pleased] One band from Barty in every marker. [pause] Half of Hatchling two's DNA came from him: Barty is the father.
+
+[gently] Some matching bands aren't marked yet. [pause] Check each marker again.
+
+[gently] A marked band doesn't match. [pause] A band only matches if it sits at exactly the same height, in the same marker.
+
+Bands that are close in height count as a match.
+
+[warm] Now mark every band in Hatchling two's lane that matches Fig's tail clip.
+
+[helpful] Compare Hatchling two with Fig's tail clip, one marker at a time.
+
+[pleased] Only one band matches, in marker three. [pause] A mother should match once in every marker, so this test says Fig is not the mother.
+
+[curious] Five of Hatchling two's bands match neither Barty nor Fig's tail clip. [pause] Where must those bands have come from?
+
+From the hatchling's mother, whoever she is.
+
+[pleased] Every hatchling gets half its DNA from its mother. [pause] Those bands are the mother's half.
+
+The hatchling made new DNA for itself.
+
+[gently] Young animals don't make new DNA; they get it all from their parents.
+
+Young animals make new DNA for themselves.
+
+From Barty, but they changed on the way.
+
+[gently] Barty's half already matched, one band per marker. [pause] These are the other half.
+
+All of a hatchling's DNA can come from one parent.

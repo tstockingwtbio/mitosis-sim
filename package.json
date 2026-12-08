@@ -12,7 +12,8 @@
     "audio:list": "node scripts/read-aloud-list.mjs",
     "audio:tag": "node scripts/tag-recordings.mjs",
     "audio:batches": "node scripts/audio/make-batches.mjs",
-    "audio:split": "node scripts/audio/split.mjs"
+    "audio:split": "node scripts/audio/split.mjs",
+    "audio:parts": "node scripts/audio/plan-parts.mjs"
   },
   "dependencies": {
     "@fontsource/atkinson-hyperlegible": "^5.3.0",

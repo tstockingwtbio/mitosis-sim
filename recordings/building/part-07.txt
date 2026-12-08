@@ -1,0 +1,199 @@
+[gently] Fig's own egg cells match the hatchlings, and the camera saw her lay them.
+
+[curious] A chimera cat's fur is made by one cell line and its eggs by another. [pause] To find out what its kittens could inherit, which sample should you test?
+
+Its fur.
+
+[gently] Fur comes from the other line, which the kittens don't inherit.
+
+Its blood.
+
+[gently] Blood could come from either line; only the egg-making line is inherited.
+
+Cells from its egg-making tissue.
+
+[pleased] Only the egg-making line passes DNA to the kittens.
+
+Any sample: all its cells have the same DNA.
+
+[gently] In a chimera, the two cell lines have different DNA.
+
+[warm] Fig is a chimera: one body, two cell lines with different DNA. [pause] Mitosis copied each line faithfully.
+
+[warm] Only the line that makes her eggs is inherited. [pause] The tail clip just sampled the wrong Fig.
+
+[curious] What is a chimera?
+
+[curious] Which of Fig's samples matched the hatchlings?
+
+[curious] What does mitosis do to the DNA in each new cell?
+
+[warm] Here is your evidence locker: [pause] the cards you filed in the lab and the tissue tests.
+
+[warm] A strong argument has a claim, the evidence for it, and the reasoning that links them. [pause] Then it answers the other side.
+
+[warm] Write your claim: is Fig the hatchlings' mother? [pause] Add two pieces of evidence from the locker.
+
+[encouraging] I claim that blank. One piece of evidence is blank. Another is blank. [pause] This shows blank because blank.
+
+[curious] Tomás still says someone swapped the eggs. [pause] Which evidence answers him best?
+
+The hatchlings live in Fig's tank.
+
+[gently] Being in Fig's tank doesn't show where the eggs came from.
+
+Two things that happen together must cause each other.
+
+Barty is the father.
+
+[gently] Barty matching says nothing about who the mother is.
+
+If one parent matches, the other must too.
+
+Camera footage shows Fig laying these eggs, and her egg cells match them.
+
+[pleased] Direct evidence: [pause] she was seen laying them, and her egg-cell DNA matches.
+
+Fig doesn't seem upset.
+
+[gently] How a newt acts isn't evidence about DNA.
+
+How someone acts or seems counts as evidence.
+
+[curious] Noor wonders if the DNA machine made a mistake. [pause] Which evidence answers her best?
+
+Ada ran the tests again and got the same bands each time.
+
+[pleased] Repeat runs that agree make a machine error very unlikely.
+
+Surprising results are usually mistakes.
+
+[gently] A surprising result is a reason to repeat the test, not to throw it out.
+
+Barty's result was right, so Fig's must be too.
+
+[gently] One result being right doesn't prove another one.
+
+Ada is very careful.
+
+[gently] Trusting a person isn't the same as evidence; repeat runs are.
+
+[curious] Someone suggests that one mutation in Fig's eggs changed their DNA. [pause] Which evidence answers this best?
+
+Mutations can change anything.
+
+[gently] One copying error changes one place in the DNA, not a whole profile.
+
+Fig's tail regrew, so her DNA must have changed.
+
+[gently] Regrowth is mitosis, which copies DNA exactly.
+
+Hatchling two differs from Fig's tail in five of six markers: far too many for one copying error.
+
+[pleased] Five markers differ. [pause] One mutation can't explain that; a second cell line can.
+
+The test is broken.
+
+[gently] Repeat runs gave the same bands.
+
+[curious] The hatchlings hatched in the same week the old UV lamp was repaired. [pause] Does that show the lamp changed their DNA?
+
+Yes: they happened at the same time, so the lamp caused it.
+
+[gently] Two things happening together doesn't show that one caused the other.
+
+No: two things happening at the same time doesn't show that one caused the other.
+
+[pleased] You would need evidence of how the lamp could have changed them. [pause] The DNA tests already explain the result.
+
+No: UV light can never change DNA.
+
+[gently] UV can change DNA (Tank three). [pause] The point is that timing alone isn't evidence.
+
+Yes: if the mother sat under the lamp, the young inherit it.
+
+[gently] UV on her skin wouldn't reach the young, and timing alone shows nothing.
+
+[warm] Write your full argument for Tomás. [pause] Make a claim, give evidence, explain your reasoning, and answer at least one counterclaim.
+
+[warm] Fig is the mother. [pause] Her egg-making cells carry a second cell line, and that is the DNA the hatchlings inherited.
+
+[warm] Good evidence answers each counterclaim directly: [pause] the camera, the repeat runs, and the number of differences.
+
+[warm] Fig's eggs come from the cell line of her fused twin. [pause] The hatchlings are, genetically, her twin's young: her nieces and nephews.
+
+[warm] Both halves are filled in now: [pause] meiosis makes eggs and sperm, fertilisation joins them, and mitosis builds the body.
+
+[warm] Chimeras happen in other animals too, including people. [pause] Usually nobody knows, unless a DNA test gives a surprising answer, just like Fig's.
+
+[encouraging] You solved the mystery with evidence: [pause] DNA profiles, the variation lab, and how meiosis and mitosis work.
+
+[encouraging] One last step: [pause] the checkpoint.
+
+[curious] Why does a regrown tail have the same DNA as the rest of the newt?
+
+[curious] How many chromosomes does an egg get, compared with a body cell?
+
+[curious] Name three sources of new variation that can be passed on.
+
+[encouraging] Five questions about new situations. [pause] Work on your own: hints, worked steps and sentence starters are off.
+
+[encouraging] Your first answer counts. [pause] The last question asks you to make a claim; your teacher will read it.
+
+[warm] A frog's sperm-making cell has three pairs of chromosomes. [pause] Make one sperm.
+
+[pleased] One chromosome from each of the three pairs: [pause] half of the frog's six.
+
+[curious] Two sisters (not twins) have the same parents, but their DNA is different. [pause] Why?
+
+Each came from a different egg and sperm, each with its own shuffle.
+
+[pleased] Meiosis makes every egg and sperm different.
+
+The older sister's DNA changed as she grew up.
+
+[gently] Growing up uses mitosis, which copies DNA exactly.
+
+Their DNA is really the same; tests can't tell them apart.
+
+[gently] Siblings get different mixes; tests can tell them apart.
+
+Each got a different blend of their parents, like paint.
+
+[gently] Children get whole chromosomes, one from each pair, not a blend.
+
+[curious] Which of these changes could a lizard pass on to its young?
+
+A tail broken off by a cat.
+
+A copying error in a cell that makes eggs.
+
+A sunburned patch of skin.
+
+A new mix of chromosomes made in meiosis.
+
+[pleased] All sorted: [pause] only changes in egg- or sperm-making cells, and new mixes, reach the young.
+
+[curious] A chemical in a pond damages the DNA in a newt's sperm-making cells. [pause] Could the change appear in its young?
+
+Yes: sperm-making cells make the sperm that become the young.
+
+[pleased] A change in sperm-making cells can be carried into a sperm and then the young.
+
+No: changes caused by the environment are never inherited.
+
+[gently] The cause doesn't matter; where the change happens does.
+
+Only if the newt lives in the pond for a long time.
+
+[gently] Time in the pond doesn't decide it; whether the sperm carry the change does.
+
+Yes, and so will every change in its skin.
+
+[gently] Skin changes stay in the newt.
+
+[warm] Two brown rabbits have eight young. One is white, and no rabbit in the family has ever been white. [pause] Make a claim about where this new variation came from, and support it with evidence and reasoning.
+
+[warm] You explained where new, inheritable variation comes from: [pause] new mixes in meiosis, copying errors, and changes caused by the environment in egg- or sperm-making cells.
+
+[warm] And you know why a change has to be in those cells to be passed on.

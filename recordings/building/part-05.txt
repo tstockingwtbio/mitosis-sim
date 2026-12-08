@@ -1,0 +1,191 @@
+Nowhere: the test must be broken.
+
+[gently] Barty's matches came from the same test, and they worked perfectly.
+
+A surprising result means the test is wrong.
+
+[warm] Tomás thinks someone swapped the eggs. What do you think could explain the test? [pause] Write your best idea.
+
+[encouraging] I think the test says Fig is not the mother because blank.
+
+[warm] The evidence board is empty. [pause] Start with what you already know from Part A.
+
+[curious] What does mitosis make?
+
+[curious] Fig's cells have two pairs of chromosomes. [pause] Where did the two chromosomes of a pair come from?
+
+[curious] An X-shaped chromosome: [pause] how many DNA molecules does it hold?
+
+[curious] A tail cell and a skin cell from Fig: same DNA or different? [pause] Why?
+
+[encouraging] Every body cell has the same DNA, because mitosis copies it exactly. [pause] A hatchling gets half its DNA from each parent.
+
+[encouraging] So if Fig is the mother, Hatchling two should match her in every marker. It doesn't. [pause] Something in that reasoning has to give.
+
+[curious] How much of Hatchling two's DNA came from Barty?
+
+[curious] What does mitosis do to the number of chromosomes?
+
+[curious] What is a homologous pair?
+
+[warm] Watch one of Fig's egg-making cells. [pause] It copies its chromosomes, then divides twice, so each new cell gets one chromosome from every pair.
+
+[warm] Keep an eye on the counts: [pause] four chromosomes in the starting cell, two in each new cell.
+
+[warm] Make one egg from Fig's egg-making cell.
+
+[teacherly] Pair one has two versions: the one from Fig's mother (A, E) and the one from her father (a, e). An egg gets one of them. [pause] Pick either.
+
+[teacherly] Do the same for pair two: [pause] one of B or b.
+
+[teacherly] Check: one chromosome from each pair, two in all. [pause] That is half of Fig's four.
+
+[helpful] An egg gets one chromosome from every pair: [pause] not both, and not none.
+
+[helpful] Fig has two pairs, so an egg has two chromosomes.
+
+[pleased] One from each pair: two chromosomes. [pause] When this egg meets a sperm with two more, the hatchling has four.
+
+[gently] That is all of them: a full set. [pause] If eggs and sperm had full sets, the young would end up with twice as many chromosomes as their parents.
+
+Eggs and sperm get a full set of chromosomes, like body cells.
+
+[gently] This one has both chromosomes of a pair and is missing another pair. [pause] Every pair must send exactly one.
+
+An egg or sperm can get both chromosomes of a pair.
+
+[gently] One pair has no chromosome here. [pause] Every pair must send one, or the young would be missing those genes.
+
+An egg or sperm can leave out a whole pair.
+
+[warm] Make one sperm from Barty's sperm-making cell.
+
+[helpful] Same rule as for eggs: [pause] one chromosome from every pair.
+
+[pleased] A sperm with one chromosome from each pair: [pause] half of Barty's set.
+
+[warm] Which chromosome from each pair goes into an egg is down to chance. [pause] Here, the mother's pair one went with the father's pair two.
+
+[warm] Before they separate, partners swap matching sections. [pause] Look at pair one: each swapped tip has the other parent's paper and gene letter.
+
+[warm] Leaving crossing over aside, how many different eggs can Fig's cell make? [pause] Make every different one.
+
+[helpful] Change one choice at a time: [pause] keep pair one the same and switch pair two.
+
+[helpful] Pair one has two choices, and so does pair two.
+
+[pleased] Four different eggs: two choices for pair one times two choices for pair two. [pause] Every extra pair doubles the number.
+
+[gently] You already made that egg. [pause] Try a different mix.
+
+[warm] After crossing over in pair one, how many different versions of chromosome one can end up in Fig's eggs? ( [pause] (Before: A with E, and a with e.
+
+Two.
+
+[gently] Crossing over adds two new versions: [pause] A with e, and a with E.
+
+Crossing over makes brand-new genes (or makes nothing new).
+
+Four.
+
+[pleased] A with E, a with e, and the two swapped versions: [pause] A with e, and a with E.
+
+One.
+
+[gently] Meiosis doesn't copy one version into every egg; each egg gets one of several.
+
+Meiosis makes identical copies, like mitosis.
+
+Too many to count: it makes brand-new genes.
+
+[gently] Crossing over swaps sections between partners. [pause] It mixes genes that are already there.
+
+[warm] Real newts have about twelve pairs of chromosomes. Leaving crossing over aside, how many different eggs could one newt make? (two times two [pause] (two times two times two ...
+
+Twenty-four.
+
+[gently] Each pair doubles the number; it doesn't add two. [pause] Two multiplied by itself twelve times is four thousand ninety-six.
+
+Each new pair adds two combinations, instead of doubling them.
+
+Four thousand ninety-six.
+
+[pleased] Two choices for each of twelve pairs: [pause] four thousand ninety-six different eggs, before crossing over adds even more.
+
+Twelve.
+
+[gently] Each pair doesn't make its own kind of egg; every egg has one chromosome from every pair.
+
+Each pair of chromosomes makes its own kind of egg.
+
+[warm] An egg (two chromosomes) and a sperm (two) join into one cell with four: a full set again. [pause] In the hatchling, every chromosome from the egg counts as a mother's chromosome.
+
+[warm] Three siblings, three different eggs and sperm: [pause] same parents, different shuffle.
+
+[warm] A moth's egg-making cell has three pairs of chromosomes. [pause] Make one egg.
+
+[pleased] One from each of the three pairs: [pause] three chromosomes, half of the moth's six.
+
+[curious] Two kittens have the same mother and father but look different. [pause] Which is the best explanation?
+
+Each kitten blends its parents in a different amount, like mixing paint.
+
+[gently] Kittens don't get a blend; each gets a full set of chromosomes, one from each pair, from each parent.
+
+Children are a blend of their parents, like mixed paint.
+
+Each kitten came from a different egg and sperm, shuffled differently in meiosis.
+
+[pleased] Meiosis shuffles chromosomes and swaps sections, so every egg and sperm is different.
+
+They got the same chromosomes; food made them look different.
+
+[gently] Siblings don't get the same chromosomes; each egg and sperm carries a different mix.
+
+Children of the same parents get the same chromosomes.
+
+Meiosis copies the parents exactly, so one kitten must have different parents.
+
+[gently] Meiosis halves and shuffles; it doesn't copy. [pause] Different-looking siblings are normal.
+
+[warm] Meiosis halves the chromosomes and shuffles them, so every egg and sperm is one of a kind.
+
+[warm] That shuffle is the first source of new variation: [pause] new combinations of the parents' genes.
+
+[curious] How many chromosomes does one of Fig's eggs have?
+
+[curious] Give one reason why no two eggs are the same.
+
+[curious] What does a cell do to its chromosomes before it divides?
+
+[warm] Mitosis and meiosis start with the same cell. [pause] Predict two ways the new cells will be different.
+
+[encouraging] Mitosis makes blank. [pause] Meiosis makes blank.
+
+[warm] Step through both at once and read the counts under each side.
+
+[warm] Mitosis copies, then divides once. [pause] Meiosis copies, then divides twice, shuffling and swapping along the way.
+
+[curious] Sort each statement: [pause] is it true of mitosis, meiosis, or both?
+
+[helpful] Step through the animation again and read the counts under each side.
+
+[helpful] Only one of them swaps sections and halves the chromosomes. [pause] Both copy first.
+
+Makes two new cells.
+
+Makes four new cells.
+
+The new cells are identical to the parent cell.
+
+Each new cell gets one chromosome from every pair.
+
+The chromosomes are copied first.
+
+Meiosis skips copying the chromosomes.
+
+Partners swap sections of DNA.
+
+Mitosis also swaps sections between partners.
+
+Builds and repairs the body, like Fig's tail.

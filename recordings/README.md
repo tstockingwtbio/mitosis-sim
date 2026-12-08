@@ -12,6 +12,7 @@ Use the same voice and settings for everything.
 
 ## Where to save the downloads
 
+- Parts: `npm run audio:parts -- 6` splits whatever is still unrecorded into 6 scripts (`part-02.txt` to `part-07.txt`). Record each and save it as `takes/part-02.mp3` and so on, in any order. If a part stops early, the lines it missed go into `next-part.txt` once all the parts are in.
 - The whole script: save the first download as `building/takes/part-01.mp3`. ElevenLabs may stop partway; that's fine. After `npm run audio:split`, paste `building/next-part.txt` (exactly the lines still to record, starting with any line that was cut off) and save that download as `part-02.mp3`, and so on.
 - Batches: save each as `building/takes/batch-01.mp3`, `batch-02.mp3` and so on, matching the batch number.
 

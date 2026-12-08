@@ -1,0 +1,213 @@
+[warm] This slide comes from Fig's old tail. [pause] Sort every cell, then check.
+
+[curious] Almost every cell in the old tail is in interphase. [pause] Why?
+
+[helpful] Compare with the new tail tip: [pause] which one is still growing?
+
+The old tail has finished growing, so few cells are dividing.
+
+[pleased] Finished tissue does its job instead of growing, so most cells stay in interphase. [pause] The growing tip has more dividing cells.
+
+Cells in interphase are resting and not doing anything.
+
+[gently] Interphase cells are busy: [pause] they do their jobs, and they grow and copy their DNA when they are getting ready to divide.
+
+Interphase is very fast in old tissue.
+
+[gently] If interphase were fast, few cells would be caught in it. [pause] Almost all are.
+
+Old-tail cells have different DNA from new-tail cells.
+
+[gently] Every cell in Fig has the same DNA, made by mitosis.
+
+[warm] Onion root tips grow fast, like Fig's new tail. [pause] Count a slice of root tip the same way.
+
+[warm] Sort every cell in the onion root tip, then check.
+
+[pleased] Right. [pause] The same method works for any growing tissue.
+
+[encouraging] Three questions about the cell cycle. [pause] Show what you know on your own: hints are off.
+
+[curious] In a slice of a growing leaf, thirty of thirty-six cells are in interphase. [pause] What does this tell you?
+
+Interphase is the fastest phase.
+
+[gently] More cells in a phase means a longer phase, not a faster one.
+
+Most of these cells are resting and doing nothing.
+
+[gently] Interphase cells grow, work and copy their DNA.
+
+Cells spend most of their cycle in interphase.
+
+[pleased] Most cells are caught in interphase because it takes most of the cycle.
+
+The leaf cells cannot divide.
+
+[gently] Six cells are dividing, so the leaf cells can divide.
+
+[curious] In a slice of root tip, six of forty-eight cells are in metaphase. The cycle takes twenty-four hours. [pause] About how long is metaphase?
+
+Six hours.
+
+[gently] Six is the number of cells. [pause] Six divided by forty-eight is the share: one eighth.
+
+The number of cells is the same as the share of cells.
+
+Three hours.
+
+[pleased] Six divided by forty-eight equals one eighth, and one eighth of twenty-four hours is three hours.
+
+Twelve point five hours.
+
+[gently] Twelve point five is the percent. [pause] Hours are twelve point five percent of twenty-four, not of one hundred.
+
+The percent is the number of hours.
+
+Eight hours.
+
+[gently] Check the share: [pause] six divided by forty-eight is one eighth, so one eighth of twenty-four hours.
+
+The hours don't depend on the length of the cycle.
+
+[curious] On one slide, phase A has nine cells and phase B has two cells. [pause] Which phase lasts longer?
+
+Phase A.
+
+[pleased] More cells caught in a phase means cells spend longer in it.
+
+Phase B.
+
+[gently] Fewer cells means cells pass through quickly: [pause] phase B is shorter.
+
+They last the same time.
+
+[gently] Equal times would give about equal counts.
+
+You cannot tell from a slide.
+
+[gently] A slide is a snapshot of many cells at once, so the counts estimate the times.
+
+[warm] The cell cycle is continuous. [pause] Cells spend most of it in interphase, growing, working and copying their DNA; mitosis is the short part.
+
+[warm] Growing tissue has more dividing cells than finished tissue, and the share of cells in a phase estimates the share of time. [pause] Next: same DNA, different cells.
+
+[curious] In a slice of a growing tail tip, why are more cells dividing than in an old tail?
+
+[curious] After mitosis, how does the DNA in the two new cells compare with the parent?
+
+[curious] What is a gene?
+
+[curious] Name two kinds of tissue in Fig's tail.
+
+[warm] At the stump, cells divide by mitosis and make a lump of new cells. [pause] Every one of them has exactly the same chromosomes.
+
+[warm] Look at the count strip: same information as the parent. [pause] So how do some become bone and others skin?
+
+[warm] Here is one cell from the lump. Try to make it into a bone cell. [pause] Switch genes on and off, then check.
+
+[pleased] A bone cell: only the bone gene is switched on. [pause] The chromosomes did not change at all.
+
+[gently] No genes are switched on, so the cell is still undecided. [pause] Switch on the gene for the kind of cell you want.
+
+A cell with no tissue genes switched on is finished.
+
+[gently] That gene makes a different kind of cell. [pause] Every cell has all three genes: choose which one to switch on.
+
+A cell becomes a new type by gaining new genes.
+
+[gently] More than one gene is switched on, so the cell is mixed up. [pause] A finished cell uses only the genes for its own job.
+
+A cell switches on all of its genes.
+
+[warm] Every cell in Fig has every gene. [pause] A bone cell switches on the bone gene; a muscle cell, the muscle gene; a skin cell, the skin gene.
+
+[warm] Look at the chromosomes under each cell: they are identical. [pause] Only the switched-on gene (glowing) is different.
+
+[warm] Make this cell into a muscle cell.
+
+[teacherly] Find the muscle gene and switch it on.
+
+[teacherly] Make sure the other genes are switched off, then check.
+
+[helpful] Each kind of cell uses the gene for its own job.
+
+[helpful] Only one tissue gene should be on. [pause] Switching a gene does not add or remove any DNA.
+
+[pleased] A muscle cell: [pause] same chromosomes, with the muscle gene switched on.
+
+[warm] Make this cell into a skin cell, with Fig's orange colour.
+
+[pleased] A skin cell. [pause] Three cell types so far, all from the same chromosomes.
+
+[warm] Compare the DNA in one of Fig's skin cells and one of her bone cells.
+
+[helpful] Both cells came from the same lump, by mitosis.
+
+Different DNA: skin DNA and bone DNA.
+
+[gently] Mitosis copies the DNA exactly, so every cell has the same DNA.
+
+Each kind of tissue has its own DNA.
+
+The same DNA, with different genes switched on.
+
+[pleased] Same DNA in every cell; what differs is which genes are switched on.
+
+The skin cell lost its bone genes.
+
+[gently] The bone gene is still there in a skin cell, just switched off.
+
+Cells lose the genes they don't use.
+
+Each has half of Fig's DNA.
+
+[gently] Mitosis gives every cell a full set.
+
+[curious] Does a muscle cell in Fig's tail still have the skin gene?
+
+[helpful] Think about what mitosis copies.
+
+No, it was removed when the cell became muscle.
+
+[gently] Nothing is removed. [pause] The skin gene is still on the chromosome, switched off.
+
+Yes, but it is switched off.
+
+[pleased] Every cell keeps every gene. [pause] A muscle cell just doesn't use the skin gene.
+
+No, muscle cells have muscle DNA.
+
+[gently] All of Fig's cells have the same DNA.
+
+Only if the cell has a mutation.
+
+[gently] No mutation is needed: [pause] the gene is there in every cell.
+
+[warm] Mitosis made enough cells; switching genes on made them bone, muscle and skin. [pause] Step through the regrowth again.
+
+[curious] In the cold open, you predicted where Fig's body got the instructions to build a new tail. Read your prediction. [pause] What would you change or add now?
+
+[encouraging] Now I think the instructions came from blank, and the cells became different because blank.
+
+[encouraging] Three questions about how cells become different. [pause] Show what you know on your own: hints are off.
+
+[curious] A person's liver cell and nerve cell look and act very differently. [pause] Which is true about their genes?
+
+The liver cell has extra genes the nerve cell does not.
+
+[gently] Every cell has the same genes; none gets extra.
+
+They have completely different DNA.
+
+[gently] Cells in one body have the same DNA, made by mitosis.
+
+They have the same genes, but use different ones.
+
+[pleased] Same genes in both; each switches on the ones for its job.
+
+The nerve cell has no genes left.
+
+[gently] Every cell keeps all its genes.
+
+[warm] Make this cell into a skin cell.

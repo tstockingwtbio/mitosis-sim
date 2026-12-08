@@ -1,0 +1,205 @@
+Makes eggs and sperm.
+
+[pleased] All sorted. [pause] Mitosis copies; meiosis halves and shuffles; both start by copying.
+
+[curious] A cell with six chromosomes (three pairs) goes through meiosis. [pause] How many chromosomes are in each new cell?
+
+Six.
+
+[gently] That would be mitosis. [pause] Meiosis gives each new cell one chromosome from every pair.
+
+Three.
+
+[pleased] One from each of the three pairs: [pause] half the chromosomes.
+
+Twelve.
+
+[gently] Copying makes each chromosome an X, but it is still one chromosome. [pause] Then meiosis halves the number.
+
+Two.
+
+[gently] Each new cell needs one chromosome from every pair, and there are three pairs.
+
+[curious] A skin cell divides to heal a scrape. A cell in an ovary divides to make eggs. [pause] Which statement is true?
+
+Both make cells identical to the parent.
+
+[gently] Eggs are made by meiosis, which halves and shuffles.
+
+Both halve the number of chromosomes.
+
+[gently] Healing uses mitosis, which keeps the full set.
+
+The new skin cells are identical to the parent; the eggs all differ from each other.
+
+[pleased] Mitosis copies (skin); meiosis halves and shuffles (eggs).
+
+The new skin cells all differ; the eggs are identical.
+
+[gently] That is the wrong way round: [pause] mitosis makes identical cells, meiosis makes different ones.
+
+Mitosis makes cells that are all different.
+
+[warm] Look back at your prediction. In your own words: how is meiosis different from mitosis? [pause] Give two differences.
+
+[warm] Mitosis makes two cells identical to the parent: it builds and repairs the body. [pause] Meiosis makes four cells with half the chromosomes, all different: eggs or sperm.
+
+[warm] Both start by copying the chromosomes. [pause] What happens next is the difference.
+
+[curious] What does meiosis make?
+
+[curious] In the DNA test, which adult matched Hatchling two?
+
+[curious] Why do a bone cell and a skin cell from the same newt have the same DNA?
+
+[warm] Each tank shows one way new variation can appear. [pause] Watch where the change happens: in a body cell, or in a cell that makes eggs.
+
+[warm] Run all three tanks. [pause] For each one, find where the change happens and whether it reaches the hatchlings.
+
+[helpful] After each run, find the star: that is where the change happened. [pause] Then follow the arrows to the hatchlings.
+
+[warm] Tank one: meiosis shuffles chromosomes, so every egg is different. [pause] New mixes are passed on.
+
+[warm] Tank two: a copying error in an egg-making cell gave Hatchling five a white tail tip. [pause] Passed on.
+
+[warm] Tank three: UV light changed a patch of skin. Her young had normal skin. [pause] Not passed on.
+
+[pleased] All three tanks are in the evidence locker. [pause] Two kinds of change reached the young; one didn't.
+
+[warm] A change in a body cell, like skin, stays in that newt. [pause] It never reaches the eggs.
+
+[warm] A change in an egg-making or sperm-making cell can end up in the young. [pause] So can the new mixes that meiosis makes.
+
+[curious] Sort each change: [pause] can it be passed on to the young, or not?
+
+[helpful] Ask: [pause] is the change in a cell that makes eggs or sperm?
+
+[helpful] What caused the change doesn't matter. [pause] Where it happened does.
+
+A new mix of chromosomes in an egg (the shuffle).
+
+A copying error in a sperm-making cell.
+
+Changes caused by the environment can never be passed on.
+
+A patch of skin changed by UV light.
+
+Any change in the body gets passed on to the young.
+
+A copying error in a tail cell while the tail regrows.
+
+Strong legs from a newt that swims a lot.
+
+Traits a parent gains during life get passed on.
+
+UV damage to an egg-making cell.
+
+[pleased] All sorted. [pause] Only changes in egg- or sperm-making cells, and new mixes from meiosis, reach the young.
+
+[curious] A fisher gets a sun-damaged patch of skin after years outdoors. [pause] Will their children inherit the change?
+
+Yes: every change in the body is passed on.
+
+[gently] Only changes in cells that make eggs or sperm can be passed on.
+
+Yes, if the change lasts long enough.
+
+[gently] How long it lasts doesn't matter; skin cells never make eggs or sperm.
+
+No: skin cells don't make eggs or sperm.
+
+[pleased] The change is in skin cells, so it stays with the fisher.
+
+No: changes caused by the sun can never be inherited.
+
+[gently] Right answer, wrong reason. [pause] Sun damage to egg- or sperm-making cells could be inherited; here it hit skin.
+
+[curious] A mouse is born with curly fur, though both parents have straight fur and no relative has ever had curly fur. [pause] Which explanation is most likely?
+
+The mother's fur turned curly during her life and she passed it on.
+
+[gently] Changes during a parent's life aren't passed on unless they happen in egg- or sperm-making cells.
+
+Straight fur from two parents blended into curly fur.
+
+[gently] Traits don't blend like paint, and straight plus straight has no curly to blend.
+
+A copying error in an egg-making or sperm-making cell of one parent.
+
+[pleased] A new change in a cell that makes eggs or sperm can show up in the young.
+
+Sun damage to the father's skin cells.
+
+[gently] Skin cells don't make sperm, so their changes stay in the father.
+
+[warm] New variation that can be inherited comes from three places: [pause] new mixes made by meiosis, copying errors in egg- or sperm-making cells, and changes caused by the environment in those cells.
+
+[warm] A change only reaches the young if it is in the cells that make eggs or sperm.
+
+[curious] Which changes can be passed on to the young?
+
+[curious] In meiosis, what does each egg get?
+
+[curious] How exactly does mitosis copy DNA?
+
+[warm] Fig laid the eggs: the camera saw it. The test says she isn't the mother. [pause] Time to test more of Fig.
+
+[warm] Choose which parts of Fig to test. [pause] Test her egg cells and at least one other tissue.
+
+[helpful] Test the egg cells and at least one other part of Fig, then compare each new lane with Hatchling two.
+
+[pleased] Fig's body samples match each other but not Hatchling two. [pause] Her egg cells match Hatchling two in every marker.
+
+[warm] Tail clip: [pause] does not match Hatchling two (Ada ran it twice: same bands both times).
+
+[warm] Skin: the same bands as the tail clip. [pause] Does not match Hatchling two.
+
+[warm] Blood: the same bands as the tail clip. [pause] Does not match Hatchling two.
+
+[warm] Egg cells: [pause] a match for Hatchling two in every marker (run twice: same result).
+
+[curious] Which of Fig's samples could have come from the hatchlings' mother?
+
+The tail clip.
+
+[gently] The tail clip shares only one band with Hatchling two.
+
+Every cell in one body always has the same DNA.
+
+The blood.
+
+[gently] Blood has the same bands as the tail: no match.
+
+The egg cells.
+
+[pleased] The egg cells match Hatchling two in every marker.
+
+None: the eggs must have been swapped.
+
+[gently] Fig's own egg cells match. [pause] No swap is needed to explain it.
+
+The eggs must have come from another newt.
+
+[warm] Fig's body and Fig's egg cells have different DNA.
+
+[warm] Long before Fig hatched, two embryos fused into one. [pause] Each line of cells kept copying itself exactly, by mitosis.
+
+[warm] Line one built her tail, skin and blood. [pause] Line two built the cells that make her eggs, so only line two reaches the hatchlings.
+
+[curious] Why did the tail-clip test say Fig was not the mother?
+
+The DNA machine made a mistake.
+
+[gently] Ada ran the tail twice and got the same bands; skin and blood agree too.
+
+One mutation changed the hatchlings' DNA.
+
+[gently] One copying error changes one place; Hatchling two differs in five of six markers.
+
+One mutation can explain many differences at once.
+
+Her tail was built by a different cell line than her eggs.
+
+[pleased] The tail comes from line one; her eggs come from line two.
+
+Someone swapped the eggs.

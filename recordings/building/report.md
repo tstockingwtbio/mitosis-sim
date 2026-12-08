@@ -1,8 +1,8 @@
 # Recording report (building)
 
-Made by `npm run audio:split`. 130 lines were saved to public\audio\txt; 0 need checking; 602 are not in the take yet.
+Made by `npm run audio:split`. 130 lines would be saved to public\audio\txt; 0 need checking; 602 are not in the take yet.
 
-**Next:** paste `recordings/building/next-part.txt` (602 lines) into ElevenLabs and save the download as `takes/part-02.mp3`. It starts: "[pleased] Each new cell has one copy of every chromosome: [pause] the same information as "
+**Next:** record `part-02.txt`, `part-03.txt`, `part-04.txt`, `part-05.txt`, `part-06.txt`, `part-07.txt` and save each download as `takes/<same name>.mp3`. Lines a take misses or cuts off go into a new next-part.txt once those are done.
 
 
 
