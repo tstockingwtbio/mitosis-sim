@@ -134,6 +134,42 @@ export class App {
     await this.openBeat(beat.id, p.step[beat.id] ?? 0);
     // Paper grain is a nice-to-have: load it once the first screen is up.
     window.setTimeout(loadGrain, 300);
+    this.showStart();
+  }
+
+  /** Start screen: pick Part A (mitosis) or Part B (meiosis). Escape keeps the chapter already open. */
+  private showStart(): void {
+    const dialog = h('dialog', { class: 'start-dialog', 'aria-labelledby': 'start-title' }) as HTMLDialogElement;
+    const pick = (part: 'A' | 'B') =>
+      h(
+        'button',
+        {
+          class: 'btn start-pick',
+          type: 'button',
+          onclick: () => {
+            playSfx('SFX-01');
+            dialog.close();
+            void this.openPart(part);
+          },
+        },
+        h('span', { class: 'start-part' }, t(`ui.part.${part}`)),
+        h('span', { class: 'start-name' }, t(`start.${part}.name`)),
+        h('span', { class: 'start-sub' }, t(`start.${part}.sub`)),
+      );
+    dialog.append(h('h2', { id: 'start-title' }, t('app.title')), h('p', {}, t('start.prompt')), h('div', { class: 'start-picks' }, pick('A'), pick('B')));
+    dialog.addEventListener('close', () => dialog.remove());
+    document.body.appendChild(dialog);
+    dialog.showModal();
+  }
+
+  /** Open a part where this student left off in it (or at its first chapter). */
+  private async openPart(part: 'A' | 'B'): Promise<void> {
+    if ((this.beat?.part ?? 'A') === part) return;
+    const first = this.content.beats.find((b) => (b.part ?? 'A') === part && b.built);
+    if (!first) return;
+    const saved = progress().partBeat?.[part];
+    const target = this.content.beats.find((b) => b.id === saved && b.built) ?? first;
+    await this.openBeat(target.id, progress().step[target.id] ?? 0);
   }
 
   private relabel(): void {
@@ -162,13 +198,7 @@ export class App {
             type: 'button',
             'aria-pressed': String(part === p),
             disabled: !first,
-            onclick: () => {
-              if (part === p || !first) return;
-              // Back to where this student left off in that part.
-              const saved = progress().partBeat?.[p];
-              const target = this.content.beats.find((b) => b.id === saved && b.built) ?? first;
-              void this.openBeat(target.id, progress().step[target.id] ?? 0);
-            },
+            onclick: () => void this.openPart(p),
           },
           t(`ui.part.${p}`),
         );

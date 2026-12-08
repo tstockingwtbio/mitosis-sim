@@ -843,3 +843,14 @@ p.earlier { margin: 0; font-style: italic; white-space: pre-wrap; }
 
 /* A stage caption and the paper legend both sit at the top: caption on the start side, legend on the end side. */
 .stage .legend ~ .zoom-scale { inset-inline-end: auto; inset-inline-start: var(--pad); max-width: 58%; }
+
+/* ---------- Start screen: pick Part A or Part B ---------- */
+.start-dialog { border: var(--border) solid var(--ink); border-radius: 18px; background: var(--card); color: var(--ink); padding: 24px; width: min(720px, calc(100vw - 32px)); box-sizing: border-box; }
+.start-dialog::backdrop { background: rgba(43, 29, 20, 0.45); }
+.start-dialog h2 { margin: 0 0 4px; }
+.start-dialog p { margin: 0 0 16px; }
+.start-picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.start-pick { display: grid; gap: 4px; justify-items: start; text-align: start; padding: 16px 18px; border-radius: 14px; min-height: 120px; }
+.start-part { font-size: 0.85rem; font-weight: 700; }
+.start-name { font-size: 1.6rem; font-weight: 700; }
+.start-sub { font-size: 0.95rem; font-weight: 400; }

@@ -3039,5 +3039,10 @@
   "mis.b.opinion-as-evidence": "How someone acts or seems counts as evidence.",
   "mis.b.dna-from-nowhere": "Young animals make new DNA for themselves.",
   "mis.b.all-from-father": "All of a hatchling's DNA can come from one parent.",
-  "mis.b.band-near-match": "Bands that are close in height count as a match."
+  "mis.b.band-near-match": "Bands that are close in height count as a match.",
+  "start.prompt": "Which part are you working on?",
+  "start.A.name": "Mitosis",
+  "start.A.sub": "How Fig regrows her tail: copying cells to grow and repair",
+  "start.B.name": "Meiosis",
+  "start.B.sub": "The hatchling mystery: eggs, sperm and new variation"
 }
