@@ -489,10 +489,7 @@
   "B2-I3.fb.new": "[gently] Crossing over swaps sections between partners. [pause] It mixes genes that are already there.",
   "B2-I3gf.prompt": "[warm] Real newts have about twelve pairs of chromosomes. Leaving crossing over aside, how many different eggs could one newt make? (two times two [pause] (two times two times two ...",
   "B2-I3gf.opt.24": "Twenty-four.",
-  "B2-I3gf.fb.24": "[gently] Each pair doubles the number; it doesn't add two. [pause] Two multiplied by itself twelve times is four,ninety-six.",
   "mis.b.combos-add": "Each new pair adds two combinations, instead of doubling them.",
-  "B2-I3gf.opt.4096": "Four,ninety-six.",
-  "B2-I3gf.fb.4096": "[pleased] Two choices for each of twelve pairs: [pause] four,ninety-six different eggs, before crossing over adds even more.",
   "B2-I3gf.opt.12": "Twelve.",
   "B2-I3gf.fb.12": "[gently] Each pair doesn't make its own kind of egg; every egg has one chromosome from every pair.",
   "mis.b.one-egg-per-pair": "Each pair of chromosomes makes its own kind of egg.",
@@ -734,5 +731,8 @@
   "Bc-C4.fb.skin": "[gently] Skin changes stay in the newt.",
   "Bc-C5.prompt": "[warm] Two brown rabbits have eight young. One is white, and no rabbit in the family has ever been white. [pause] Make a claim about where this new variation came from, and support it with evidence and reasoning.",
   "Bcheck.end.body1": "[warm] You explained where new, inheritable variation comes from: [pause] new mixes in meiosis, copying errors, and changes caused by the environment in egg- or sperm-making cells.",
-  "Bcheck.end.body2": "[warm] And you know why a change has to be in those cells to be passed on."
+  "Bcheck.end.body2": "[warm] And you know why a change has to be in those cells to be passed on.",
+  "B2-I3gf.fb.24": "[gently] Each pair doubles the number; it doesn't add two. [pause] Two multiplied by itself twelve times is four thousand ninety-six.",
+  "B2-I3gf.opt.4096": "Four thousand ninety-six.",
+  "B2-I3gf.fb.4096": "[pleased] Two choices for each of twelve pairs: [pause] four thousand ninety-six different eggs, before crossing over adds even more."
 }

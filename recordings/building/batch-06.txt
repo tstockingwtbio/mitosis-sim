@@ -1,0 +1,53 @@
+[pleased] Each new cell gets one half of each X: [pause] six single chromosomes, six DNA molecules.
+
+Three chromosomes, six DNA molecules.
+
+[gently] Mitosis does not halve the chromosomes: [pause] every new cell gets one of each of the six.
+
+Six chromosomes, twelve DNA molecules.
+
+[gently] The X's are pulled apart, so the new cells get single halves, not whole X's.
+
+The new cells keep whole X-shaped chromosomes.
+
+Twelve chromosomes, twelve DNA molecules.
+
+[gently] An X is one chromosome, copied. [pause] Its halves are shared between the two cells.
+
+[warm] Mitosis copies every chromosome, then pulls the copies apart so each new cell gets one of each.
+
+[warm] The two new cells have the same DNA as each other and as the parent. [pause] Next: how long does each part of this take?
+
+[curious] What happens to every chromosome before a cell divides?
+
+[curious] After mitosis, how do the two new cells compare with the parent cell?
+
+[curious] What is a gene?
+
+[curious] What does the nucleus of a cell hold?
+
+[warm] A dividing cell goes round and round a cycle. [pause] The slices show how much of the cycle each part takes: interphase is most of it.
+
+[warm] The cycle is continuous: one part flows into the next. [pause] The five names are lines that scientists drew to talk about it; the cell does not stop between them.
+
+[warm] Each cell on the slide was caught at one moment of its cycle. [pause] If you count how many cells are in each part, you can work out how long each part takes.
+
+[warm] Watch the first three cells being sorted. [pause] The cards show what to look for.
+
+[teacherly] Cell one: a round, dark nucleus and no chromosomes you can see. [pause] That is interphase.
+
+[teacherly] Cell two: chromosomes lined up across the middle. [pause] That is metaphase.
+
+[teacherly] Cell three: two sets of chromosomes pulling apart. [pause] That is anaphase.
+
+[warm] Now you sort the six cells in rings. [pause] Choose a card, click the cells that match, then check.
+
+[helpful] Look for a nucleus first. A round, dark nucleus with no threads: interphase. [pause] A paler nucleus with threads: prophase.
+
+[helpful] No nucleus? [pause] Look at the chromosomes: one line in the middle is metaphase; two sets moving apart is anaphase; two new nuclei is telophase.
+
+[warm] Sort the rest of the slide on your own. [pause] Then check: your counts go into the next step.
+
+[teacherly] Example: [pause] if three of thirty-six cells are in metaphase, the share is three divided by thirty-six equals about eight percent.
+
+[teacherly] The share of cells is the share of time. [pause] Eight percent of twenty-four hours is zero point zero eight times twenty-four equals about two hours.

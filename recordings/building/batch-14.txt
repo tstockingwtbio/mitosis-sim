@@ -1,0 +1,63 @@
+[warm] Keep an eye on the counts: [pause] four chromosomes in the starting cell, two in each new cell.
+
+[warm] Make one egg from Fig's egg-making cell.
+
+[teacherly] Pair one has two versions: the one from Fig's mother (A, E) and the one from her father (a, e). An egg gets one of them. [pause] Pick either.
+
+[teacherly] Do the same for pair two: [pause] one of B or b.
+
+[teacherly] Check: one chromosome from each pair, two in all. [pause] That is half of Fig's four.
+
+[helpful] An egg gets one chromosome from every pair: [pause] not both, and not none.
+
+[helpful] Fig has two pairs, so an egg has two chromosomes.
+
+[pleased] One from each pair: two chromosomes. [pause] When this egg meets a sperm with two more, the hatchling has four.
+
+[gently] That is all of them: a full set. [pause] If eggs and sperm had full sets, the young would end up with twice as many chromosomes as their parents.
+
+Eggs and sperm get a full set of chromosomes, like body cells.
+
+[gently] This one has both chromosomes of a pair and is missing another pair. [pause] Every pair must send exactly one.
+
+An egg or sperm can get both chromosomes of a pair.
+
+[gently] One pair has no chromosome here. [pause] Every pair must send one, or the young would be missing those genes.
+
+An egg or sperm can leave out a whole pair.
+
+[warm] Make one sperm from Barty's sperm-making cell.
+
+[helpful] Same rule as for eggs: [pause] one chromosome from every pair.
+
+[pleased] A sperm with one chromosome from each pair: [pause] half of Barty's set.
+
+[warm] Which chromosome from each pair goes into an egg is down to chance. [pause] Here, the mother's pair one went with the father's pair two.
+
+[warm] Before they separate, partners swap matching sections. [pause] Look at pair one: each swapped tip has the other parent's paper and gene letter.
+
+[warm] Leaving crossing over aside, how many different eggs can Fig's cell make? [pause] Make every different one.
+
+[helpful] Change one choice at a time: [pause] keep pair one the same and switch pair two.
+
+[helpful] Pair one has two choices, and so does pair two.
+
+[pleased] Four different eggs: two choices for pair one times two choices for pair two. [pause] Every extra pair doubles the number.
+
+[gently] You already made that egg. [pause] Try a different mix.
+
+[warm] After crossing over in pair one, how many different versions of chromosome one can end up in Fig's eggs? ( [pause] (Before: A with E, and a with e.
+
+Two.
+
+[gently] Crossing over adds two new versions: [pause] A with e, and a with E.
+
+Crossing over makes brand-new genes (or makes nothing new).
+
+Four.
+
+[pleased] A with E, a with e, and the two swapped versions: [pause] A with e, and a with E.
+
+One.
+
+[gently] Meiosis doesn't copy one version into every egg; each egg gets one of several.

@@ -507,10 +507,10 @@ Building lines are written for ElevenLabs v3 with direction tags (from scripts/r
 | **needed** | `mm_txt_B2-I3-fb-new_en_building.mp3` | [gently] Crossing over swaps sections between partners. [pause] It mixes genes that are already there. | B2 · B2-s07 (B2-I3) choice feedback |
 | **needed** | `mm_txt_B2-I3gf-prompt_en_building.mp3` | [warm] Real newts have about twelve pairs of chromosomes. Leaving crossing over aside, how many different eggs could one newt make? (two times two [pause] (two times two times two ... | B2 · B2-s07 (B2-I3gf, Go further) |
 | **needed** | `mm_txt_B2-I3gf-opt-24_en_building.mp3` | Twenty-four. | B2 · B2-s07 (B2-I3gf, Go further) choice |
-| **needed** | `mm_txt_B2-I3gf-fb-24_en_building.mp3` | [gently] Each pair doubles the number; it doesn't add two. [pause] Two multiplied by itself twelve times is four,ninety-six. | B2 · B2-s07 (B2-I3gf, Go further) choice feedback |
+| **needed** | `mm_txt_B2-I3gf-fb-24_en_building.mp3` | [gently] Each pair doubles the number; it doesn't add two. [pause] Two multiplied by itself twelve times is four thousand ninety-six. | B2 · B2-s07 (B2-I3gf, Go further) choice feedback |
 | **needed** | `mm_txt_mis-b-combos-add_en_building.mp3` | Each new pair adds two combinations, instead of doubling them. | B2 · B2-s07 (B2-I3gf, Go further) mix-up |
-| **needed** | `mm_txt_B2-I3gf-opt-4096_en_building.mp3` | Four,ninety-six. | B2 · B2-s07 (B2-I3gf, Go further) choice |
-| **needed** | `mm_txt_B2-I3gf-fb-4096_en_building.mp3` | [pleased] Two choices for each of twelve pairs: [pause] four,ninety-six different eggs, before crossing over adds even more. | B2 · B2-s07 (B2-I3gf, Go further) choice feedback |
+| **needed** | `mm_txt_B2-I3gf-opt-4096_en_building.mp3` | Four thousand ninety-six. | B2 · B2-s07 (B2-I3gf, Go further) choice |
+| **needed** | `mm_txt_B2-I3gf-fb-4096_en_building.mp3` | [pleased] Two choices for each of twelve pairs: [pause] four thousand ninety-six different eggs, before crossing over adds even more. | B2 · B2-s07 (B2-I3gf, Go further) choice feedback |
 | **needed** | `mm_txt_B2-I3gf-opt-12_en_building.mp3` | Twelve. | B2 · B2-s07 (B2-I3gf, Go further) choice |
 | **needed** | `mm_txt_B2-I3gf-fb-12_en_building.mp3` | [gently] Each pair doesn't make its own kind of egg; every egg has one chromosome from every pair. | B2 · B2-s07 (B2-I3gf, Go further) choice feedback |
 | **needed** | `mm_txt_mis-b-one-egg-per-pair_en_building.mp3` | Each pair of chromosomes makes its own kind of egg. | B2 · B2-s07 (B2-I3gf, Go further) mix-up |

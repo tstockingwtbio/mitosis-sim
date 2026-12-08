@@ -1,0 +1,63 @@
+Root cells lost their leaf genes.
+
+[gently] Root cells keep every gene; the leaf genes are switched off.
+
+Roots and leaves have different DNA.
+
+[gently] A plant's cells all have the same DNA, made by mitosis.
+
+They have the same genes, but different genes are switched on.
+
+[pleased] Same genes everywhere; root and leaf cells switch on different ones.
+
+Sunlight adds new genes to the leaves.
+
+[gently] Light does not add genes; leaf cells use genes they already have.
+
+[curious] Two skin slides: slide X, from a healing wound, has fourteen of thirty-six cells dividing; slide Y, from healthy skin, has two of thirty-six. [pause] Which came from the part that is growing faster?
+
+Slide X.
+
+[pleased] More dividing cells means more mitosis, so faster growth: [pause] healing tissue.
+
+Slide Y.
+
+[gently] Fewer dividing cells means slower growth.
+
+Both are growing at the same rate.
+
+[gently] The counts are very different, so the growth is too.
+
+Neither; skin cells only rest.
+
+[gently] Skin cells divide all the time to replace old ones, faster in a wound.
+
+[warm] In your own words: how can a body rebuild a lost part, like Fig's tail? [pause] Use the words mitosis, DNA and genes.
+
+[warm] You used a model of chromosomes, mitosis and gene switches to explain how a body grows and repairs itself.
+
+[warm] Models leave things out; knowing what they leave out is part of using them well.
+
+[warm] Mitosis builds and repairs Fig, and every cell it makes has the same DNA. [pause] The life cycle shows where that happens.
+
+[warm] The grey half (making eggs and sperm, and fertilisation) is Part B. [pause] Something about it is going to surprise everyone.
+
+[warm] Every cell in Fig's body has the same DNA: [pause] mitosis copies it faithfully, and genes switched on or off make bone, muscle and skin.
+
+[warm] Hold that thought. [pause] In Part B, a DNA test says Fig is not the mother of her own hatchlings.
+
+[warm] Breeding season at Mossbank. [pause] Six hatchlings, one routine DNA test, and a result nobody expected.
+
+[warm] Barty and Fig are the only adults in the breeding tank.
+
+[warm] A DNA profile shows bands. [pause] A parent and a young newt share one band in every marker, because the young newt got half its DNA from each parent.
+
+[warm] Mark every band in Hatchling two's lane that matches a band in Barty's lane.
+
+[teacherly] Find Hatchling two's lane and Barty's lane. [pause] Each lane has two bands in every marker.
+
+[teacherly] Look at marker one. [pause] Hatchling two's lower band sits at the same height as one of Barty's bands: that band matches.
+
+[teacherly] Do the same for every marker. [pause] A father matches once in each marker.
+
+[helpful] Go one marker at a time. [pause] Is either of Hatchling two's bands at the same height as a Barty band?

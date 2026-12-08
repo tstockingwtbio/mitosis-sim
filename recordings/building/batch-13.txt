@@ -1,0 +1,65 @@
+[helpful] There is exactly one match in every marker: [pause] six in all.
+
+[pleased] One band from Barty in every marker. [pause] Half of Hatchling two's DNA came from him: Barty is the father.
+
+[gently] Some matching bands aren't marked yet. [pause] Check each marker again.
+
+[gently] A marked band doesn't match. [pause] A band only matches if it sits at exactly the same height, in the same marker.
+
+Bands that are close in height count as a match.
+
+[warm] Now mark every band in Hatchling two's lane that matches Fig's tail clip.
+
+[helpful] Compare Hatchling two with Fig's tail clip, one marker at a time.
+
+[pleased] Only one band matches, in marker three. [pause] A mother should match once in every marker, so this test says Fig is not the mother.
+
+[curious] Five of Hatchling two's bands match neither Barty nor Fig's tail clip. [pause] Where must those bands have come from?
+
+From the hatchling's mother, whoever she is.
+
+[pleased] Every hatchling gets half its DNA from its mother. [pause] Those bands are the mother's half.
+
+The hatchling made new DNA for itself.
+
+[gently] Young animals don't make new DNA; they get it all from their parents.
+
+Young animals make new DNA for themselves.
+
+From Barty, but they changed on the way.
+
+[gently] Barty's half already matched, one band per marker. [pause] These are the other half.
+
+All of a hatchling's DNA can come from one parent.
+
+Nowhere: the test must be broken.
+
+[gently] Barty's matches came from the same test, and they worked perfectly.
+
+A surprising result means the test is wrong.
+
+[warm] Tomás thinks someone swapped the eggs. What do you think could explain the test? [pause] Write your best idea.
+
+[encouraging] I think the test says Fig is not the mother because blank.
+
+[warm] The evidence board is empty. [pause] Start with what you already know from Part A.
+
+[curious] What does mitosis make?
+
+[curious] Fig's cells have two pairs of chromosomes. [pause] Where did the two chromosomes of a pair come from?
+
+[curious] An X-shaped chromosome: [pause] how many DNA molecules does it hold?
+
+[curious] A tail cell and a skin cell from Fig: same DNA or different? [pause] Why?
+
+[encouraging] Every body cell has the same DNA, because mitosis copies it exactly. [pause] A hatchling gets half its DNA from each parent.
+
+[encouraging] So if Fig is the mother, Hatchling two should match her in every marker. It doesn't. [pause] Something in that reasoning has to give.
+
+[curious] How much of Hatchling two's DNA came from Barty?
+
+[curious] What does mitosis do to the number of chromosomes?
+
+[curious] What is a homologous pair?
+
+[warm] Watch one of Fig's egg-making cells. [pause] It copies its chromosomes, then divides twice, so each new cell gets one chromosome from every pair.

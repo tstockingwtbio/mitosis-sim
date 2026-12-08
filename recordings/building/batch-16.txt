@@ -1,0 +1,81 @@
+[warm] Mitosis and meiosis start with the same cell. [pause] Predict two ways the new cells will be different.
+
+[encouraging] Mitosis makes blank. [pause] Meiosis makes blank.
+
+[warm] Step through both at once and read the counts under each side.
+
+[warm] Mitosis copies, then divides once. [pause] Meiosis copies, then divides twice, shuffling and swapping along the way.
+
+[curious] Sort each statement: [pause] is it true of mitosis, meiosis, or both?
+
+[helpful] Step through the animation again and read the counts under each side.
+
+[helpful] Only one of them swaps sections and halves the chromosomes. [pause] Both copy first.
+
+Makes two new cells.
+
+Makes four new cells.
+
+The new cells are identical to the parent cell.
+
+Each new cell gets one chromosome from every pair.
+
+The chromosomes are copied first.
+
+Meiosis skips copying the chromosomes.
+
+Partners swap sections of DNA.
+
+Mitosis also swaps sections between partners.
+
+Builds and repairs the body, like Fig's tail.
+
+Makes eggs and sperm.
+
+[pleased] All sorted. [pause] Mitosis copies; meiosis halves and shuffles; both start by copying.
+
+[curious] A cell with six chromosomes (three pairs) goes through meiosis. [pause] How many chromosomes are in each new cell?
+
+Six.
+
+[gently] That would be mitosis. [pause] Meiosis gives each new cell one chromosome from every pair.
+
+Three.
+
+[pleased] One from each of the three pairs: [pause] half the chromosomes.
+
+Twelve.
+
+[gently] Copying makes each chromosome an X, but it is still one chromosome. [pause] Then meiosis halves the number.
+
+Two.
+
+[gently] Each new cell needs one chromosome from every pair, and there are three pairs.
+
+[curious] A skin cell divides to heal a scrape. A cell in an ovary divides to make eggs. [pause] Which statement is true?
+
+Both make cells identical to the parent.
+
+[gently] Eggs are made by meiosis, which halves and shuffles.
+
+Both halve the number of chromosomes.
+
+[gently] Healing uses mitosis, which keeps the full set.
+
+The new skin cells are identical to the parent; the eggs all differ from each other.
+
+[pleased] Mitosis copies (skin); meiosis halves and shuffles (eggs).
+
+The new skin cells all differ; the eggs are identical.
+
+[gently] That is the wrong way round: [pause] mitosis makes identical cells, meiosis makes different ones.
+
+Mitosis makes cells that are all different.
+
+[warm] Look back at your prediction. In your own words: how is meiosis different from mitosis? [pause] Give two differences.
+
+[warm] Mitosis makes two cells identical to the parent: it builds and repairs the body. [pause] Meiosis makes four cells with half the chromosomes, all different: eggs or sperm.
+
+[warm] Both start by copying the chromosomes. [pause] What happens next is the difference.
+
+[curious] What does meiosis make?

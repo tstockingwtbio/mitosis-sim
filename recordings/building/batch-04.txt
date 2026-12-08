@@ -1,0 +1,51 @@
+An X is one chromosome, copied: one chromosome, two DNA molecules. [pause] [curious] Next: how does one cell become two?
+
+[curious] How many DNA molecules are in one X-shaped chromosome?
+
+[curious] Where do the two chromosomes in a pair come from?
+
+[curious] What is a gene?
+
+[curious] Name one reason a living thing needs to make new cells.
+
+[warm] Fig's tail grows back because cells divide: one cell becomes two. [pause] Each new cell needs exactly what the parent cell had.
+
+[warm] Next, try it your way. You can copy the chromosomes first, or not. [pause] Mistakes are fine: you will see what happens.
+
+[warm] Give each new cell everything the parent cell had. Select a chromosome, then a new cell. [pause] When the parent cell is empty, divide it.
+
+[pleased] Both new cells match the parent. How did you get there? [pause] Next, watch how real cells do it.
+
+[gently] A new cell is missing a chromosome. [pause] Without copying first, there is only one of each chromosome to share, so one cell has to go without.
+
+A cell can divide without copying first.
+
+[gently] A new cell has an extra chromosome, and the other is missing it. [pause] Both halves of one X went to the same cell: send one half to each.
+
+Both halves of an X can go to the same new cell.
+
+[gently] The new cells don't match the parent: some chromosomes are doubled and some are missing. [pause] Each new cell needs one copy of every chromosome.
+
+One new cell gets the mother's chromosomes and the other gets the father's.
+
+[warm] Step through and watch the count strip. [pause] First, every chromosome is copied: each one becomes an X, with two identical halves.
+
+[warm] Then the X's line up, and fibres pull the two halves of every X to opposite ends. [pause] One half of each X goes to each new cell.
+
+[warm] That is why the copy comes first: without it, there would be only one of each chromosome to share. [pause] This whole process is called mitosis.
+
+[warm] Now divide this cell the way real cells do. [pause] Copy first, then send one half of each X to each new cell.
+
+[teacherly] Press "Copy the chromosomes". [pause] Every chromosome becomes an X.
+
+[teacherly] Select an X and put it in new cell one: [pause] one half goes there, and the other half stays to be placed.
+
+[teacherly] Put that other half in new cell two. [pause] Do the same for every X, then divide.
+
+[helpful] Copy before you divide: [pause] each new cell needs its own copy of every chromosome.
+
+[helpful] Each X gives one half to each new cell. [pause] Never send both halves to the same cell.
+
+[pleased] Each new cell has one copy of every chromosome: [pause] the same information as the parent.
+
+[warm] This cell is from a different animal, with three pairs. [pause] Divide it so both new cells match the parent.

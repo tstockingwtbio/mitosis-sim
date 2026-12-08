@@ -1,0 +1,83 @@
+[gently] The bone gene is still there in a skin cell, just switched off.
+
+Cells lose the genes they don't use.
+
+Each has half of Fig's DNA.
+
+[gently] Mitosis gives every cell a full set.
+
+[curious] Does a muscle cell in Fig's tail still have the skin gene?
+
+[helpful] Think about what mitosis copies.
+
+No, it was removed when the cell became muscle.
+
+[gently] Nothing is removed. [pause] The skin gene is still on the chromosome, switched off.
+
+Yes, but it is switched off.
+
+[pleased] Every cell keeps every gene. [pause] A muscle cell just doesn't use the skin gene.
+
+No, muscle cells have muscle DNA.
+
+[gently] All of Fig's cells have the same DNA.
+
+Only if the cell has a mutation.
+
+[gently] No mutation is needed: [pause] the gene is there in every cell.
+
+[warm] Mitosis made enough cells; switching genes on made them bone, muscle and skin. [pause] Step through the regrowth again.
+
+[curious] In the cold open, you predicted where Fig's body got the instructions to build a new tail. Read your prediction. [pause] What would you change or add now?
+
+[encouraging] Now I think the instructions came from blank, and the cells became different because blank.
+
+[encouraging] Three questions about how cells become different. [pause] Show what you know on your own: hints are off.
+
+[curious] A person's liver cell and nerve cell look and act very differently. [pause] Which is true about their genes?
+
+The liver cell has extra genes the nerve cell does not.
+
+[gently] Every cell has the same genes; none gets extra.
+
+They have completely different DNA.
+
+[gently] Cells in one body have the same DNA, made by mitosis.
+
+They have the same genes, but use different ones.
+
+[pleased] Same genes in both; each switches on the ones for its job.
+
+The nerve cell has no genes left.
+
+[gently] Every cell keeps all its genes.
+
+[warm] Make this cell into a skin cell.
+
+[pleased] Skin gene on, the others off.
+
+[curious] Why is a muscle cell not a skin cell?
+
+It has the muscle gene switched on and the skin gene switched off.
+
+[pleased] Same genes, different ones switched on.
+
+A mutation turned its skin gene into a muscle gene.
+
+[gently] No mutation is needed: [pause] both genes are in every cell.
+
+It has fewer chromosomes than a skin cell.
+
+[gently] Mitosis gives every cell the same chromosomes.
+
+It came from a different parent cell with different DNA.
+
+[gently] All the cells came from the same lump, with the same DNA.
+
+[warm] Every cell has the same DNA, copied by mitosis. [pause] Cells become bone, muscle or skin by switching on different genes.
+
+[warm] That is how Fig rebuilt her tail. [pause] Next: where this model is wrong.
+
+[curious] An X-shaped chromosome: [pause] how many chromosomes, and how many DNA molecules?
+
+[curious] What does mitosis make?

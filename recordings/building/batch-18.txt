@@ -1,0 +1,69 @@
+[curious] A mouse is born with curly fur, though both parents have straight fur and no relative has ever had curly fur. [pause] Which explanation is most likely?
+
+The mother's fur turned curly during her life and she passed it on.
+
+[gently] Changes during a parent's life aren't passed on unless they happen in egg- or sperm-making cells.
+
+Straight fur from two parents blended into curly fur.
+
+[gently] Traits don't blend like paint, and straight plus straight has no curly to blend.
+
+A copying error in an egg-making or sperm-making cell of one parent.
+
+[pleased] A new change in a cell that makes eggs or sperm can show up in the young.
+
+Sun damage to the father's skin cells.
+
+[gently] Skin cells don't make sperm, so their changes stay in the father.
+
+[warm] New variation that can be inherited comes from three places: [pause] new mixes made by meiosis, copying errors in egg- or sperm-making cells, and changes caused by the environment in those cells.
+
+[warm] A change only reaches the young if it is in the cells that make eggs or sperm.
+
+[curious] Which changes can be passed on to the young?
+
+[curious] In meiosis, what does each egg get?
+
+[curious] How exactly does mitosis copy DNA?
+
+[warm] Fig laid the eggs: the camera saw it. The test says she isn't the mother. [pause] Time to test more of Fig.
+
+[warm] Choose which parts of Fig to test. [pause] Test her egg cells and at least one other tissue.
+
+[helpful] Test the egg cells and at least one other part of Fig, then compare each new lane with Hatchling two.
+
+[pleased] Fig's body samples match each other but not Hatchling two. [pause] Her egg cells match Hatchling two in every marker.
+
+[warm] Tail clip: [pause] does not match Hatchling two (Ada ran it twice: same bands both times).
+
+[warm] Skin: the same bands as the tail clip. [pause] Does not match Hatchling two.
+
+[warm] Blood: the same bands as the tail clip. [pause] Does not match Hatchling two.
+
+[warm] Egg cells: [pause] a match for Hatchling two in every marker (run twice: same result).
+
+[curious] Which of Fig's samples could have come from the hatchlings' mother?
+
+The tail clip.
+
+[gently] The tail clip shares only one band with Hatchling two.
+
+Every cell in one body always has the same DNA.
+
+The blood.
+
+[gently] Blood has the same bands as the tail: no match.
+
+The egg cells.
+
+[pleased] The egg cells match Hatchling two in every marker.
+
+None: the eggs must have been swapped.
+
+[gently] Fig's own egg cells match. [pause] No swap is needed to explain it.
+
+The eggs must have come from another newt.
+
+[warm] Fig's body and Fig's egg cells have different DNA.
+
+[warm] Long before Fig hatched, two embryos fused into one. [pause] Each line of cells kept copying itself exactly, by mitosis.

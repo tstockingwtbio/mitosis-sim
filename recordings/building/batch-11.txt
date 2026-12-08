@@ -1,0 +1,77 @@
+[curious] Why do most cells on a slide look like they are in interphase?
+
+[curious] How can a bone cell and a skin cell have the same DNA but be different?
+
+[warm] Every model leaves things out. [pause] The card shows what ours simplifies, and what is really true.
+
+[warm] Leaving things out is what makes a model useful: it shows the main idea clearly. [pause] The trick is knowing what was left out.
+
+[curious] Which is a real way our model newt is different from a real newt?
+
+[helpful] Look at the first row of the card.
+
+Real newts have many more chromosomes.
+
+[pleased] Our newt has four to keep the counting simple; real newts have many more.
+
+Real cells divide without copying.
+
+[gently] Real cells copy their chromosomes before mitosis too; the model got that part right.
+
+Real chromosomes are labelled M and P.
+
+[gently] The labels are a model trick. [pause] Real chromosomes are not coloured or labelled.
+
+Real chromosomes come labelled and coloured.
+
+Real mitosis halves the chromosomes.
+
+[gently] Real mitosis keeps the full set, just like the model.
+
+[curious] "Share of cells equals share of time" only works if which is true?
+
+[helpful] Look at the timing row of the card.
+
+Every phase takes the same time.
+
+[gently] If phases took the same time, the counts would be equal; the method is for when they differ.
+
+Cells divide at random, independent times.
+
+[pleased] If cells were in step with each other, a slide would catch them all in one phase.
+
+Phases with more cells are faster.
+
+[gently] More cells means a longer phase, not a faster one.
+
+Cells rest during interphase.
+
+[gently] Interphase cells are busy, and that is not what makes the method work.
+
+[encouraging] Five questions about new situations. [pause] Show what you know on your own: hints, worked steps and sentence starters are off.
+
+[encouraging] Your first answer counts. [pause] The last question asks you to explain in your own words; your teacher will read it.
+
+[warm] This cell comes from a sea star's arm, which is regrowing. [pause] Divide it so both new cells match the parent.
+
+[pleased] Both new cells match the parent.
+
+[curious] You cut your finger. New skin cells fill the cut. [pause] How does their DNA compare with the skin cells next to the cut?
+
+They have half as much DNA.
+
+[gently] Mitosis gives each new cell a full set.
+
+The same DNA as the cells next to them.
+
+[pleased] The new cells were made by mitosis, so they have the same DNA.
+
+New genes for healing were added.
+
+[gently] No genes are added; healing uses the genes every cell already has.
+
+They copy DNA from the blood.
+
+[gently] Each new cell gets its DNA by mitosis from the cell that divided.
+
+[curious] A plant's root cells and leaf cells look very different. [pause] Which is the best explanation?

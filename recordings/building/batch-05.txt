@@ -1,0 +1,73 @@
+[pleased] Six chromosomes in each new cell, one copy of each, just like the parent.
+
+[curious] A human skin cell has forty-six chromosomes. It divides by mitosis. [pause] What do the two new cells have?
+
+[helpful] Mitosis gives each new cell the same information as the parent.
+
+Twenty-three chromosomes each.
+
+[gently] Halving happens when eggs and sperm are made, not in mitosis. [pause] Mitosis keeps the full set.
+
+Mitosis halves the number of chromosomes.
+
+Ninety-two chromosomes each.
+
+[gently] The copy is shared between the two cells, so the number does not double.
+
+Forty-six chromosomes each, the same as the parent.
+
+[pleased] Mitosis copies all forty-six, then shares them: [pause] each new cell gets the full set.
+
+Forty-six chromosomes each, but different genes.
+
+[gently] Each half of an X is an exact copy, so both cells carry the same genes.
+
+The two new cells get different genes.
+
+[curious] A cell divides. One new cell gets three chromosomes; the other gets five. The parent had four. [pause] What went wrong?
+
+[helpful] Three + five equals eight: the cell did copy. [pause] Where did the halves of the X's go?
+
+The cell forgot to copy its chromosomes.
+
+[gently] Without copying there would be only four chromosomes to share, not eight.
+
+Both halves of one X went into the same cell.
+
+[pleased] One X sent both halves to one cell: [pause] that cell got an extra, and the other is missing one.
+
+The cell copied one chromosome twice.
+
+[gently] Then there would be nine halves, not eight. [pause] The count is right; the sharing went wrong.
+
+Nothing; new cells are often different.
+
+[gently] Mitosis makes two cells that match the parent. [pause] A cell missing a chromosome has a problem.
+
+[encouraging] Three questions about cells dividing. [pause] Show what you know on your own: hints and worked steps are off.
+
+[warm] Divide this cell from a different animal so both new cells match the parent.
+
+[pleased] Both new cells match the parent.
+
+[curious] After mitosis, how does the DNA in each new cell compare with the parent cell's DNA?
+
+Each new cell has half of the parent's DNA.
+
+[gently] Mitosis copies first, so each cell gets a full set.
+
+The two new cells have different genes.
+
+[gently] The two halves of each X are exact copies, so both cells get the same genes.
+
+Each new cell has twice as many chromosomes.
+
+[gently] The copies are shared out, one half to each cell, so the number stays the same.
+
+Each new cell has the same DNA as the parent.
+
+[pleased] Same DNA, same chromosomes: [pause] two identical copies of the parent cell.
+
+[curious] Before dividing, a cell has six chromosomes, and each one is an X. [pause] After mitosis, what does each new cell have?
+
+Six chromosomes, six DNA molecules.

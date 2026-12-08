@@ -1,0 +1,87 @@
+[pleased] Four chromosomes and eight DNA molecules, [pause] however they're turned.
+
+[curious] A cell has twelve DNA molecules, and every chromosome in it is an X. [pause] How many chromosomes does it have?
+
+Twelve.
+
+[gently] Twelve is the number of DNA molecules. Each X holds two of them, [pause] so there are fewer chromosomes than that.
+
+Six.
+
+[pleased] Twelve DNA molecules, divided by two per X, [pause] makes six chromosomes.
+
+Three.
+
+[gently] Three is the number of pairs. [pause] Each pair is two chromosomes.
+
+Twenty-four.
+
+[gently] Copying doubles the DNA, not the chromosomes. [pause] Divide by two instead.
+
+Copying doubles the number of chromosomes.
+
+These chromosomes have been copied. [pause] Match each one with its partner.
+
+[pleased] Matched. Copied or not, partners have the same genes, [pause] and come from different parents.
+
+[curious] Which of these is a gene?
+
+[helpful] Think back to the zoom: chromosome, [pause] then gene, [pause] then DNA.
+
+A whole chromosome.
+
+[gently] A chromosome holds many genes. [pause] A gene is only one section of it.
+
+A gene is a whole chromosome.
+
+One half of an X.
+
+[gently] Each half of an X is a whole DNA molecule, [pause] with many genes on it.
+
+A gene is one half of an X.
+
+A section of a chromosome.
+
+[pleased] A gene is a section of a chromosome, [pause] like one recipe in a cookbook.
+
+A type of cell.
+
+[gently] Cells hold chromosomes, [pause] and genes are sections of chromosomes.
+
+A gene is a kind of cell.
+
+[encouraging] Three questions about cells from a different animal. [pause] Show what you know on your own: hints and worked steps are off.
+
+This cell comes from a different animal. [pause] Count its chromosomes and DNA molecules.
+
+[pleased] Six chromosomes, [pause] twelve DNA molecules.
+
+[calm] Saved. Your first answer counts for the checkpoint.
+
+Match the chromosomes from this animal into pairs.
+
+[pleased] All three pairs matched.
+
+[curious] What is true about the two chromosomes in a pair?
+
+They are exact copies of each other.
+
+[gently] Exact copies are the two halves of an X. Partners come from two parents, [pause] so their versions can differ.
+
+The two chromosomes in a pair are exact copies.
+
+Both of them come from the mother.
+
+[gently] One partner comes from the mother, [pause] and one from the father.
+
+They carry completely different genes.
+
+[gently] Partners carry the same genes, [pause] in the same places.
+
+Partners carry different genes.
+
+They carry the same genes, but versions can differ.
+
+[pleased] Same genes, and the versions can differ, [pause] like capital A and small a.
+
+[warm] Genes are sections of chromosomes. [pause] Chromosomes come in pairs, one from each parent.

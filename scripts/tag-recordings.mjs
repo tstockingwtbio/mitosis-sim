@@ -86,11 +86,13 @@ const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 
 function words(n) {
   if (n < 20) return ONES[n];
   if (n < 100) return TENS[Math.floor(n / 10)] + (n % 10 ? `-${ONES[n % 10]}` : '');
-  if (n === 100) return 'one hundred';
+  if (n < 1000) return `${ONES[Math.floor(n / 100)]} hundred${n % 100 ? ` ${words(n % 100)}` : ''}`;
+  if (n < 1e6) return `${words(Math.floor(n / 1000))} thousand${n % 1000 ? ` ${words(n % 1000)}` : ''}`;
   return String(n);
 }
 function numberWords(s) {
   return s
+    .replace(/\b(\d{1,3}),(\d{3})\b/g, (_, a, b) => words(Number(a) * 1000 + Number(b)))
     .replace(/(\d+)\.(\d+)/g, (_, a, b) => `${words(Number(a))} point ${b.split('').map((d) => ONES[Number(d)]).join(' ')}`)
     .replace(/\b(\d{1,3})\b/g, (_, n) => words(Number(n)));
 }

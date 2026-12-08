@@ -1,0 +1,65 @@
+[curious] In the DNA test, which adult matched Hatchling two?
+
+[curious] Why do a bone cell and a skin cell from the same newt have the same DNA?
+
+[warm] Each tank shows one way new variation can appear. [pause] Watch where the change happens: in a body cell, or in a cell that makes eggs.
+
+[warm] Run all three tanks. [pause] For each one, find where the change happens and whether it reaches the hatchlings.
+
+[helpful] After each run, find the star: that is where the change happened. [pause] Then follow the arrows to the hatchlings.
+
+[warm] Tank one: meiosis shuffles chromosomes, so every egg is different. [pause] New mixes are passed on.
+
+[warm] Tank two: a copying error in an egg-making cell gave Hatchling five a white tail tip. [pause] Passed on.
+
+[warm] Tank three: UV light changed a patch of skin. Her young had normal skin. [pause] Not passed on.
+
+[pleased] All three tanks are in the evidence locker. [pause] Two kinds of change reached the young; one didn't.
+
+[warm] A change in a body cell, like skin, stays in that newt. [pause] It never reaches the eggs.
+
+[warm] A change in an egg-making or sperm-making cell can end up in the young. [pause] So can the new mixes that meiosis makes.
+
+[curious] Sort each change: [pause] can it be passed on to the young, or not?
+
+[helpful] Ask: [pause] is the change in a cell that makes eggs or sperm?
+
+[helpful] What caused the change doesn't matter. [pause] Where it happened does.
+
+A new mix of chromosomes in an egg (the shuffle).
+
+A copying error in a sperm-making cell.
+
+Changes caused by the environment can never be passed on.
+
+A patch of skin changed by UV light.
+
+Any change in the body gets passed on to the young.
+
+A copying error in a tail cell while the tail regrows.
+
+Strong legs from a newt that swims a lot.
+
+Traits a parent gains during life get passed on.
+
+UV damage to an egg-making cell.
+
+[pleased] All sorted. [pause] Only changes in egg- or sperm-making cells, and new mixes from meiosis, reach the young.
+
+[curious] A fisher gets a sun-damaged patch of skin after years outdoors. [pause] Will their children inherit the change?
+
+Yes: every change in the body is passed on.
+
+[gently] Only changes in cells that make eggs or sperm can be passed on.
+
+Yes, if the change lasts long enough.
+
+[gently] How long it lasts doesn't matter; skin cells never make eggs or sperm.
+
+No: skin cells don't make eggs or sperm.
+
+[pleased] The change is in skin cells, so it stays with the fisher.
+
+No: changes caused by the sun can never be inherited.
+
+[gently] Right answer, wrong reason. [pause] Sun damage to egg- or sperm-making cells could be inherited; here it hit skin.

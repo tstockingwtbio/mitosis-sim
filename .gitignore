@@ -6,3 +6,6 @@ dist/
 
 # Teacher art sources and reference renders (not published)
 art-source/
+
+# ElevenLabs batch takes (large; the cut clips in public/audio/txt are what ship)
+recordings/*/takes/
