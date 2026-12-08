@@ -209,18 +209,20 @@ export function gameteTask(ctx: StepContext, task: GameteTask, content: PartCont
         render();
         return;
       }
-      recordResult(task.id, true);
       playSfx('SFX-15');
       if (task.collect) {
         memo.made!.push(ids);
         memo.picked = [];
         const left = task.collect - memo.made!.length;
         if (left <= 0) {
+          // One result for the whole collection, so fading counts it as one right answer.
+          recordResult(task.id, true);
           memo.done = true;
           const rule = task.feedback.find((r) => r.when === 'correct');
           memo.fb = { kind: 'good', text: rule?.text ?? 'ui.task.correct' };
         } else memo.fb = { kind: 'good', text: `gamete.fb.another.${word}`, vars: { n: left } };
       } else {
+        recordResult(task.id, true);
         memo.done = true;
         const rule = task.feedback.find((r) => r.when === 'correct');
         memo.fb = { kind: 'good', text: rule?.text ?? 'ui.task.correct' };

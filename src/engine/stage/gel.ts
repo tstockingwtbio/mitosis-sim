@@ -25,10 +25,6 @@ export function bandY(marker: number, size: number): number {
   return TOP - marker * (SLOTS * STEP + MARKER_GAP) - (size - 0.5) * STEP;
 }
 
-export function markerCount(p: Profile): number {
-  return p.length;
-}
-
 export class Gel {
   readonly root = new THREE.Group();
   private laneGroups = new Map<string, THREE.Group>();

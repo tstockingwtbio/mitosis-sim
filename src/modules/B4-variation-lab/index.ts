@@ -39,7 +39,14 @@ const BOX_H = 1.25;
 
 /** Body cells and egg-making cells, and where a change happens (if anywhere). */
 function drawLineage(root: THREE.Group, change: Where | null, rule: boolean): void {
-  root.traverse((o) => (o as { element?: HTMLElement }).element?.remove());
+  root.traverse((o) => {
+    (o as { element?: HTMLElement }).element?.remove();
+    const mesh = o as THREE.Mesh;
+    mesh.geometry?.dispose();
+    const mat = mesh.material as THREE.Material | THREE.Material[] | undefined;
+    if (Array.isArray(mat)) mat.forEach((m) => m.dispose());
+    else mat?.dispose();
+  });
   root.clear();
   const carries = new Set(change ? PATH[change] : []);
   const at = (k: string) => BOXES.find((b) => b.key === k)!;

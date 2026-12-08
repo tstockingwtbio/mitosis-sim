@@ -77,7 +77,11 @@ export function storyScene(ctx: StepContext): StepView {
   const off = ctx.captions.onChange((i) => show(i, true));
   show(ctx.captions.current(), false);
   // The opening picture's sound plays once when the step opens.
-  if (ctx.captions.current() === 0 && panels[0]?.sfx) playSfx(panels[0].sfx);
+  // Only the first time: a settings change rebuilds the step and must not replay it.
+  if (ctx.captions.current() === 0 && panels[0]?.sfx && !ctx.memo.openSfx) {
+    ctx.memo.openSfx = true;
+    playSfx(panels[0].sfx);
+  }
   return {
     dispose: () => {
       off();
