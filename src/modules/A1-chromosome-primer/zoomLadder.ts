@@ -56,7 +56,7 @@ const ART: Partial<Record<Rung, ArtSpec>> = {
   // code-built until its file exists. Dive points assume the layout in the
   // bible prompt; re-check them when the images arrive.
   nucleus: { id: 'IMG-B10', aspect: 1536 / 1024, height: 7, focus: [0.5, 0.5], targetRadius: 0.8 },
-  chromosome: { id: 'IMG-B11', aspect: 1536 / 1024, height: 7, focus: [0.5, 0.3], targetRadius: 0.5 },
+  chromosome: { id: 'IMG-B11', aspect: 1536 / 1024, height: 7, focus: [0.43, 0.27], targetRadius: 0.5 },
   gene: { id: 'IMG-B12', aspect: 1536 / 1024, height: 6.5, focus: [0.5, 0.5], targetRadius: 1.0 },
   // Portrait image (helix running top to bottom), turned sideways on screen.
   dna: { id: 'IMG-B13', aspect: 1536 / 1024, height: 6.5, focus: [0.5, 0.5], targetRadius: 0, rotate90: true, knockoutWhite: true },
